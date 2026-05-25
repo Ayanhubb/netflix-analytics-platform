@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Project artifacts
+data/cleaned/*.db
+visuals/*.html
+
+# Allow tracked CSV outputs (delete this line if you don't want to track them)
+!data/cleaned/*.csv

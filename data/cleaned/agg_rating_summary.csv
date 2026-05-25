@@ -1,0 +1,11 @@
+audience_maturity,type,title_count
+Adult,Movie,384
+Adult,Tv Show,68
+Family,Movie,234
+Family,Tv Show,86
+Kids,Tv Show,248
+Kids,Movie,125
+Other,Movie,21
+Other,Tv Show,10
+Teen,Movie,258
+Teen,Tv Show,66

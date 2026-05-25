@@ -1,0 +1,13 @@
+rating_key,rating_name,audience_tier,audience_tier_sort
+1,NR,Adult,4
+2,R,Adult,4
+3,TV-MA,Adult,4
+4,PG,Family,2
+5,TV-PG,Family,2
+6,G,Kids,1
+7,TV-G,Kids,1
+8,TV-Y,Kids,1
+9,TV-Y7,Kids,1
+10,Not Rated,Other,5
+11,PG-13,Teen,3
+12,TV-14,Teen,3

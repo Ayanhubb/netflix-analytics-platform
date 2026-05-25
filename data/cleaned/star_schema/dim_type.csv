@@ -1,0 +1,3 @@
+type_key,type_name,is_movie,is_tv
+1,Movie,1,0
+2,Tv Show,0,1

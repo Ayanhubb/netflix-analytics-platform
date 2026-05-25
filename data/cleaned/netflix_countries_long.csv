@@ -1,0 +1,2957 @@
+show_id,type,title,release_year,country,country_name
+s1,Movie,Mirror,2017,Indonesia,Indonesia
+s2,Tv Show,Wild Voice Game,2014,"Brazil, Germany",Brazil
+s2,Tv Show,Wild Voice Game,2014,"Brazil, Germany",Germany
+s3,Tv Show,Family Wild Love,2018,"Philippines, Australia, France",Philippines
+s3,Tv Show,Family Wild Love,2018,"Philippines, Australia, France",Australia
+s3,Tv Show,Family Wild Love,2018,"Philippines, Australia, France",France
+s4,Movie,Code Story Code,2024,"Spain, Canada, Argentina",Spain
+s4,Movie,Code Story Code,2024,"Spain, Canada, Argentina",Canada
+s4,Movie,Code Story Code,2024,"Spain, Canada, Argentina",Argentina
+s5,Tv Show,Kingdom Last,2013,"Argentina, South Korea, Germany",Argentina
+s5,Tv Show,Kingdom Last,2013,"Argentina, South Korea, Germany",South Korea
+s5,Tv Show,Kingdom Last,2013,"Argentina, South Korea, Germany",Germany
+s6,Tv Show,Soul,2013,"United Kingdom, Turkey, Indonesia",United Kingdom
+s6,Tv Show,Soul,2013,"United Kingdom, Turkey, Indonesia",Turkey
+s6,Tv Show,Soul,2013,"United Kingdom, Turkey, Indonesia",Indonesia
+s7,Tv Show,Love Hidden,2024,"Germany, Nigeria, Canada",Germany
+s7,Tv Show,Love Hidden,2024,"Germany, Nigeria, Canada",Nigeria
+s7,Tv Show,Love Hidden,2024,"Germany, Nigeria, Canada",Canada
+s8,Tv Show,Letter Soul Shadow,2019,"Spain, India",Spain
+s8,Tv Show,Letter Soul Shadow,2019,"Spain, India",India
+s9,Tv Show,Last,2012,"Mexico, Turkey, Australia",Mexico
+s9,Tv Show,Last,2012,"Mexico, Turkey, Australia",Turkey
+s9,Tv Show,Last,2012,"Mexico, Turkey, Australia",Australia
+s10,Movie,Game Shadow Empire,2018,Germany,Germany
+s11,Movie,Voice Code Voice,2012,Spain,Spain
+s12,Tv Show,Family,2012,"United States, United Kingdom, Spain",United States
+s12,Tv Show,Family,2012,"United States, United Kingdom, Spain",United Kingdom
+s12,Tv Show,Family,2012,"United States, United Kingdom, Spain",Spain
+s13,Movie,Hidden Voice,2016,Brazil,Brazil
+s14,Movie,Game Kingdom Love,2003,"Germany, France",Germany
+s14,Movie,Game Kingdom Love,2003,"Germany, France",France
+s15,Tv Show,Shadow,2004,Australia,Australia
+s16,Movie,Hidden Light Love,2011,"Philippines, France",Philippines
+s16,Movie,Hidden Light Love,2011,"Philippines, France",France
+s17,Movie,Last Crown,2008,"United States, Japan, United Kingdom",United States
+s17,Movie,Last Crown,2008,"United States, Japan, United Kingdom",Japan
+s17,Movie,Last Crown,2008,"United States, Japan, United Kingdom",United Kingdom
+s18,Movie,Code Friend,2016,"Italy, South Korea, Spain",Italy
+s18,Movie,Code Friend,2016,"Italy, South Korea, Spain",South Korea
+s18,Movie,Code Friend,2016,"Italy, South Korea, Spain",Spain
+s19,Movie,Love Kingdom Crown,2009,France,France
+s20,Movie,Love,2006,"Italy, Nigeria",Italy
+s20,Movie,Love,2006,"Italy, Nigeria",Nigeria
+s21,Tv Show,Light Mirror Mirror,2023,"Japan, Mexico, Nigeria",Japan
+s21,Tv Show,Light Mirror Mirror,2023,"Japan, Mexico, Nigeria",Mexico
+s21,Tv Show,Light Mirror Mirror,2023,"Japan, Mexico, Nigeria",Nigeria
+s22,Movie,Light Mirror,2013,"Philippines, Brazil, Argentina",Philippines
+s22,Movie,Light Mirror,2013,"Philippines, Brazil, Argentina",Brazil
+s22,Movie,Light Mirror,2013,"Philippines, Brazil, Argentina",Argentina
+s23,Movie,Secret Empire Letter,2015,"Philippines, United Kingdom",Philippines
+s23,Movie,Secret Empire Letter,2015,"Philippines, United Kingdom",United Kingdom
+s24,Movie,Letter,2006,Thailand,Thailand
+s25,Movie,Soul Voice Wild,2011,"Egypt, Spain, Germany",Egypt
+s25,Movie,Soul Voice Wild,2011,"Egypt, Spain, Germany",Spain
+s25,Movie,Soul Voice Wild,2011,"Egypt, Spain, Germany",Germany
+s26,Movie,Night Dream Lost,2015,"United States, Indonesia, Turkey",United States
+s26,Movie,Night Dream Lost,2015,"United States, Indonesia, Turkey",Indonesia
+s26,Movie,Night Dream Lost,2015,"United States, Indonesia, Turkey",Turkey
+s27,Movie,Heart Shadow,2008,"United States, United Kingdom, Italy",United States
+s27,Movie,Heart Shadow,2008,"United States, United Kingdom, Italy",United Kingdom
+s27,Movie,Heart Shadow,2008,"United States, United Kingdom, Italy",Italy
+s28,Movie,Last Letter,2017,Australia,Australia
+s29,Tv Show,Night Game Night,2011,Philippines,Philippines
+s30,Movie,Lost Empire Ocean,2013,"India, Australia, Thailand",India
+s30,Movie,Lost Empire Ocean,2013,"India, Australia, Thailand",Australia
+s30,Movie,Lost Empire Ocean,2013,"India, Australia, Thailand",Thailand
+s31,Movie,Storm Family,2011,"Indonesia, Germany, Brazil",Indonesia
+s31,Movie,Storm Family,2011,"Indonesia, Germany, Brazil",Germany
+s31,Movie,Storm Family,2011,"Indonesia, Germany, Brazil",Brazil
+s32,Movie,Secret Story,2024,Unknown,Unknown
+s33,Movie,Empire,2014,"Nigeria, Australia, Italy",Nigeria
+s33,Movie,Empire,2014,"Nigeria, Australia, Italy",Australia
+s33,Movie,Empire,2014,"Nigeria, Australia, Italy",Italy
+s34,Movie,Secret,2008,"Nigeria, Mexico, Japan",Nigeria
+s34,Movie,Secret,2008,"Nigeria, Mexico, Japan",Mexico
+s34,Movie,Secret,2008,"Nigeria, Mexico, Japan",Japan
+s35,Movie,Crown,2019,"Brazil, Canada",Brazil
+s35,Movie,Crown,2019,"Brazil, Canada",Canada
+s36,Movie,Storm Light Crown,2007,"Philippines, Spain, Nigeria",Philippines
+s36,Movie,Storm Light Crown,2007,"Philippines, Spain, Nigeria",Spain
+s36,Movie,Storm Light Crown,2007,"Philippines, Spain, Nigeria",Nigeria
+s37,Tv Show,Storm,2016,Italy,Italy
+s38,Movie,Friend Friend,2003,Unknown,Unknown
+s39,Movie,Kingdom Last Soul,2007,Unknown,Unknown
+s40,Movie,Letter,2016,"Canada, Indonesia",Canada
+s40,Movie,Letter,2016,"Canada, Indonesia",Indonesia
+s41,Movie,Secret,2019,"Brazil, Japan",Brazil
+s41,Movie,Secret,2019,"Brazil, Japan",Japan
+s42,Movie,Fire Letter,2016,"Egypt, Japan",Egypt
+s42,Movie,Fire Letter,2016,"Egypt, Japan",Japan
+s43,Movie,Game,2014,"Mexico, Nigeria, Germany",Mexico
+s43,Movie,Game,2014,"Mexico, Nigeria, Germany",Nigeria
+s43,Movie,Game,2014,"Mexico, Nigeria, Germany",Germany
+s44,Tv Show,Mirror Night Empire,2013,Unknown,Unknown
+s45,Movie,Letter Wild Kingdom,2006,"India, Brazil",India
+s45,Movie,Letter Wild Kingdom,2006,"India, Brazil",Brazil
+s46,Movie,Secret Love Family,2010,"South Korea, United Kingdom, Egypt",South Korea
+s46,Movie,Secret Love Family,2010,"South Korea, United Kingdom, Egypt",United Kingdom
+s46,Movie,Secret Love Family,2010,"South Korea, United Kingdom, Egypt",Egypt
+s47,Tv Show,Dream Letter Heart,2012,"United Kingdom, Italy, Japan",United Kingdom
+s47,Tv Show,Dream Letter Heart,2012,"United Kingdom, Italy, Japan",Italy
+s47,Tv Show,Dream Letter Heart,2012,"United Kingdom, Italy, Japan",Japan
+s48,Movie,Hidden,2021,"Philippines, Spain",Philippines
+s48,Movie,Hidden,2021,"Philippines, Spain",Spain
+s49,Tv Show,Hidden Light,2017,"Mexico, France",Mexico
+s49,Tv Show,Hidden Light,2017,"Mexico, France",France
+s50,Tv Show,Kingdom Last Shadow,2004,"Spain, France",Spain
+s50,Tv Show,Kingdom Last Shadow,2004,"Spain, France",France
+s51,Tv Show,Ocean,2016,"Italy, Canada, France",Italy
+s51,Tv Show,Ocean,2016,"Italy, Canada, France",Canada
+s51,Tv Show,Ocean,2016,"Italy, Canada, France",France
+s52,Tv Show,Friend Hidden,2012,"Turkey, Thailand, Australia",Turkey
+s52,Tv Show,Friend Hidden,2012,"Turkey, Thailand, Australia",Thailand
+s52,Tv Show,Friend Hidden,2012,"Turkey, Thailand, Australia",Australia
+s53,Movie,Code Love Light,2010,"Brazil, Spain, United Kingdom",Brazil
+s53,Movie,Code Love Light,2010,"Brazil, Spain, United Kingdom",Spain
+s53,Movie,Code Love Light,2010,"Brazil, Spain, United Kingdom",United Kingdom
+s54,Movie,Hidden,2018,Turkey,Turkey
+s55,Tv Show,Voice Last Crown,2021,"Thailand, Australia",Thailand
+s55,Tv Show,Voice Last Crown,2021,"Thailand, Australia",Australia
+s56,Movie,Shadow Crown Friend,2020,"France, Spain, Brazil",France
+s56,Movie,Shadow Crown Friend,2020,"France, Spain, Brazil",Spain
+s56,Movie,Shadow Crown Friend,2020,"France, Spain, Brazil",Brazil
+s57,Movie,Love,2009,Unknown,Unknown
+s58,Movie,Family,2013,"Nigeria, Mexico, Argentina",Nigeria
+s58,Movie,Family,2013,"Nigeria, Mexico, Argentina",Mexico
+s58,Movie,Family,2013,"Nigeria, Mexico, Argentina",Argentina
+s59,Tv Show,Empire Empire,2016,"Indonesia, Thailand, Brazil",Indonesia
+s59,Tv Show,Empire Empire,2016,"Indonesia, Thailand, Brazil",Thailand
+s59,Tv Show,Empire Empire,2016,"Indonesia, Thailand, Brazil",Brazil
+s60,Tv Show,Letter Wild Mirror,2020,"Japan, Brazil",Japan
+s60,Tv Show,Letter Wild Mirror,2020,"Japan, Brazil",Brazil
+s61,Tv Show,Voice,2012,"Brazil, Japan, Italy",Brazil
+s61,Tv Show,Voice,2012,"Brazil, Japan, Italy",Japan
+s61,Tv Show,Voice,2012,"Brazil, Japan, Italy",Italy
+s62,Movie,Love Ocean,2013,"Japan, Germany",Japan
+s62,Movie,Love Ocean,2013,"Japan, Germany",Germany
+s63,Movie,Secret Code,2008,Nigeria,Nigeria
+s64,Movie,Night,2007,"Philippines, Argentina",Philippines
+s64,Movie,Night,2007,"Philippines, Argentina",Argentina
+s65,Movie,Heart Soul Light,2019,"Brazil, Japan",Brazil
+s65,Movie,Heart Soul Light,2019,"Brazil, Japan",Japan
+s66,Movie,Friend Code Empire,2023,"Italy, Mexico, Japan",Italy
+s66,Movie,Friend Code Empire,2023,"Italy, Mexico, Japan",Mexico
+s66,Movie,Friend Code Empire,2023,"Italy, Mexico, Japan",Japan
+s67,Tv Show,Voice,2014,"Brazil, Spain, Philippines",Brazil
+s67,Tv Show,Voice,2014,"Brazil, Spain, Philippines",Spain
+s67,Tv Show,Voice,2014,"Brazil, Spain, Philippines",Philippines
+s68,Movie,Last,2021,"Indonesia, Philippines",Indonesia
+s68,Movie,Last,2021,"Indonesia, Philippines",Philippines
+s69,Movie,Storm Hidden,2017,"Argentina, Philippines",Argentina
+s69,Movie,Storm Hidden,2017,"Argentina, Philippines",Philippines
+s70,Movie,Friend Mirror Crown,2011,"Japan, Brazil",Japan
+s70,Movie,Friend Mirror Crown,2011,"Japan, Brazil",Brazil
+s71,Tv Show,Soul Fire Story,2017,"United Kingdom, Brazil",United Kingdom
+s71,Tv Show,Soul Fire Story,2017,"United Kingdom, Brazil",Brazil
+s72,Movie,Code,2024,"South Korea, Nigeria",South Korea
+s72,Movie,Code,2024,"South Korea, Nigeria",Nigeria
+s73,Tv Show,Letter Heart,2014,"Thailand, Nigeria, India",Thailand
+s73,Tv Show,Letter Heart,2014,"Thailand, Nigeria, India",Nigeria
+s73,Tv Show,Letter Heart,2014,"Thailand, Nigeria, India",India
+s74,Tv Show,Mirror,2024,"Spain, Thailand",Spain
+s74,Tv Show,Mirror,2024,"Spain, Thailand",Thailand
+s75,Tv Show,Soul Voice Story,1999,Nigeria,Nigeria
+s76,Tv Show,Family,2019,Brazil,Brazil
+s77,Tv Show,Family Fire,2015,Thailand,Thailand
+s78,Movie,Friend Fire Family,2013,"South Korea, Mexico, Italy",South Korea
+s78,Movie,Friend Fire Family,2013,"South Korea, Mexico, Italy",Mexico
+s78,Movie,Friend Fire Family,2013,"South Korea, Mexico, Italy",Italy
+s79,Movie,Wild Soul Friend,2015,Turkey,Turkey
+s80,Tv Show,Letter Secret Night,2003,"Egypt, Canada, South Korea",Egypt
+s80,Tv Show,Letter Secret Night,2003,"Egypt, Canada, South Korea",Canada
+s80,Tv Show,Letter Secret Night,2003,"Egypt, Canada, South Korea",South Korea
+s81,Tv Show,Secret,2013,Brazil,Brazil
+s82,Movie,Friend Soul,2017,"Philippines, Canada",Philippines
+s82,Movie,Friend Soul,2017,"Philippines, Canada",Canada
+s83,Movie,Code Family,2023,United Kingdom,United Kingdom
+s84,Movie,Crown Night,2011,"Argentina, Australia, Indonesia",Argentina
+s84,Movie,Crown Night,2011,"Argentina, Australia, Indonesia",Australia
+s84,Movie,Crown Night,2011,"Argentina, Australia, Indonesia",Indonesia
+s85,Tv Show,Mirror,2010,"Mexico, Egypt, France",Mexico
+s85,Tv Show,Mirror,2010,"Mexico, Egypt, France",Egypt
+s85,Tv Show,Mirror,2010,"Mexico, Egypt, France",France
+s86,Movie,Hidden Story,2011,Unknown,Unknown
+s87,Movie,Mirror Heart Soul,2020,"Argentina, Nigeria",Argentina
+s87,Movie,Mirror Heart Soul,2020,"Argentina, Nigeria",Nigeria
+s88,Tv Show,Night Hidden Story,2016,"France, Thailand",France
+s88,Tv Show,Night Hidden Story,2016,"France, Thailand",Thailand
+s89,Movie,Mirror Fire Secret,2011,India,India
+s90,Movie,Wild Hidden Storm,2018,"Egypt, Argentina",Egypt
+s90,Movie,Wild Hidden Storm,2018,"Egypt, Argentina",Argentina
+s91,Movie,Secret,2015,"Italy, Spain, Canada",Italy
+s91,Movie,Secret,2015,"Italy, Spain, Canada",Spain
+s91,Movie,Secret,2015,"Italy, Spain, Canada",Canada
+s92,Movie,Heart Shadow,2020,Unknown,Unknown
+s93,Movie,Mirror Code,2010,Unknown,Unknown
+s94,Tv Show,Light Fire Love,2013,"Thailand, Australia",Thailand
+s94,Tv Show,Light Fire Love,2013,"Thailand, Australia",Australia
+s95,Tv Show,Soul Family,2012,"Mexico, Indonesia, Brazil",Mexico
+s95,Tv Show,Soul Family,2012,"Mexico, Indonesia, Brazil",Indonesia
+s95,Tv Show,Soul Family,2012,"Mexico, Indonesia, Brazil",Brazil
+s96,Movie,Voice,2006,"India, Indonesia, Egypt",India
+s96,Movie,Voice,2006,"India, Indonesia, Egypt",Indonesia
+s96,Movie,Voice,2006,"India, Indonesia, Egypt",Egypt
+s97,Movie,Secret Voice,2016,"India, South Korea, Nigeria",India
+s97,Movie,Secret Voice,2016,"India, South Korea, Nigeria",South Korea
+s97,Movie,Secret Voice,2016,"India, South Korea, Nigeria",Nigeria
+s98,Movie,Secret Wild Code,2016,"Mexico, France",Mexico
+s98,Movie,Secret Wild Code,2016,"Mexico, France",France
+s99,Movie,Kingdom Kingdom Code,2015,"Egypt, France, Indonesia",Egypt
+s99,Movie,Kingdom Kingdom Code,2015,"Egypt, France, Indonesia",France
+s99,Movie,Kingdom Kingdom Code,2015,"Egypt, France, Indonesia",Indonesia
+s100,Tv Show,Game,2013,"Egypt, Japan",Egypt
+s100,Tv Show,Game,2013,"Egypt, Japan",Japan
+s101,Movie,Secret Hidden,2006,Italy,Italy
+s102,Tv Show,Hidden,2012,Nigeria,Nigeria
+s103,Movie,Friend Hidden,2012,Canada,Canada
+s104,Movie,Secret Hidden,2010,"Spain, India, Japan",Spain
+s104,Movie,Secret Hidden,2010,"Spain, India, Japan",India
+s104,Movie,Secret Hidden,2010,"Spain, India, Japan",Japan
+s105,Movie,Heart,2014,Spain,Spain
+s106,Movie,Love Crown Wild,2017,France,France
+s107,Movie,Crown Wild Family,2024,Italy,Italy
+s108,Movie,Letter,2016,"South Korea, Australia, Japan",South Korea
+s108,Movie,Letter,2016,"South Korea, Australia, Japan",Australia
+s108,Movie,Letter,2016,"South Korea, Australia, Japan",Japan
+s109,Tv Show,Light Mirror,2016,Japan,Japan
+s110,Movie,Crown Family Fire,2014,India,India
+s111,Tv Show,Soul Game Voice,2003,"Turkey, Nigeria",Turkey
+s111,Tv Show,Soul Game Voice,2003,"Turkey, Nigeria",Nigeria
+s112,Movie,Night Friend Family,2014,"United Kingdom, Argentina",United Kingdom
+s112,Movie,Night Friend Family,2014,"United Kingdom, Argentina",Argentina
+s113,Tv Show,Friend,2015,France,France
+s114,Movie,Kingdom Family,2024,"Egypt, Brazil, France",Egypt
+s114,Movie,Kingdom Family,2024,"Egypt, Brazil, France",Brazil
+s114,Movie,Kingdom Family,2024,"Egypt, Brazil, France",France
+s115,Movie,Ocean Mirror Voice,2013,"Brazil, Germany, Egypt",Brazil
+s115,Movie,Ocean Mirror Voice,2013,"Brazil, Germany, Egypt",Germany
+s115,Movie,Ocean Mirror Voice,2013,"Brazil, Germany, Egypt",Egypt
+s116,Tv Show,Story Wild,2016,Unknown,Unknown
+s117,Movie,Crown Fire,2014,"United States, Nigeria",United States
+s117,Movie,Crown Fire,2014,"United States, Nigeria",Nigeria
+s118,Movie,Fire,2007,"Spain, Mexico, United Kingdom",Spain
+s118,Movie,Fire,2007,"Spain, Mexico, United Kingdom",Mexico
+s118,Movie,Fire,2007,"Spain, Mexico, United Kingdom",United Kingdom
+s119,Movie,Shadow Dream Story,2021,France,France
+s120,Movie,Wild Ocean,2019,"Turkey, United Kingdom, Mexico",Turkey
+s120,Movie,Wild Ocean,2019,"Turkey, United Kingdom, Mexico",United Kingdom
+s120,Movie,Wild Ocean,2019,"Turkey, United Kingdom, Mexico",Mexico
+s121,Tv Show,Mirror Empire Soul,2019,Brazil,Brazil
+s122,Tv Show,Heart Game,2009,"United Kingdom, Philippines, Germany",United Kingdom
+s122,Tv Show,Heart Game,2009,"United Kingdom, Philippines, Germany",Philippines
+s122,Tv Show,Heart Game,2009,"United Kingdom, Philippines, Germany",Germany
+s123,Movie,Family Code,2023,"Japan, United States",Japan
+s123,Movie,Family Code,2023,"Japan, United States",United States
+s124,Movie,Mirror,2006,"Germany, Egypt",Germany
+s124,Movie,Mirror,2006,"Germany, Egypt",Egypt
+s125,Movie,Mirror,2018,"Turkey, Brazil, Argentina",Turkey
+s125,Movie,Mirror,2018,"Turkey, Brazil, Argentina",Brazil
+s125,Movie,Mirror,2018,"Turkey, Brazil, Argentina",Argentina
+s126,Movie,Kingdom,2024,"Australia, Japan",Australia
+s126,Movie,Kingdom,2024,"Australia, Japan",Japan
+s127,Tv Show,Family,2009,"South Korea, Italy, Turkey",South Korea
+s127,Tv Show,Family,2009,"South Korea, Italy, Turkey",Italy
+s127,Tv Show,Family,2009,"South Korea, Italy, Turkey",Turkey
+s128,Tv Show,Dream Friend,2011,Indonesia,Indonesia
+s129,Movie,Soul,2015,"South Korea, Australia, United States",South Korea
+s129,Movie,Soul,2015,"South Korea, Australia, United States",Australia
+s129,Movie,Soul,2015,"South Korea, Australia, United States",United States
+s130,Movie,Soul,2011,"Brazil, United Kingdom",Brazil
+s130,Movie,Soul,2011,"Brazil, United Kingdom",United Kingdom
+s131,Movie,Secret,2005,Unknown,Unknown
+s132,Movie,Friend Friend Empire,2015,"Nigeria, Brazil",Nigeria
+s132,Movie,Friend Friend Empire,2015,"Nigeria, Brazil",Brazil
+s133,Tv Show,Friend Hidden Fire,2008,Nigeria,Nigeria
+s134,Movie,Night Story,2017,"Nigeria, Egypt, Italy",Nigeria
+s134,Movie,Night Story,2017,"Nigeria, Egypt, Italy",Egypt
+s134,Movie,Night Story,2017,"Nigeria, Egypt, Italy",Italy
+s135,Movie,Hidden,2009,"Thailand, Nigeria",Thailand
+s135,Movie,Hidden,2009,"Thailand, Nigeria",Nigeria
+s136,Movie,Love Mirror,2024,Argentina,Argentina
+s137,Movie,Friend,2010,"Thailand, Canada, Brazil",Thailand
+s137,Movie,Friend,2010,"Thailand, Canada, Brazil",Canada
+s137,Movie,Friend,2010,"Thailand, Canada, Brazil",Brazil
+s138,Tv Show,Storm Night,2013,Indonesia,Indonesia
+s139,Movie,Dream Code,2019,Argentina,Argentina
+s140,Tv Show,Last Secret,2007,"India, Philippines, Japan",India
+s140,Tv Show,Last Secret,2007,"India, Philippines, Japan",Philippines
+s140,Tv Show,Last Secret,2007,"India, Philippines, Japan",Japan
+s141,Tv Show,Lost Dream,2016,"Canada, India, Turkey",Canada
+s141,Tv Show,Lost Dream,2016,"Canada, India, Turkey",India
+s141,Tv Show,Lost Dream,2016,"Canada, India, Turkey",Turkey
+s142,Movie,Night,2022,Italy,Italy
+s143,Movie,Night Kingdom,2005,Unknown,Unknown
+s144,Tv Show,Love,2016,"United Kingdom, Spain, Thailand",United Kingdom
+s144,Tv Show,Love,2016,"United Kingdom, Spain, Thailand",Spain
+s144,Tv Show,Love,2016,"United Kingdom, Spain, Thailand",Thailand
+s145,Movie,Mirror,2016,"Philippines, United Kingdom, Nigeria",Philippines
+s145,Movie,Mirror,2016,"Philippines, United Kingdom, Nigeria",United Kingdom
+s145,Movie,Mirror,2016,"Philippines, United Kingdom, Nigeria",Nigeria
+s146,Movie,Story Letter Heart,2019,Unknown,Unknown
+s147,Movie,Empire Storm,2007,South Korea,South Korea
+s148,Movie,Love Family,2007,Canada,Canada
+s149,Tv Show,Letter,2018,"United Kingdom, Egypt, Argentina",United Kingdom
+s149,Tv Show,Letter,2018,"United Kingdom, Egypt, Argentina",Egypt
+s149,Tv Show,Letter,2018,"United Kingdom, Egypt, Argentina",Argentina
+s150,Tv Show,Light Mirror Love,2016,"Australia, Turkey",Australia
+s150,Tv Show,Light Mirror Love,2016,"Australia, Turkey",Turkey
+s151,Movie,Secret Last Empire,2016,Turkey,Turkey
+s152,Movie,Lost Hidden,2017,Thailand,Thailand
+s153,Movie,Shadow Secret Shadow,2010,South Korea,South Korea
+s154,Tv Show,Ocean,2016,Mexico,Mexico
+s155,Movie,Lost,2016,"Brazil, Italy",Brazil
+s155,Movie,Lost,2016,"Brazil, Italy",Italy
+s156,Tv Show,Story,2010,"Turkey, Nigeria",Turkey
+s156,Tv Show,Story,2010,"Turkey, Nigeria",Nigeria
+s157,Tv Show,Love,2024,France,France
+s158,Tv Show,Storm,2017,"Japan, India",Japan
+s158,Tv Show,Storm,2017,"Japan, India",India
+s159,Movie,Story Code,2007,Mexico,Mexico
+s160,Movie,Game Storm Friend,2018,"Brazil, Turkey, Germany",Brazil
+s160,Movie,Game Storm Friend,2018,"Brazil, Turkey, Germany",Turkey
+s160,Movie,Game Storm Friend,2018,"Brazil, Turkey, Germany",Germany
+s161,Movie,Game Story Love,2009,"Australia, Canada",Australia
+s161,Movie,Game Story Love,2009,"Australia, Canada",Canada
+s162,Tv Show,Night Ocean Lost,2019,Unknown,Unknown
+s163,Tv Show,Crown Shadow,2021,"United Kingdom, Australia",United Kingdom
+s163,Tv Show,Crown Shadow,2021,"United Kingdom, Australia",Australia
+s164,Tv Show,Friend Storm,2010,Turkey,Turkey
+s165,Movie,Friend Fire,2020,"Canada, United Kingdom",Canada
+s165,Movie,Friend Fire,2020,"Canada, United Kingdom",United Kingdom
+s166,Movie,Empire Code Last,2017,"Canada, Italy",Canada
+s166,Movie,Empire Code Last,2017,"Canada, Italy",Italy
+s167,Movie,Friend,2019,United Kingdom,United Kingdom
+s168,Movie,Heart Dream Shadow,2024,"Thailand, Philippines",Thailand
+s168,Movie,Heart Dream Shadow,2024,"Thailand, Philippines",Philippines
+s169,Tv Show,Crown,2013,"Philippines, Egypt, France",Philippines
+s169,Tv Show,Crown,2013,"Philippines, Egypt, France",Egypt
+s169,Tv Show,Crown,2013,"Philippines, Egypt, France",France
+s170,Tv Show,Heart Light,2010,"Germany, Spain",Germany
+s170,Tv Show,Heart Light,2010,"Germany, Spain",Spain
+s171,Tv Show,Game Wild Crown,2009,"India, Nigeria, Indonesia",India
+s171,Tv Show,Game Wild Crown,2009,"India, Nigeria, Indonesia",Nigeria
+s171,Tv Show,Game Wild Crown,2009,"India, Nigeria, Indonesia",Indonesia
+s172,Tv Show,Night,2010,South Korea,South Korea
+s173,Movie,Secret Last Soul,2014,"Indonesia, Philippines, Japan",Indonesia
+s173,Movie,Secret Last Soul,2014,"Indonesia, Philippines, Japan",Philippines
+s173,Movie,Secret Last Soul,2014,"Indonesia, Philippines, Japan",Japan
+s174,Movie,Ocean Fire,2017,"Brazil, Spain",Brazil
+s174,Movie,Ocean Fire,2017,"Brazil, Spain",Spain
+s175,Tv Show,Hidden Last,2016,"Germany, Italy",Germany
+s175,Tv Show,Hidden Last,2016,"Germany, Italy",Italy
+s176,Tv Show,Friend Story Empire,2019,"India, Australia",India
+s176,Tv Show,Friend Story Empire,2019,"India, Australia",Australia
+s177,Movie,Fire Family,2015,Turkey,Turkey
+s178,Movie,Shadow Letter Letter,2023,"Mexico, Germany, Italy",Mexico
+s178,Movie,Shadow Letter Letter,2023,"Mexico, Germany, Italy",Germany
+s178,Movie,Shadow Letter Letter,2023,"Mexico, Germany, Italy",Italy
+s179,Movie,Soul,2013,Unknown,Unknown
+s180,Movie,Crown,2024,"Germany, Italy",Germany
+s180,Movie,Crown,2024,"Germany, Italy",Italy
+s181,Tv Show,Code Soul Hidden,2018,"Thailand, Canada, Brazil",Thailand
+s181,Tv Show,Code Soul Hidden,2018,"Thailand, Canada, Brazil",Canada
+s181,Tv Show,Code Soul Hidden,2018,"Thailand, Canada, Brazil",Brazil
+s182,Movie,Love Heart,2009,"Nigeria, Mexico",Nigeria
+s182,Movie,Love Heart,2009,"Nigeria, Mexico",Mexico
+s183,Movie,Story Letter Empire,2008,Indonesia,Indonesia
+s184,Movie,Kingdom Shadow,2017,United States,United States
+s185,Movie,Hidden Story Empire,2013,Brazil,Brazil
+s186,Movie,Lost,2019,Turkey,Turkey
+s187,Movie,Crown,2017,France,France
+s188,Movie,Night Voice Love,2014,"France, Germany, Nigeria",France
+s188,Movie,Night Voice Love,2014,"France, Germany, Nigeria",Germany
+s188,Movie,Night Voice Love,2014,"France, Germany, Nigeria",Nigeria
+s189,Movie,Dream,2009,"Egypt, South Korea, United Kingdom",Egypt
+s189,Movie,Dream,2009,"Egypt, South Korea, United Kingdom",South Korea
+s189,Movie,Dream,2009,"Egypt, South Korea, United Kingdom",United Kingdom
+s190,Movie,Love,2005,India,India
+s191,Tv Show,Code,2012,"Canada, Japan",Canada
+s191,Tv Show,Code,2012,"Canada, Japan",Japan
+s192,Movie,Letter Code,2020,"United States, Nigeria",United States
+s192,Movie,Letter Code,2020,"United States, Nigeria",Nigeria
+s193,Movie,Heart,2016,"Canada, United Kingdom",Canada
+s193,Movie,Heart,2016,"Canada, United Kingdom",United Kingdom
+s194,Movie,Empire,2007,Turkey,Turkey
+s195,Movie,Family Secret Code,2016,"Argentina, Japan",Argentina
+s195,Movie,Family Secret Code,2016,"Argentina, Japan",Japan
+s196,Movie,Crown,2017,"France, Brazil",France
+s196,Movie,Crown,2017,"France, Brazil",Brazil
+s197,Movie,Shadow Soul,2009,Japan,Japan
+s198,Movie,Hidden Family,2015,"France, Philippines, Indonesia",France
+s198,Movie,Hidden Family,2015,"France, Philippines, Indonesia",Philippines
+s198,Movie,Hidden Family,2015,"France, Philippines, Indonesia",Indonesia
+s199,Tv Show,Heart Ocean Ocean,2015,Unknown,Unknown
+s200,Tv Show,Friend Hidden Lost,2008,Thailand,Thailand
+s201,Movie,Secret Wild Crown,2017,"Indonesia, Thailand",Indonesia
+s201,Movie,Secret Wild Crown,2017,"Indonesia, Thailand",Thailand
+s202,Movie,Mirror,2018,"South Korea, Canada",South Korea
+s202,Movie,Mirror,2018,"South Korea, Canada",Canada
+s203,Tv Show,Crown Letter Storm,2021,Nigeria,Nigeria
+s204,Movie,Light,2021,"Argentina, Spain",Argentina
+s204,Movie,Light,2021,"Argentina, Spain",Spain
+s205,Movie,Mirror Hidden Shadow,2006,Japan,Japan
+s206,Movie,Mirror Letter Voice,2009,United Kingdom,United Kingdom
+s207,Movie,Storm Kingdom,2018,"United Kingdom, Indonesia, India",United Kingdom
+s207,Movie,Storm Kingdom,2018,"United Kingdom, Indonesia, India",Indonesia
+s207,Movie,Storm Kingdom,2018,"United Kingdom, Indonesia, India",India
+s208,Tv Show,Kingdom Kingdom,2018,Mexico,Mexico
+s209,Movie,Fire Kingdom Wild,2018,Canada,Canada
+s210,Movie,Empire Hidden Light,2024,"Brazil, Australia",Brazil
+s210,Movie,Empire Hidden Light,2024,"Brazil, Australia",Australia
+s211,Movie,Secret Fire,2018,Italy,Italy
+s212,Tv Show,Wild Love,2021,"United Kingdom, Philippines, United States",United Kingdom
+s212,Tv Show,Wild Love,2021,"United Kingdom, Philippines, United States",Philippines
+s212,Tv Show,Wild Love,2021,"United Kingdom, Philippines, United States",United States
+s213,Movie,Wild Heart Storm,2020,"Nigeria, United States",Nigeria
+s213,Movie,Wild Heart Storm,2020,"Nigeria, United States",United States
+s214,Movie,Light Night Mirror,2018,United Kingdom,United Kingdom
+s215,Tv Show,Crown,2013,Turkey,Turkey
+s216,Movie,Heart Friend,2019,"Canada, Spain",Canada
+s216,Movie,Heart Friend,2019,"Canada, Spain",Spain
+s217,Movie,Love Light Game,2010,"United States, Spain",United States
+s217,Movie,Love Light Game,2010,"United States, Spain",Spain
+s218,Movie,Story Soul,2013,France,France
+s219,Tv Show,Fire,2012,"South Korea, Japan",South Korea
+s219,Tv Show,Fire,2012,"South Korea, Japan",Japan
+s220,Tv Show,Crown Friend Wild,2015,"Thailand, United States, Italy",Thailand
+s220,Tv Show,Crown Friend Wild,2015,"Thailand, United States, Italy",United States
+s220,Tv Show,Crown Friend Wild,2015,"Thailand, United States, Italy",Italy
+s221,Movie,Letter Dream Ocean,2024,"Italy, Germany, France",Italy
+s221,Movie,Letter Dream Ocean,2024,"Italy, Germany, France",Germany
+s221,Movie,Letter Dream Ocean,2024,"Italy, Germany, France",France
+s222,Movie,Dream,2003,"Italy, Indonesia, Australia",Italy
+s222,Movie,Dream,2003,"Italy, Indonesia, Australia",Indonesia
+s222,Movie,Dream,2003,"Italy, Indonesia, Australia",Australia
+s223,Movie,Heart Last Hidden,2019,"Canada, Japan, France",Canada
+s223,Movie,Heart Last Hidden,2019,"Canada, Japan, France",Japan
+s223,Movie,Heart Last Hidden,2019,"Canada, Japan, France",France
+s224,Tv Show,Fire Voice,2005,"Philippines, Nigeria",Philippines
+s224,Tv Show,Fire Voice,2005,"Philippines, Nigeria",Nigeria
+s225,Tv Show,Hidden Lost Crown,2012,Unknown,Unknown
+s226,Movie,Shadow Mirror Dream,2021,"Indonesia, Australia, Philippines",Indonesia
+s226,Movie,Shadow Mirror Dream,2021,"Indonesia, Australia, Philippines",Australia
+s226,Movie,Shadow Mirror Dream,2021,"Indonesia, Australia, Philippines",Philippines
+s227,Movie,Soul Love,2015,"Indonesia, Germany, Argentina",Indonesia
+s227,Movie,Soul Love,2015,"Indonesia, Germany, Argentina",Germany
+s227,Movie,Soul Love,2015,"Indonesia, Germany, Argentina",Argentina
+s228,Tv Show,Love Last,2008,"Australia, Nigeria",Australia
+s228,Tv Show,Love Last,2008,"Australia, Nigeria",Nigeria
+s229,Movie,Heart,2010,Spain,Spain
+s230,Movie,Light,2019,"Germany, Egypt, Canada",Germany
+s230,Movie,Light,2019,"Germany, Egypt, Canada",Egypt
+s230,Movie,Light,2019,"Germany, Egypt, Canada",Canada
+s231,Movie,Heart Wild,2010,"United States, Philippines",United States
+s231,Movie,Heart Wild,2010,"United States, Philippines",Philippines
+s232,Movie,Heart Fire,2016,"Germany, Argentina",Germany
+s232,Movie,Heart Fire,2016,"Germany, Argentina",Argentina
+s233,Movie,Lost Night,2015,"Nigeria, Thailand, Brazil",Nigeria
+s233,Movie,Lost Night,2015,"Nigeria, Thailand, Brazil",Thailand
+s233,Movie,Lost Night,2015,"Nigeria, Thailand, Brazil",Brazil
+s234,Movie,Heart Storm,2011,"Japan, Australia",Japan
+s234,Movie,Heart Storm,2011,"Japan, Australia",Australia
+s235,Movie,Family Empire Kingdom,2024,"Italy, Indonesia",Italy
+s235,Movie,Family Empire Kingdom,2024,"Italy, Indonesia",Indonesia
+s236,Tv Show,Storm Kingdom Last,2018,"Germany, United Kingdom, France",Germany
+s236,Tv Show,Storm Kingdom Last,2018,"Germany, United Kingdom, France",United Kingdom
+s236,Tv Show,Storm Kingdom Last,2018,"Germany, United Kingdom, France",France
+s237,Movie,Night Empire Storm,2002,Nigeria,Nigeria
+s238,Tv Show,Family Night Dream,2016,"Thailand, Spain",Thailand
+s238,Tv Show,Family Night Dream,2016,"Thailand, Spain",Spain
+s239,Movie,Code,2011,"Spain, United States, Thailand",Spain
+s239,Movie,Code,2011,"Spain, United States, Thailand",United States
+s239,Movie,Code,2011,"Spain, United States, Thailand",Thailand
+s240,Tv Show,Kingdom Kingdom Game,2020,"Germany, Mexico, Thailand",Germany
+s240,Tv Show,Kingdom Kingdom Game,2020,"Germany, Mexico, Thailand",Mexico
+s240,Tv Show,Kingdom Kingdom Game,2020,"Germany, Mexico, Thailand",Thailand
+s241,Movie,Dream Fire,2010,Unknown,Unknown
+s242,Tv Show,Empire,2014,"India, Brazil",India
+s242,Tv Show,Empire,2014,"India, Brazil",Brazil
+s243,Tv Show,Kingdom Shadow,2018,France,France
+s244,Movie,Mirror,2020,Japan,Japan
+s245,Movie,Ocean,2007,"United Kingdom, Brazil",United Kingdom
+s245,Movie,Ocean,2007,"United Kingdom, Brazil",Brazil
+s246,Movie,Wild Friend,2012,Germany,Germany
+s247,Movie,Mirror Family,2012,"Australia, Argentina, United States",Australia
+s247,Movie,Mirror Family,2012,"Australia, Argentina, United States",Argentina
+s247,Movie,Mirror Family,2012,"Australia, Argentina, United States",United States
+s248,Tv Show,Wild Kingdom Lost,2011,"Japan, Philippines",Japan
+s248,Tv Show,Wild Kingdom Lost,2011,"Japan, Philippines",Philippines
+s249,Movie,Love,2024,Australia,Australia
+s250,Tv Show,Code,2017,United Kingdom,United Kingdom
+s251,Movie,Light Game Ocean,2007,"Italy, Japan",Italy
+s251,Movie,Light Game Ocean,2007,"Italy, Japan",Japan
+s252,Tv Show,Secret Code Voice,2020,"Germany, Australia, Argentina",Germany
+s252,Tv Show,Secret Code Voice,2020,"Germany, Australia, Argentina",Australia
+s252,Tv Show,Secret Code Voice,2020,"Germany, Australia, Argentina",Argentina
+s253,Movie,Shadow Hidden,2024,"Thailand, Nigeria",Thailand
+s253,Movie,Shadow Hidden,2024,"Thailand, Nigeria",Nigeria
+s254,Movie,Game Game Last,2021,"Indonesia, Japan, Mexico",Indonesia
+s254,Movie,Game Game Last,2021,"Indonesia, Japan, Mexico",Japan
+s254,Movie,Game Game Last,2021,"Indonesia, Japan, Mexico",Mexico
+s255,Movie,Voice Love,2005,Brazil,Brazil
+s256,Tv Show,Ocean Soul Empire,2012,"Turkey, Germany, United Kingdom",Turkey
+s256,Tv Show,Ocean Soul Empire,2012,"Turkey, Germany, United Kingdom",Germany
+s256,Tv Show,Ocean Soul Empire,2012,"Turkey, Germany, United Kingdom",United Kingdom
+s257,Movie,Wild,2022,"Indonesia, United Kingdom, Japan",Indonesia
+s257,Movie,Wild,2022,"Indonesia, United Kingdom, Japan",United Kingdom
+s257,Movie,Wild,2022,"Indonesia, United Kingdom, Japan",Japan
+s258,Tv Show,Code,2010,"United Kingdom, Japan, India",United Kingdom
+s258,Tv Show,Code,2010,"United Kingdom, Japan, India",Japan
+s258,Tv Show,Code,2010,"United Kingdom, Japan, India",India
+s259,Movie,Lost Mirror,2017,"United States, Turkey, Nigeria",United States
+s259,Movie,Lost Mirror,2017,"United States, Turkey, Nigeria",Turkey
+s259,Movie,Lost Mirror,2017,"United States, Turkey, Nigeria",Nigeria
+s260,Movie,Empire,2019,"Turkey, Spain, Philippines",Turkey
+s260,Movie,Empire,2019,"Turkey, Spain, Philippines",Spain
+s260,Movie,Empire,2019,"Turkey, Spain, Philippines",Philippines
+s261,Movie,Wild Dream,2009,Unknown,Unknown
+s262,Tv Show,Wild,2014,"Philippines, Spain, Italy",Philippines
+s262,Tv Show,Wild,2014,"Philippines, Spain, Italy",Spain
+s262,Tv Show,Wild,2014,"Philippines, Spain, Italy",Italy
+s263,Movie,Ocean,1995,Indonesia,Indonesia
+s264,Tv Show,Voice Hidden,2008,Unknown,Unknown
+s265,Movie,Empire Dream,2013,Canada,Canada
+s266,Tv Show,Story,2007,Philippines,Philippines
+s267,Movie,Friend Crown Soul,2024,"India, Thailand, Turkey",India
+s267,Movie,Friend Crown Soul,2024,"India, Thailand, Turkey",Thailand
+s267,Movie,Friend Crown Soul,2024,"India, Thailand, Turkey",Turkey
+s268,Tv Show,Family Story,2006,"Thailand, South Korea, Turkey",Thailand
+s268,Tv Show,Family Story,2006,"Thailand, South Korea, Turkey",South Korea
+s268,Tv Show,Family Story,2006,"Thailand, South Korea, Turkey",Turkey
+s269,Movie,Dream Storm,2012,"Australia, United Kingdom, Nigeria",Australia
+s269,Movie,Dream Storm,2012,"Australia, United Kingdom, Nigeria",United Kingdom
+s269,Movie,Dream Storm,2012,"Australia, United Kingdom, Nigeria",Nigeria
+s270,Tv Show,Light Night Story,2015,"Mexico, Canada",Mexico
+s270,Tv Show,Light Night Story,2015,"Mexico, Canada",Canada
+s271,Movie,Wild Friend,2023,"Argentina, United Kingdom",Argentina
+s271,Movie,Wild Friend,2023,"Argentina, United Kingdom",United Kingdom
+s272,Movie,Storm,2006,Canada,Canada
+s273,Movie,Secret Code,2021,"Nigeria, Italy",Nigeria
+s273,Movie,Secret Code,2021,"Nigeria, Italy",Italy
+s274,Tv Show,Friend Dream Hidden,2015,"Egypt, Philippines, Canada",Egypt
+s274,Tv Show,Friend Dream Hidden,2015,"Egypt, Philippines, Canada",Philippines
+s274,Tv Show,Friend Dream Hidden,2015,"Egypt, Philippines, Canada",Canada
+s275,Movie,Mirror,2009,France,France
+s276,Movie,Secret Kingdom,2017,"Egypt, Philippines, India",Egypt
+s276,Movie,Secret Kingdom,2017,"Egypt, Philippines, India",Philippines
+s276,Movie,Secret Kingdom,2017,"Egypt, Philippines, India",India
+s277,Tv Show,Soul,2016,"United Kingdom, South Korea",United Kingdom
+s277,Tv Show,Soul,2016,"United Kingdom, South Korea",South Korea
+s278,Movie,Dream Secret,2011,"Canada, Japan",Canada
+s278,Movie,Dream Secret,2011,"Canada, Japan",Japan
+s279,Movie,Heart Mirror,2015,"South Korea, France, India",South Korea
+s279,Movie,Heart Mirror,2015,"South Korea, France, India",France
+s279,Movie,Heart Mirror,2015,"South Korea, France, India",India
+s280,Movie,Love,2012,"France, Brazil, Philippines",France
+s280,Movie,Love,2012,"France, Brazil, Philippines",Brazil
+s280,Movie,Love,2012,"France, Brazil, Philippines",Philippines
+s281,Movie,Fire,2015,"Indonesia, Spain",Indonesia
+s281,Movie,Fire,2015,"Indonesia, Spain",Spain
+s282,Movie,Crown Love Kingdom,2018,"Argentina, Australia, Mexico",Argentina
+s282,Movie,Crown Love Kingdom,2018,"Argentina, Australia, Mexico",Australia
+s282,Movie,Crown Love Kingdom,2018,"Argentina, Australia, Mexico",Mexico
+s283,Movie,Light Storm,2024,"Turkey, Canada",Turkey
+s283,Movie,Light Storm,2024,"Turkey, Canada",Canada
+s284,Movie,Heart Family,2007,"Thailand, United Kingdom",Thailand
+s284,Movie,Heart Family,2007,"Thailand, United Kingdom",United Kingdom
+s285,Tv Show,Empire Secret,2024,United Kingdom,United Kingdom
+s286,Movie,Story Hidden,2003,France,France
+s287,Movie,Ocean Family Lost,2014,"Australia, United Kingdom",Australia
+s287,Movie,Ocean Family Lost,2014,"Australia, United Kingdom",United Kingdom
+s288,Tv Show,Shadow,2018,"Brazil, Turkey",Brazil
+s288,Tv Show,Shadow,2018,"Brazil, Turkey",Turkey
+s289,Movie,Voice Night,2016,Egypt,Egypt
+s290,Movie,Wild Family,2011,"Thailand, Indonesia",Thailand
+s290,Movie,Wild Family,2011,"Thailand, Indonesia",Indonesia
+s291,Tv Show,Letter Letter Last,2013,Thailand,Thailand
+s292,Tv Show,Mirror Secret Voice,2012,"Indonesia, Germany, India",Indonesia
+s292,Tv Show,Mirror Secret Voice,2012,"Indonesia, Germany, India",Germany
+s292,Tv Show,Mirror Secret Voice,2012,"Indonesia, Germany, India",India
+s293,Movie,Soul,2011,"Japan, Canada, South Korea",Japan
+s293,Movie,Soul,2011,"Japan, Canada, South Korea",Canada
+s293,Movie,Soul,2011,"Japan, Canada, South Korea",South Korea
+s294,Tv Show,Empire Night,2020,France,France
+s295,Movie,Hidden Heart,2017,"Argentina, Turkey",Argentina
+s295,Movie,Hidden Heart,2017,"Argentina, Turkey",Turkey
+s296,Movie,Friend Love,2010,"Brazil, Canada, Philippines",Brazil
+s296,Movie,Friend Love,2010,"Brazil, Canada, Philippines",Canada
+s296,Movie,Friend Love,2010,"Brazil, Canada, Philippines",Philippines
+s297,Movie,Light,2020,"France, Japan, Indonesia",France
+s297,Movie,Light,2020,"France, Japan, Indonesia",Japan
+s297,Movie,Light,2020,"France, Japan, Indonesia",Indonesia
+s298,Movie,Storm,2016,Turkey,Turkey
+s299,Tv Show,Fire,2019,"Germany, Japan, India",Germany
+s299,Tv Show,Fire,2019,"Germany, Japan, India",Japan
+s299,Tv Show,Fire,2019,"Germany, Japan, India",India
+s300,Tv Show,Kingdom Last Night,2018,Thailand,Thailand
+s301,Movie,Storm Empire Code,2010,"France, Canada",France
+s301,Movie,Storm Empire Code,2010,"France, Canada",Canada
+s302,Movie,Family Mirror Lost,2011,"Argentina, United States, India",Argentina
+s302,Movie,Family Mirror Lost,2011,"Argentina, United States, India",United States
+s302,Movie,Family Mirror Lost,2011,"Argentina, United States, India",India
+s303,Tv Show,Soul Family Light,2019,"Philippines, India",Philippines
+s303,Tv Show,Soul Family Light,2019,"Philippines, India",India
+s304,Movie,Empire Love Love,2018,"Turkey, Brazil, Japan",Turkey
+s304,Movie,Empire Love Love,2018,"Turkey, Brazil, Japan",Brazil
+s304,Movie,Empire Love Love,2018,"Turkey, Brazil, Japan",Japan
+s305,Movie,Love,2014,Indonesia,Indonesia
+s306,Movie,Story,2015,"Germany, Nigeria, Argentina",Germany
+s306,Movie,Story,2015,"Germany, Nigeria, Argentina",Nigeria
+s306,Movie,Story,2015,"Germany, Nigeria, Argentina",Argentina
+s307,Movie,Storm,2022,"Japan, Australia, Thailand",Japan
+s307,Movie,Storm,2022,"Japan, Australia, Thailand",Australia
+s307,Movie,Storm,2022,"Japan, Australia, Thailand",Thailand
+s308,Movie,Light,2011,Italy,Italy
+s309,Tv Show,Story,2018,"Brazil, Italy, France",Brazil
+s309,Tv Show,Story,2018,"Brazil, Italy, France",Italy
+s309,Tv Show,Story,2018,"Brazil, Italy, France",France
+s310,Tv Show,Kingdom,2013,"Australia, South Korea",Australia
+s310,Tv Show,Kingdom,2013,"Australia, South Korea",South Korea
+s311,Movie,Last,2013,"Canada, Philippines, Thailand",Canada
+s311,Movie,Last,2013,"Canada, Philippines, Thailand",Philippines
+s311,Movie,Last,2013,"Canada, Philippines, Thailand",Thailand
+s312,Movie,Mirror Game,2021,India,India
+s313,Movie,Letter Shadow Dream,2019,"Canada, Argentina",Canada
+s313,Movie,Letter Shadow Dream,2019,"Canada, Argentina",Argentina
+s314,Movie,Storm Family,2019,Mexico,Mexico
+s315,Tv Show,Code Crown Love,2022,"France, South Korea, Brazil",France
+s315,Tv Show,Code Crown Love,2022,"France, South Korea, Brazil",South Korea
+s315,Tv Show,Code Crown Love,2022,"France, South Korea, Brazil",Brazil
+s316,Movie,Soul Light,2015,"Nigeria, Philippines",Nigeria
+s316,Movie,Soul Light,2015,"Nigeria, Philippines",Philippines
+s317,Tv Show,Empire Empire,2019,"South Korea, Egypt, Philippines",South Korea
+s317,Tv Show,Empire Empire,2019,"South Korea, Egypt, Philippines",Egypt
+s317,Tv Show,Empire Empire,2019,"South Korea, Egypt, Philippines",Philippines
+s318,Movie,Mirror Storm,2013,"Brazil, Italy, Philippines",Brazil
+s318,Movie,Mirror Storm,2013,"Brazil, Italy, Philippines",Italy
+s318,Movie,Mirror Storm,2013,"Brazil, Italy, Philippines",Philippines
+s319,Tv Show,Story Friend,2016,"Canada, Philippines",Canada
+s319,Tv Show,Story Friend,2016,"Canada, Philippines",Philippines
+s320,Movie,Ocean Night,2014,"Canada, Thailand, Mexico",Canada
+s320,Movie,Ocean Night,2014,"Canada, Thailand, Mexico",Thailand
+s320,Movie,Ocean Night,2014,"Canada, Thailand, Mexico",Mexico
+s321,Movie,Wild Soul Secret,2015,"Argentina, Brazil, Japan",Argentina
+s321,Movie,Wild Soul Secret,2015,"Argentina, Brazil, Japan",Brazil
+s321,Movie,Wild Soul Secret,2015,"Argentina, Brazil, Japan",Japan
+s322,Movie,Family,2018,"Nigeria, Spain, Germany",Nigeria
+s322,Movie,Family,2018,"Nigeria, Spain, Germany",Spain
+s322,Movie,Family,2018,"Nigeria, Spain, Germany",Germany
+s323,Movie,Soul Crown Light,2010,France,France
+s324,Tv Show,Night Ocean,2024,United States,United States
+s325,Movie,Hidden Wild,2008,South Korea,South Korea
+s326,Movie,Storm Game Shadow,2007,"Indonesia, Italy",Indonesia
+s326,Movie,Storm Game Shadow,2007,"Indonesia, Italy",Italy
+s327,Movie,Night,2021,"India, Mexico",India
+s327,Movie,Night,2021,"India, Mexico",Mexico
+s328,Movie,Wild,2019,"Australia, South Korea, United States",Australia
+s328,Movie,Wild,2019,"Australia, South Korea, United States",South Korea
+s328,Movie,Wild,2019,"Australia, South Korea, United States",United States
+s329,Movie,Game Lost Friend,2018,Japan,Japan
+s330,Tv Show,Soul Letter Secret,2018,Spain,Spain
+s331,Tv Show,Crown Lost,2014,Unknown,Unknown
+s332,Movie,Empire,2009,"Philippines, Spain, Nigeria",Philippines
+s332,Movie,Empire,2009,"Philippines, Spain, Nigeria",Spain
+s332,Movie,Empire,2009,"Philippines, Spain, Nigeria",Nigeria
+s333,Tv Show,Letter,2015,"Japan, Canada, Australia",Japan
+s333,Tv Show,Letter,2015,"Japan, Canada, Australia",Canada
+s333,Tv Show,Letter,2015,"Japan, Canada, Australia",Australia
+s334,Movie,Heart,2010,"Mexico, Argentina",Mexico
+s334,Movie,Heart,2010,"Mexico, Argentina",Argentina
+s335,Movie,Friend,2020,Japan,Japan
+s336,Tv Show,Lost Fire,2014,"Germany, Turkey, Australia",Germany
+s336,Tv Show,Lost Fire,2014,"Germany, Turkey, Australia",Turkey
+s336,Tv Show,Lost Fire,2014,"Germany, Turkey, Australia",Australia
+s337,Movie,Game Storm,2010,Unknown,Unknown
+s338,Movie,Letter,2013,"Germany, Thailand, Brazil",Germany
+s338,Movie,Letter,2013,"Germany, Thailand, Brazil",Thailand
+s338,Movie,Letter,2013,"Germany, Thailand, Brazil",Brazil
+s339,Movie,Family Family,2017,"Turkey, Egypt, Japan",Turkey
+s339,Movie,Family Family,2017,"Turkey, Egypt, Japan",Egypt
+s339,Movie,Family Family,2017,"Turkey, Egypt, Japan",Japan
+s340,Movie,Ocean Kingdom,2011,Unknown,Unknown
+s341,Movie,Voice Code,2010,"United Kingdom, Mexico, Japan",United Kingdom
+s341,Movie,Voice Code,2010,"United Kingdom, Mexico, Japan",Mexico
+s341,Movie,Voice Code,2010,"United Kingdom, Mexico, Japan",Japan
+s342,Tv Show,Shadow Dream,2016,"France, Brazil, Egypt",France
+s342,Tv Show,Shadow Dream,2016,"France, Brazil, Egypt",Brazil
+s342,Tv Show,Shadow Dream,2016,"France, Brazil, Egypt",Egypt
+s343,Movie,Wild,2016,Indonesia,Indonesia
+s344,Tv Show,Hidden Soul Friend,2011,"Thailand, Canada",Thailand
+s344,Tv Show,Hidden Soul Friend,2011,"Thailand, Canada",Canada
+s345,Tv Show,Ocean Mirror,2012,"Italy, Brazil",Italy
+s345,Tv Show,Ocean Mirror,2012,"Italy, Brazil",Brazil
+s346,Movie,Kingdom,2016,"Egypt, Thailand",Egypt
+s346,Movie,Kingdom,2016,"Egypt, Thailand",Thailand
+s347,Movie,Friend Friend,2006,United Kingdom,United Kingdom
+s348,Movie,Mirror Soul Love,2006,"Brazil, Indonesia",Brazil
+s348,Movie,Mirror Soul Love,2006,"Brazil, Indonesia",Indonesia
+s349,Movie,Family Voice,2010,"Spain, Germany",Spain
+s349,Movie,Family Voice,2010,"Spain, Germany",Germany
+s350,Movie,Light Friend Crown,2013,"Spain, Argentina, Turkey",Spain
+s350,Movie,Light Friend Crown,2013,"Spain, Argentina, Turkey",Argentina
+s350,Movie,Light Friend Crown,2013,"Spain, Argentina, Turkey",Turkey
+s351,Movie,Family,2016,"Italy, Brazil",Italy
+s351,Movie,Family,2016,"Italy, Brazil",Brazil
+s352,Movie,Wild Mirror Secret,2023,Turkey,Turkey
+s353,Movie,Letter Night Fire,2020,"Mexico, France",Mexico
+s353,Movie,Letter Night Fire,2020,"Mexico, France",France
+s354,Tv Show,Storm Fire Storm,2014,"Canada, India",Canada
+s354,Tv Show,Storm Fire Storm,2014,"Canada, India",India
+s355,Movie,Soul Voice Letter,2014,"Mexico, Egypt",Mexico
+s355,Movie,Soul Voice Letter,2014,"Mexico, Egypt",Egypt
+s356,Movie,Shadow,2008,Egypt,Egypt
+s357,Movie,Crown Crown Secret,2014,Unknown,Unknown
+s358,Movie,Last,2013,"South Korea, Germany",South Korea
+s358,Movie,Last,2013,"South Korea, Germany",Germany
+s359,Tv Show,Fire Letter,2016,Thailand,Thailand
+s360,Movie,Heart,2010,"Egypt, Argentina, Philippines",Egypt
+s360,Movie,Heart,2010,"Egypt, Argentina, Philippines",Argentina
+s360,Movie,Heart,2010,"Egypt, Argentina, Philippines",Philippines
+s361,Tv Show,Ocean Light,2018,"United Kingdom, Spain",United Kingdom
+s361,Tv Show,Ocean Light,2018,"United Kingdom, Spain",Spain
+s362,Movie,Secret,2024,"Egypt, Argentina, Germany",Egypt
+s362,Movie,Secret,2024,"Egypt, Argentina, Germany",Argentina
+s362,Movie,Secret,2024,"Egypt, Argentina, Germany",Germany
+s363,Movie,Friend,2014,"Germany, Canada",Germany
+s363,Movie,Friend,2014,"Germany, Canada",Canada
+s364,Movie,Night Love Hidden,2017,"Nigeria, France",Nigeria
+s364,Movie,Night Love Hidden,2017,"Nigeria, France",France
+s365,Movie,Empire Crown,2019,Mexico,Mexico
+s366,Movie,Game Soul,2012,Nigeria,Nigeria
+s367,Movie,Shadow Love Mirror,2016,"Argentina, Philippines, Germany",Argentina
+s367,Movie,Shadow Love Mirror,2016,"Argentina, Philippines, Germany",Philippines
+s367,Movie,Shadow Love Mirror,2016,"Argentina, Philippines, Germany",Germany
+s368,Movie,Kingdom,2015,"Egypt, Mexico, Australia",Egypt
+s368,Movie,Kingdom,2015,"Egypt, Mexico, Australia",Mexico
+s368,Movie,Kingdom,2015,"Egypt, Mexico, Australia",Australia
+s369,Movie,Shadow,2015,"Thailand, France",Thailand
+s369,Movie,Shadow,2015,"Thailand, France",France
+s370,Tv Show,Dream Family Heart,2010,Brazil,Brazil
+s371,Tv Show,Heart,2015,"Indonesia, Brazil",Indonesia
+s371,Tv Show,Heart,2015,"Indonesia, Brazil",Brazil
+s372,Movie,Shadow Story,2017,"Philippines, Argentina",Philippines
+s372,Movie,Shadow Story,2017,"Philippines, Argentina",Argentina
+s373,Movie,Dream Mirror,2023,"Egypt, Mexico",Egypt
+s373,Movie,Dream Mirror,2023,"Egypt, Mexico",Mexico
+s374,Movie,Crown Friend Empire,2020,"Australia, India",Australia
+s374,Movie,Crown Friend Empire,2020,"Australia, India",India
+s375,Tv Show,Love,2024,Unknown,Unknown
+s376,Movie,Night,2010,"United States, Spain",United States
+s376,Movie,Night,2010,"United States, Spain",Spain
+s377,Movie,Game Night Letter,2020,"Australia, United States, Argentina",Australia
+s377,Movie,Game Night Letter,2020,"Australia, United States, Argentina",United States
+s377,Movie,Game Night Letter,2020,"Australia, United States, Argentina",Argentina
+s378,Tv Show,Voice,2016,"Nigeria, Mexico, Italy",Nigeria
+s378,Tv Show,Voice,2016,"Nigeria, Mexico, Italy",Mexico
+s378,Tv Show,Voice,2016,"Nigeria, Mexico, Italy",Italy
+s379,Tv Show,Night Dream Kingdom,2024,"Turkey, France, Mexico",Turkey
+s379,Tv Show,Night Dream Kingdom,2024,"Turkey, France, Mexico",France
+s379,Tv Show,Night Dream Kingdom,2024,"Turkey, France, Mexico",Mexico
+s380,Movie,Hidden Soul Secret,2010,"Indonesia, Germany, Spain",Indonesia
+s380,Movie,Hidden Soul Secret,2010,"Indonesia, Germany, Spain",Germany
+s380,Movie,Hidden Soul Secret,2010,"Indonesia, Germany, Spain",Spain
+s381,Movie,Letter,2009,"Thailand, Spain, Australia",Thailand
+s381,Movie,Letter,2009,"Thailand, Spain, Australia",Spain
+s381,Movie,Letter,2009,"Thailand, Spain, Australia",Australia
+s382,Movie,Letter,2011,"United Kingdom, Australia",United Kingdom
+s382,Movie,Letter,2011,"United Kingdom, Australia",Australia
+s383,Movie,Mirror Voice,2002,"France, Argentina, Egypt",France
+s383,Movie,Mirror Voice,2002,"France, Argentina, Egypt",Argentina
+s383,Movie,Mirror Voice,2002,"France, Argentina, Egypt",Egypt
+s384,Movie,Crown Soul,2011,"Italy, India, Mexico",Italy
+s384,Movie,Crown Soul,2011,"Italy, India, Mexico",India
+s384,Movie,Crown Soul,2011,"Italy, India, Mexico",Mexico
+s385,Movie,Voice,2010,"South Korea, Philippines, Nigeria",South Korea
+s385,Movie,Voice,2010,"South Korea, Philippines, Nigeria",Philippines
+s385,Movie,Voice,2010,"South Korea, Philippines, Nigeria",Nigeria
+s386,Movie,Kingdom Game,2015,Indonesia,Indonesia
+s387,Tv Show,Ocean Letter Crown,2017,Germany,Germany
+s388,Movie,Secret,2024,"Germany, United Kingdom",Germany
+s388,Movie,Secret,2024,"Germany, United Kingdom",United Kingdom
+s389,Tv Show,Hidden,2020,United States,United States
+s390,Tv Show,Crown,2011,"India, Brazil",India
+s390,Tv Show,Crown,2011,"India, Brazil",Brazil
+s391,Movie,Light Love Game,2009,Australia,Australia
+s392,Tv Show,Hidden Storm Story,2017,"France, Indonesia, Nigeria",France
+s392,Tv Show,Hidden Storm Story,2017,"France, Indonesia, Nigeria",Indonesia
+s392,Tv Show,Hidden Storm Story,2017,"France, Indonesia, Nigeria",Nigeria
+s393,Movie,Mirror,2007,"Brazil, Germany, Argentina",Brazil
+s393,Movie,Mirror,2007,"Brazil, Germany, Argentina",Germany
+s393,Movie,Mirror,2007,"Brazil, Germany, Argentina",Argentina
+s394,Movie,Night Storm Shadow,2024,"Thailand, United Kingdom",Thailand
+s394,Movie,Night Storm Shadow,2024,"Thailand, United Kingdom",United Kingdom
+s395,Tv Show,Kingdom Story,2022,"Australia, France",Australia
+s395,Tv Show,Kingdom Story,2022,"Australia, France",France
+s396,Movie,Dream Fire Lost,2012,"France, Indonesia, Canada",France
+s396,Movie,Dream Fire Lost,2012,"France, Indonesia, Canada",Indonesia
+s396,Movie,Dream Fire Lost,2012,"France, Indonesia, Canada",Canada
+s397,Tv Show,Friend Last Lost,2004,"India, Brazil, Italy",India
+s397,Tv Show,Friend Last Lost,2004,"India, Brazil, Italy",Brazil
+s397,Tv Show,Friend Last Lost,2004,"India, Brazil, Italy",Italy
+s398,Tv Show,Crown,2023,Spain,Spain
+s399,Movie,Shadow,2014,"India, Brazil",India
+s399,Movie,Shadow,2014,"India, Brazil",Brazil
+s400,Movie,Crown,2022,Unknown,Unknown
+s401,Tv Show,Love Fire,2005,"United States, Argentina",United States
+s401,Tv Show,Love Fire,2005,"United States, Argentina",Argentina
+s402,Tv Show,Storm,2011,"Italy, Nigeria, Australia",Italy
+s402,Tv Show,Storm,2011,"Italy, Nigeria, Australia",Nigeria
+s402,Tv Show,Storm,2011,"Italy, Nigeria, Australia",Australia
+s403,Tv Show,Ocean Light Light,2015,United Kingdom,United Kingdom
+s404,Movie,Secret Story,2015,"Spain, Philippines, Argentina",Spain
+s404,Movie,Secret Story,2015,"Spain, Philippines, Argentina",Philippines
+s404,Movie,Secret Story,2015,"Spain, Philippines, Argentina",Argentina
+s405,Movie,Code,2012,"India, United States",India
+s405,Movie,Code,2012,"India, United States",United States
+s406,Movie,Story,2018,"Japan, Brazil",Japan
+s406,Movie,Story,2018,"Japan, Brazil",Brazil
+s407,Tv Show,Love,2008,"Philippines, Italy",Philippines
+s407,Tv Show,Love,2008,"Philippines, Italy",Italy
+s408,Movie,Friend Last Night,2014,"Philippines, United Kingdom, Canada",Philippines
+s408,Movie,Friend Last Night,2014,"Philippines, United Kingdom, Canada",United Kingdom
+s408,Movie,Friend Last Night,2014,"Philippines, United Kingdom, Canada",Canada
+s409,Tv Show,Dream Heart Dream,2015,Argentina,Argentina
+s410,Movie,Night,2018,"Italy, Argentina",Italy
+s410,Movie,Night,2018,"Italy, Argentina",Argentina
+s411,Movie,Last,2019,"Spain, Japan",Spain
+s411,Movie,Last,2019,"Spain, Japan",Japan
+s412,Movie,Letter Light Last,2008,"United States, Mexico",United States
+s412,Movie,Letter Light Last,2008,"United States, Mexico",Mexico
+s413,Tv Show,Kingdom,2005,"Argentina, Philippines, Brazil",Argentina
+s413,Tv Show,Kingdom,2005,"Argentina, Philippines, Brazil",Philippines
+s413,Tv Show,Kingdom,2005,"Argentina, Philippines, Brazil",Brazil
+s414,Movie,Shadow Code Night,2022,"Brazil, Spain",Brazil
+s414,Movie,Shadow Code Night,2022,"Brazil, Spain",Spain
+s415,Tv Show,Secret,2016,Egypt,Egypt
+s416,Movie,Crown,2010,Mexico,Mexico
+s417,Movie,Kingdom Story,2024,Mexico,Mexico
+s418,Movie,Family Last Lost,2015,Nigeria,Nigeria
+s419,Movie,Code Dream,2022,"Italy, Argentina, Turkey",Italy
+s419,Movie,Code Dream,2022,"Italy, Argentina, Turkey",Argentina
+s419,Movie,Code Dream,2022,"Italy, Argentina, Turkey",Turkey
+s420,Movie,Wild Hidden Light,2015,"Brazil, Italy, Argentina",Brazil
+s420,Movie,Wild Hidden Light,2015,"Brazil, Italy, Argentina",Italy
+s420,Movie,Wild Hidden Light,2015,"Brazil, Italy, Argentina",Argentina
+s421,Movie,Kingdom Lost Kingdom,2024,"United Kingdom, Philippines",United Kingdom
+s421,Movie,Kingdom Lost Kingdom,2024,"United Kingdom, Philippines",Philippines
+s422,Movie,Fire,2024,Argentina,Argentina
+s423,Movie,Family Crown,2013,"United States, Philippines",United States
+s423,Movie,Family Crown,2013,"United States, Philippines",Philippines
+s424,Tv Show,Voice,2020,"Japan, Spain",Japan
+s424,Tv Show,Voice,2020,"Japan, Spain",Spain
+s425,Movie,Empire,2018,"Egypt, Japan, Thailand",Egypt
+s425,Movie,Empire,2018,"Egypt, Japan, Thailand",Japan
+s425,Movie,Empire,2018,"Egypt, Japan, Thailand",Thailand
+s426,Movie,Letter Dream Secret,2023,Unknown,Unknown
+s427,Movie,Hidden,2009,"Mexico, France",Mexico
+s427,Movie,Hidden,2009,"Mexico, France",France
+s428,Movie,Friend Letter Crown,2019,"Spain, France",Spain
+s428,Movie,Friend Letter Crown,2019,"Spain, France",France
+s429,Movie,Shadow Empire Heart,2021,"France, Spain, Nigeria",France
+s429,Movie,Shadow Empire Heart,2021,"France, Spain, Nigeria",Spain
+s429,Movie,Shadow Empire Heart,2021,"France, Spain, Nigeria",Nigeria
+s430,Movie,Hidden,2004,"Turkey, Philippines",Turkey
+s430,Movie,Hidden,2004,"Turkey, Philippines",Philippines
+s431,Movie,Letter,2007,"Mexico, Argentina",Mexico
+s431,Movie,Letter,2007,"Mexico, Argentina",Argentina
+s432,Movie,Shadow,2002,"Mexico, Indonesia",Mexico
+s432,Movie,Shadow,2002,"Mexico, Indonesia",Indonesia
+s433,Tv Show,Code Soul Dream,2013,"United States, South Korea",United States
+s433,Tv Show,Code Soul Dream,2013,"United States, South Korea",South Korea
+s434,Movie,Storm,2019,"Nigeria, Thailand",Nigeria
+s434,Movie,Storm,2019,"Nigeria, Thailand",Thailand
+s435,Tv Show,Night Last,2024,United Kingdom,United Kingdom
+s436,Movie,Night Lost Heart,2015,Germany,Germany
+s437,Movie,Last,2024,"Japan, United States",Japan
+s437,Movie,Last,2024,"Japan, United States",United States
+s438,Movie,Kingdom,2006,"Brazil, Spain",Brazil
+s438,Movie,Kingdom,2006,"Brazil, Spain",Spain
+s439,Movie,Kingdom Mirror Night,2004,"Egypt, Nigeria, Italy",Egypt
+s439,Movie,Kingdom Mirror Night,2004,"Egypt, Nigeria, Italy",Nigeria
+s439,Movie,Kingdom Mirror Night,2004,"Egypt, Nigeria, Italy",Italy
+s440,Movie,Fire,2014,Turkey,Turkey
+s441,Tv Show,Family Story Family,2017,"United Kingdom, Japan, Italy",United Kingdom
+s441,Tv Show,Family Story Family,2017,"United Kingdom, Japan, Italy",Japan
+s441,Tv Show,Family Story Family,2017,"United Kingdom, Japan, Italy",Italy
+s442,Movie,Love Light Night,2014,Indonesia,Indonesia
+s443,Tv Show,Last,2002,"Indonesia, France, Japan",Indonesia
+s443,Tv Show,Last,2002,"Indonesia, France, Japan",France
+s443,Tv Show,Last,2002,"Indonesia, France, Japan",Japan
+s444,Movie,Voice Secret,2014,"South Korea, Mexico",South Korea
+s444,Movie,Voice Secret,2014,"South Korea, Mexico",Mexico
+s445,Movie,Soul Dream,2007,Brazil,Brazil
+s446,Tv Show,Light Story,2019,"Mexico, Philippines, France",Mexico
+s446,Tv Show,Light Story,2019,"Mexico, Philippines, France",Philippines
+s446,Tv Show,Light Story,2019,"Mexico, Philippines, France",France
+s447,Movie,Night Family Dream,2017,"Japan, South Korea, Turkey",Japan
+s447,Movie,Night Family Dream,2017,"Japan, South Korea, Turkey",South Korea
+s447,Movie,Night Family Dream,2017,"Japan, South Korea, Turkey",Turkey
+s448,Tv Show,Crown,2009,India,India
+s449,Tv Show,Kingdom Last Storm,2011,Egypt,Egypt
+s450,Tv Show,Kingdom,2008,"Canada, Turkey, United States",Canada
+s450,Tv Show,Kingdom,2008,"Canada, Turkey, United States",Turkey
+s450,Tv Show,Kingdom,2008,"Canada, Turkey, United States",United States
+s451,Tv Show,Story,2014,"Japan, India",Japan
+s451,Tv Show,Story,2014,"Japan, India",India
+s452,Movie,Wild Story,2020,"Argentina, South Korea, Egypt",Argentina
+s452,Movie,Wild Story,2020,"Argentina, South Korea, Egypt",South Korea
+s452,Movie,Wild Story,2020,"Argentina, South Korea, Egypt",Egypt
+s453,Movie,Game,2009,"Germany, South Korea",Germany
+s453,Movie,Game,2009,"Germany, South Korea",South Korea
+s454,Movie,Light Voice,2018,"France, Australia, Nigeria",France
+s454,Movie,Light Voice,2018,"France, Australia, Nigeria",Australia
+s454,Movie,Light Voice,2018,"France, Australia, Nigeria",Nigeria
+s455,Movie,Wild,2011,"Germany, South Korea",Germany
+s455,Movie,Wild,2011,"Germany, South Korea",South Korea
+s456,Tv Show,Story,2010,"Germany, Japan, India",Germany
+s456,Tv Show,Story,2010,"Germany, Japan, India",Japan
+s456,Tv Show,Story,2010,"Germany, Japan, India",India
+s457,Movie,Shadow Light,2014,"Australia, Spain, Italy",Australia
+s457,Movie,Shadow Light,2014,"Australia, Spain, Italy",Spain
+s457,Movie,Shadow Light,2014,"Australia, Spain, Italy",Italy
+s458,Movie,Game Hidden Storm,2008,Canada,Canada
+s459,Movie,Light Light Wild,2011,"United States, Italy, Thailand",United States
+s459,Movie,Light Light Wild,2011,"United States, Italy, Thailand",Italy
+s459,Movie,Light Light Wild,2011,"United States, Italy, Thailand",Thailand
+s460,Tv Show,Empire,2007,"Japan, Brazil",Japan
+s460,Tv Show,Empire,2007,"Japan, Brazil",Brazil
+s461,Movie,Storm Ocean Kingdom,2024,"Argentina, Brazil, Mexico",Argentina
+s461,Movie,Storm Ocean Kingdom,2024,"Argentina, Brazil, Mexico",Brazil
+s461,Movie,Storm Ocean Kingdom,2024,"Argentina, Brazil, Mexico",Mexico
+s462,Movie,Empire,2015,"Australia, Mexico",Australia
+s462,Movie,Empire,2015,"Australia, Mexico",Mexico
+s463,Movie,Voice Shadow Code,2010,Canada,Canada
+s464,Movie,Dream Night Secret,2016,"Spain, India, Brazil",Spain
+s464,Movie,Dream Night Secret,2016,"Spain, India, Brazil",India
+s464,Movie,Dream Night Secret,2016,"Spain, India, Brazil",Brazil
+s465,Movie,Game Fire,2014,"Spain, Italy, France",Spain
+s465,Movie,Game Fire,2014,"Spain, Italy, France",Italy
+s465,Movie,Game Fire,2014,"Spain, Italy, France",France
+s466,Movie,Last,2013,"Spain, Philippines, Brazil",Spain
+s466,Movie,Last,2013,"Spain, Philippines, Brazil",Philippines
+s466,Movie,Last,2013,"Spain, Philippines, Brazil",Brazil
+s467,Movie,Dream Voice,2018,Mexico,Mexico
+s468,Movie,Light,2019,"Indonesia, Nigeria, Australia",Indonesia
+s468,Movie,Light,2019,"Indonesia, Nigeria, Australia",Nigeria
+s468,Movie,Light,2019,"Indonesia, Nigeria, Australia",Australia
+s469,Movie,Love Crown Ocean,2011,"France, Thailand",France
+s469,Movie,Love Crown Ocean,2011,"France, Thailand",Thailand
+s470,Tv Show,Storm Dream,2011,"South Korea, Mexico, India",South Korea
+s470,Tv Show,Storm Dream,2011,"South Korea, Mexico, India",Mexico
+s470,Tv Show,Storm Dream,2011,"South Korea, Mexico, India",India
+s471,Tv Show,Story,2013,Unknown,Unknown
+s472,Tv Show,Dream Last,2001,"India, Spain",India
+s472,Tv Show,Dream Last,2001,"India, Spain",Spain
+s473,Tv Show,Last Mirror Night,2005,Unknown,Unknown
+s474,Tv Show,Storm Storm,2023,"South Korea, Argentina",South Korea
+s474,Tv Show,Storm Storm,2023,"South Korea, Argentina",Argentina
+s475,Movie,Lost,2024,"Philippines, France",Philippines
+s475,Movie,Lost,2024,"Philippines, France",France
+s476,Movie,Fire,2013,"India, South Korea, Spain",India
+s476,Movie,Fire,2013,"India, South Korea, Spain",South Korea
+s476,Movie,Fire,2013,"India, South Korea, Spain",Spain
+s477,Tv Show,Dream Empire,2018,Thailand,Thailand
+s478,Tv Show,Night Shadow,2016,"Turkey, Japan, Egypt",Turkey
+s478,Tv Show,Night Shadow,2016,"Turkey, Japan, Egypt",Japan
+s478,Tv Show,Night Shadow,2016,"Turkey, Japan, Egypt",Egypt
+s479,Tv Show,Crown,2024,"Mexico, Philippines, Australia",Mexico
+s479,Tv Show,Crown,2024,"Mexico, Philippines, Australia",Philippines
+s479,Tv Show,Crown,2024,"Mexico, Philippines, Australia",Australia
+s480,Tv Show,Letter,2021,"Germany, South Korea",Germany
+s480,Tv Show,Letter,2021,"Germany, South Korea",South Korea
+s481,Movie,Fire Friend,2014,"Egypt, Thailand, Indonesia",Egypt
+s481,Movie,Fire Friend,2014,"Egypt, Thailand, Indonesia",Thailand
+s481,Movie,Fire Friend,2014,"Egypt, Thailand, Indonesia",Indonesia
+s482,Movie,Shadow,2009,Mexico,Mexico
+s483,Movie,Love,2005,"Japan, Indonesia, United Kingdom",Japan
+s483,Movie,Love,2005,"Japan, Indonesia, United Kingdom",Indonesia
+s483,Movie,Love,2005,"Japan, Indonesia, United Kingdom",United Kingdom
+s484,Movie,Ocean,2016,"Mexico, Egypt, Italy",Mexico
+s484,Movie,Ocean,2016,"Mexico, Egypt, Italy",Egypt
+s484,Movie,Ocean,2016,"Mexico, Egypt, Italy",Italy
+s485,Movie,Crown Fire Letter,2010,"Indonesia, Nigeria",Indonesia
+s485,Movie,Crown Fire Letter,2010,"Indonesia, Nigeria",Nigeria
+s486,Movie,Mirror,2006,"Philippines, United Kingdom, Argentina",Philippines
+s486,Movie,Mirror,2006,"Philippines, United Kingdom, Argentina",United Kingdom
+s486,Movie,Mirror,2006,"Philippines, United Kingdom, Argentina",Argentina
+s487,Movie,Last,2011,"United States, Spain",United States
+s487,Movie,Last,2011,"United States, Spain",Spain
+s488,Movie,Storm,2008,"United States, Australia",United States
+s488,Movie,Storm,2008,"United States, Australia",Australia
+s489,Movie,Soul Love Soul,2024,"Indonesia, India",Indonesia
+s489,Movie,Soul Love Soul,2024,"Indonesia, India",India
+s490,Tv Show,Storm Night Letter,2020,"Philippines, Italy",Philippines
+s490,Tv Show,Storm Night Letter,2020,"Philippines, Italy",Italy
+s491,Movie,Ocean,2014,Unknown,Unknown
+s492,Movie,Story Empire,2023,"Germany, Egypt",Germany
+s492,Movie,Story Empire,2023,"Germany, Egypt",Egypt
+s493,Tv Show,Voice Fire,2015,"Germany, India",Germany
+s493,Tv Show,Voice Fire,2015,"Germany, India",India
+s494,Tv Show,Kingdom Story,2009,"Japan, United Kingdom",Japan
+s494,Tv Show,Kingdom Story,2009,"Japan, United Kingdom",United Kingdom
+s495,Movie,Heart Lost Dream,2024,France,France
+s496,Movie,Shadow,2018,"Argentina, Italy",Argentina
+s496,Movie,Shadow,2018,"Argentina, Italy",Italy
+s497,Movie,Story Lost,2008,"Turkey, United States, Thailand",Turkey
+s497,Movie,Story Lost,2008,"Turkey, United States, Thailand",United States
+s497,Movie,Story Lost,2008,"Turkey, United States, Thailand",Thailand
+s498,Tv Show,Heart,2013,Argentina,Argentina
+s499,Movie,Code,2009,Egypt,Egypt
+s500,Movie,Family,2006,"Italy, Mexico, Japan",Italy
+s500,Movie,Family,2006,"Italy, Mexico, Japan",Mexico
+s500,Movie,Family,2006,"Italy, Mexico, Japan",Japan
+s501,Tv Show,Wild Love Storm,2020,"Turkey, Japan, France",Turkey
+s501,Tv Show,Wild Love Storm,2020,"Turkey, Japan, France",Japan
+s501,Tv Show,Wild Love Storm,2020,"Turkey, Japan, France",France
+s502,Tv Show,Hidden Last Light,2024,Unknown,Unknown
+s503,Tv Show,Game Wild,2006,"Turkey, Canada, Philippines",Turkey
+s503,Tv Show,Game Wild,2006,"Turkey, Canada, Philippines",Canada
+s503,Tv Show,Game Wild,2006,"Turkey, Canada, Philippines",Philippines
+s504,Movie,Friend Kingdom Letter,2018,"United States, Indonesia",United States
+s504,Movie,Friend Kingdom Letter,2018,"United States, Indonesia",Indonesia
+s505,Tv Show,Storm Letter Code,2011,"Turkey, Germany, India",Turkey
+s505,Tv Show,Storm Letter Code,2011,"Turkey, Germany, India",Germany
+s505,Tv Show,Storm Letter Code,2011,"Turkey, Germany, India",India
+s506,Tv Show,Love,2012,Turkey,Turkey
+s507,Movie,Storm Family,2011,Japan,Japan
+s508,Movie,Shadow Soul Soul,2009,United Kingdom,United Kingdom
+s509,Tv Show,Hidden Family Mirror,2015,"Turkey, Japan",Turkey
+s509,Tv Show,Hidden Family Mirror,2015,"Turkey, Japan",Japan
+s510,Movie,Secret Fire,2010,"Canada, India",Canada
+s510,Movie,Secret Fire,2010,"Canada, India",India
+s511,Movie,Friend,2016,Brazil,Brazil
+s512,Tv Show,Empire Kingdom Hidden,2014,"Italy, Brazil",Italy
+s512,Tv Show,Empire Kingdom Hidden,2014,"Italy, Brazil",Brazil
+s513,Movie,Secret Ocean Kingdom,2013,Unknown,Unknown
+s514,Movie,Soul Crown Secret,2009,Thailand,Thailand
+s515,Tv Show,Love Shadow Game,2011,"Italy, Spain",Italy
+s515,Tv Show,Love Shadow Game,2011,"Italy, Spain",Spain
+s516,Movie,Love,2019,"Canada, South Korea",Canada
+s516,Movie,Love,2019,"Canada, South Korea",South Korea
+s517,Movie,Ocean,2018,"United Kingdom, Australia",United Kingdom
+s517,Movie,Ocean,2018,"United Kingdom, Australia",Australia
+s518,Movie,Light,2009,"Nigeria, Philippines, Brazil",Nigeria
+s518,Movie,Light,2009,"Nigeria, Philippines, Brazil",Philippines
+s518,Movie,Light,2009,"Nigeria, Philippines, Brazil",Brazil
+s519,Movie,Kingdom Family,2015,"Japan, South Korea, Argentina",Japan
+s519,Movie,Kingdom Family,2015,"Japan, South Korea, Argentina",South Korea
+s519,Movie,Kingdom Family,2015,"Japan, South Korea, Argentina",Argentina
+s520,Movie,Code Last,2019,"Brazil, India, Argentina",Brazil
+s520,Movie,Code Last,2019,"Brazil, India, Argentina",India
+s520,Movie,Code Last,2019,"Brazil, India, Argentina",Argentina
+s521,Movie,Fire,2004,Japan,Japan
+s522,Movie,Fire,2018,"Germany, Egypt, France",Germany
+s522,Movie,Fire,2018,"Germany, Egypt, France",Egypt
+s522,Movie,Fire,2018,"Germany, Egypt, France",France
+s523,Movie,Fire Heart Mirror,2011,United States,United States
+s524,Movie,Fire,2018,"Mexico, Spain, Nigeria",Mexico
+s524,Movie,Fire,2018,"Mexico, Spain, Nigeria",Spain
+s524,Movie,Fire,2018,"Mexico, Spain, Nigeria",Nigeria
+s525,Tv Show,Last Light Heart,2010,"Egypt, Japan, Germany",Egypt
+s525,Tv Show,Last Light Heart,2010,"Egypt, Japan, Germany",Japan
+s525,Tv Show,Last Light Heart,2010,"Egypt, Japan, Germany",Germany
+s526,Movie,Ocean,2004,"Thailand, Argentina",Thailand
+s526,Movie,Ocean,2004,"Thailand, Argentina",Argentina
+s527,Tv Show,Hidden Lost,2005,"Australia, Mexico, Japan",Australia
+s527,Tv Show,Hidden Lost,2005,"Australia, Mexico, Japan",Mexico
+s527,Tv Show,Hidden Lost,2005,"Australia, Mexico, Japan",Japan
+s528,Movie,Empire Friend,2015,"Mexico, United States",Mexico
+s528,Movie,Empire Friend,2015,"Mexico, United States",United States
+s529,Tv Show,Light Letter Wild,2016,"France, Italy, United Kingdom",France
+s529,Tv Show,Light Letter Wild,2016,"France, Italy, United Kingdom",Italy
+s529,Tv Show,Light Letter Wild,2016,"France, Italy, United Kingdom",United Kingdom
+s530,Tv Show,Last,2009,"South Korea, Italy",South Korea
+s530,Tv Show,Last,2009,"South Korea, Italy",Italy
+s531,Movie,Love Night,2018,Italy,Italy
+s532,Movie,Hidden Crown Letter,2005,"Argentina, India, United Kingdom",Argentina
+s532,Movie,Hidden Crown Letter,2005,"Argentina, India, United Kingdom",India
+s532,Movie,Hidden Crown Letter,2005,"Argentina, India, United Kingdom",United Kingdom
+s533,Movie,Love,2014,"Egypt, South Korea, Spain",Egypt
+s533,Movie,Love,2014,"Egypt, South Korea, Spain",South Korea
+s533,Movie,Love,2014,"Egypt, South Korea, Spain",Spain
+s534,Movie,Love,2007,Egypt,Egypt
+s535,Movie,Game,2011,Canada,Canada
+s536,Movie,Heart Code Light,2015,United States,United States
+s537,Movie,Night Family,2009,Australia,Australia
+s538,Movie,Last,2012,"Philippines, Canada",Philippines
+s538,Movie,Last,2012,"Philippines, Canada",Canada
+s539,Movie,Empire Crown,2021,"Brazil, Spain",Brazil
+s539,Movie,Empire Crown,2021,"Brazil, Spain",Spain
+s540,Movie,Crown,2011,"Japan, Argentina",Japan
+s540,Movie,Crown,2011,"Japan, Argentina",Argentina
+s541,Movie,Lost,2020,"Japan, France, India",Japan
+s541,Movie,Lost,2020,"Japan, France, India",France
+s541,Movie,Lost,2020,"Japan, France, India",India
+s542,Movie,Storm Soul Heart,2008,Argentina,Argentina
+s543,Movie,Fire,2018,Mexico,Mexico
+s544,Movie,Storm Shadow,2023,"Brazil, India, Spain",Brazil
+s544,Movie,Storm Shadow,2023,"Brazil, India, Spain",India
+s544,Movie,Storm Shadow,2023,"Brazil, India, Spain",Spain
+s545,Movie,Empire Wild Heart,2000,"Australia, Italy, Egypt",Australia
+s545,Movie,Empire Wild Heart,2000,"Australia, Italy, Egypt",Italy
+s545,Movie,Empire Wild Heart,2000,"Australia, Italy, Egypt",Egypt
+s546,Movie,Light Light,2010,"South Korea, Japan, Argentina",South Korea
+s546,Movie,Light Light,2010,"South Korea, Japan, Argentina",Japan
+s546,Movie,Light Light,2010,"South Korea, Japan, Argentina",Argentina
+s547,Movie,Game,2018,"Indonesia, India, United States",Indonesia
+s547,Movie,Game,2018,"Indonesia, India, United States",India
+s547,Movie,Game,2018,"Indonesia, India, United States",United States
+s548,Movie,Secret,2013,"United Kingdom, Philippines, Germany",United Kingdom
+s548,Movie,Secret,2013,"United Kingdom, Philippines, Germany",Philippines
+s548,Movie,Secret,2013,"United Kingdom, Philippines, Germany",Germany
+s549,Tv Show,Storm Game,2017,"Germany, United Kingdom",Germany
+s549,Tv Show,Storm Game,2017,"Germany, United Kingdom",United Kingdom
+s550,Movie,Crown,2011,"Turkey, Mexico, United Kingdom",Turkey
+s550,Movie,Crown,2011,"Turkey, Mexico, United Kingdom",Mexico
+s550,Movie,Crown,2011,"Turkey, Mexico, United Kingdom",United Kingdom
+s551,Movie,Game,2015,Philippines,Philippines
+s552,Movie,Voice Voice Friend,2014,"Indonesia, Nigeria, Germany",Indonesia
+s552,Movie,Voice Voice Friend,2014,"Indonesia, Nigeria, Germany",Nigeria
+s552,Movie,Voice Voice Friend,2014,"Indonesia, Nigeria, Germany",Germany
+s553,Tv Show,Empire Game,2022,"Philippines, United States, Japan",Philippines
+s553,Tv Show,Empire Game,2022,"Philippines, United States, Japan",United States
+s553,Tv Show,Empire Game,2022,"Philippines, United States, Japan",Japan
+s554,Movie,Code,2016,"Thailand, Brazil, United Kingdom",Thailand
+s554,Movie,Code,2016,"Thailand, Brazil, United Kingdom",Brazil
+s554,Movie,Code,2016,"Thailand, Brazil, United Kingdom",United Kingdom
+s555,Movie,Fire,2017,"Indonesia, Brazil",Indonesia
+s555,Movie,Fire,2017,"Indonesia, Brazil",Brazil
+s556,Movie,Fire,2012,"Italy, United Kingdom",Italy
+s556,Movie,Fire,2012,"Italy, United Kingdom",United Kingdom
+s557,Tv Show,Heart Hidden,2012,"Nigeria, Philippines",Nigeria
+s557,Tv Show,Heart Hidden,2012,"Nigeria, Philippines",Philippines
+s558,Tv Show,Empire Empire Game,2012,"Egypt, Nigeria, Indonesia",Egypt
+s558,Tv Show,Empire Empire Game,2012,"Egypt, Nigeria, Indonesia",Nigeria
+s558,Tv Show,Empire Empire Game,2012,"Egypt, Nigeria, Indonesia",Indonesia
+s559,Movie,Game Family,2017,"Egypt, Spain",Egypt
+s559,Movie,Game Family,2017,"Egypt, Spain",Spain
+s560,Movie,Night Fire Last,2012,"Egypt, France, Canada",Egypt
+s560,Movie,Night Fire Last,2012,"Egypt, France, Canada",France
+s560,Movie,Night Fire Last,2012,"Egypt, France, Canada",Canada
+s561,Tv Show,Shadow Dream,2016,"Turkey, Italy, Australia",Turkey
+s561,Tv Show,Shadow Dream,2016,"Turkey, Italy, Australia",Italy
+s561,Tv Show,Shadow Dream,2016,"Turkey, Italy, Australia",Australia
+s562,Movie,Mirror,2024,"Egypt, South Korea",Egypt
+s562,Movie,Mirror,2024,"Egypt, South Korea",South Korea
+s563,Movie,Storm Family Kingdom,2020,"Nigeria, Philippines, Indonesia",Nigeria
+s563,Movie,Storm Family Kingdom,2020,"Nigeria, Philippines, Indonesia",Philippines
+s563,Movie,Storm Family Kingdom,2020,"Nigeria, Philippines, Indonesia",Indonesia
+s564,Movie,Mirror Lost Voice,2013,"Egypt, Argentina",Egypt
+s564,Movie,Mirror Lost Voice,2013,"Egypt, Argentina",Argentina
+s565,Movie,Love,2022,"Thailand, France, United States",Thailand
+s565,Movie,Love,2022,"Thailand, France, United States",France
+s565,Movie,Love,2022,"Thailand, France, United States",United States
+s566,Movie,Hidden Love,2012,"Japan, Australia, United Kingdom",Japan
+s566,Movie,Hidden Love,2012,"Japan, Australia, United Kingdom",Australia
+s566,Movie,Hidden Love,2012,"Japan, Australia, United Kingdom",United Kingdom
+s567,Movie,Light Letter Empire,2002,"Brazil, France, Thailand",Brazil
+s567,Movie,Light Letter Empire,2002,"Brazil, France, Thailand",France
+s567,Movie,Light Letter Empire,2002,"Brazil, France, Thailand",Thailand
+s568,Movie,Light,2008,"United Kingdom, Nigeria, France",United Kingdom
+s568,Movie,Light,2008,"United Kingdom, Nigeria, France",Nigeria
+s568,Movie,Light,2008,"United Kingdom, Nigeria, France",France
+s569,Movie,Kingdom Storm Ocean,2003,"Turkey, Australia, Thailand",Turkey
+s569,Movie,Kingdom Storm Ocean,2003,"Turkey, Australia, Thailand",Australia
+s569,Movie,Kingdom Storm Ocean,2003,"Turkey, Australia, Thailand",Thailand
+s570,Movie,Story,2012,"Philippines, Italy",Philippines
+s570,Movie,Story,2012,"Philippines, Italy",Italy
+s571,Tv Show,Light Secret,2015,"India, Mexico, Argentina",India
+s571,Tv Show,Light Secret,2015,"India, Mexico, Argentina",Mexico
+s571,Tv Show,Light Secret,2015,"India, Mexico, Argentina",Argentina
+s572,Movie,Mirror,2024,"France, Australia, Thailand",France
+s572,Movie,Mirror,2024,"France, Australia, Thailand",Australia
+s572,Movie,Mirror,2024,"France, Australia, Thailand",Thailand
+s573,Movie,Wild,2016,Unknown,Unknown
+s574,Movie,Storm,2013,"Turkey, South Korea",Turkey
+s574,Movie,Storm,2013,"Turkey, South Korea",South Korea
+s575,Tv Show,Fire Night Love,2019,"Germany, Argentina",Germany
+s575,Tv Show,Fire Night Love,2019,"Germany, Argentina",Argentina
+s576,Tv Show,Last Heart Hidden,2001,"Japan, Argentina, Spain",Japan
+s576,Tv Show,Last Heart Hidden,2001,"Japan, Argentina, Spain",Argentina
+s576,Tv Show,Last Heart Hidden,2001,"Japan, Argentina, Spain",Spain
+s577,Movie,Empire Love Wild,2016,"Nigeria, Indonesia",Nigeria
+s577,Movie,Empire Love Wild,2016,"Nigeria, Indonesia",Indonesia
+s578,Movie,Ocean Fire Voice,2019,"Egypt, Nigeria",Egypt
+s578,Movie,Ocean Fire Voice,2019,"Egypt, Nigeria",Nigeria
+s579,Movie,Love Story Lost,2006,Nigeria,Nigeria
+s580,Tv Show,Light Last Soul,2021,"Australia, Nigeria, Germany",Australia
+s580,Tv Show,Light Last Soul,2021,"Australia, Nigeria, Germany",Nigeria
+s580,Tv Show,Light Last Soul,2021,"Australia, Nigeria, Germany",Germany
+s581,Tv Show,Shadow Secret,2017,"Japan, Thailand, Argentina",Japan
+s581,Tv Show,Shadow Secret,2017,"Japan, Thailand, Argentina",Thailand
+s581,Tv Show,Shadow Secret,2017,"Japan, Thailand, Argentina",Argentina
+s582,Movie,Lost,2012,"Thailand, Philippines",Thailand
+s582,Movie,Lost,2012,"Thailand, Philippines",Philippines
+s583,Movie,Night,2018,"Philippines, Egypt, France",Philippines
+s583,Movie,Night,2018,"Philippines, Egypt, France",Egypt
+s583,Movie,Night,2018,"Philippines, Egypt, France",France
+s584,Movie,Secret,2024,"Brazil, Mexico",Brazil
+s584,Movie,Secret,2024,"Brazil, Mexico",Mexico
+s585,Movie,Secret Soul Empire,2016,"Germany, Japan",Germany
+s585,Movie,Secret Soul Empire,2016,"Germany, Japan",Japan
+s586,Tv Show,Fire,2016,"France, United States, Mexico",France
+s586,Tv Show,Fire,2016,"France, United States, Mexico",United States
+s586,Tv Show,Fire,2016,"France, United States, Mexico",Mexico
+s587,Movie,Crown Dream,2012,Egypt,Egypt
+s588,Tv Show,Night,2009,Brazil,Brazil
+s589,Tv Show,Dream Story,2019,"India, United Kingdom, France",India
+s589,Tv Show,Dream Story,2019,"India, United Kingdom, France",United Kingdom
+s589,Tv Show,Dream Story,2019,"India, United Kingdom, France",France
+s590,Movie,Soul Voice Story,2009,"United Kingdom, Japan",United Kingdom
+s590,Movie,Soul Voice Story,2009,"United Kingdom, Japan",Japan
+s591,Movie,Family Empire,2015,"Mexico, Canada",Mexico
+s591,Movie,Family Empire,2015,"Mexico, Canada",Canada
+s592,Tv Show,Dream Family,2012,"Canada, India, Turkey",Canada
+s592,Tv Show,Dream Family,2012,"Canada, India, Turkey",India
+s592,Tv Show,Dream Family,2012,"Canada, India, Turkey",Turkey
+s593,Movie,Wild Mirror Friend,2017,Nigeria,Nigeria
+s594,Movie,Crown Secret Dream,2017,"Japan, Canada",Japan
+s594,Movie,Crown Secret Dream,2017,"Japan, Canada",Canada
+s595,Movie,Voice Mirror Kingdom,2021,Spain,Spain
+s596,Movie,Hidden,2011,"South Korea, Australia",South Korea
+s596,Movie,Hidden,2011,"South Korea, Australia",Australia
+s597,Movie,Game,2013,"Thailand, Australia, United States",Thailand
+s597,Movie,Game,2013,"Thailand, Australia, United States",Australia
+s597,Movie,Game,2013,"Thailand, Australia, United States",United States
+s598,Tv Show,Kingdom,2009,"Italy, Turkey, Thailand",Italy
+s598,Tv Show,Kingdom,2009,"Italy, Turkey, Thailand",Turkey
+s598,Tv Show,Kingdom,2009,"Italy, Turkey, Thailand",Thailand
+s599,Movie,Code,2012,India,India
+s600,Movie,Heart Crown Last,2017,"Japan, Turkey",Japan
+s600,Movie,Heart Crown Last,2017,"Japan, Turkey",Turkey
+s601,Movie,Kingdom Voice Letter,2019,"Nigeria, Australia",Nigeria
+s601,Movie,Kingdom Voice Letter,2019,"Nigeria, Australia",Australia
+s602,Movie,Light Empire,2009,"Mexico, India",Mexico
+s602,Movie,Light Empire,2009,"Mexico, India",India
+s603,Movie,Letter Shadow,2020,Unknown,Unknown
+s604,Movie,Mirror,2023,"Nigeria, Indonesia, Argentina",Nigeria
+s604,Movie,Mirror,2023,"Nigeria, Indonesia, Argentina",Indonesia
+s604,Movie,Mirror,2023,"Nigeria, Indonesia, Argentina",Argentina
+s605,Tv Show,Secret,2017,"United Kingdom, Italy, Japan",United Kingdom
+s605,Tv Show,Secret,2017,"United Kingdom, Italy, Japan",Italy
+s605,Tv Show,Secret,2017,"United Kingdom, Italy, Japan",Japan
+s606,Movie,Lost Letter,2024,Unknown,Unknown
+s607,Tv Show,Night Last Last,2010,"Brazil, Spain, United Kingdom",Brazil
+s607,Tv Show,Night Last Last,2010,"Brazil, Spain, United Kingdom",Spain
+s607,Tv Show,Night Last Last,2010,"Brazil, Spain, United Kingdom",United Kingdom
+s608,Movie,Shadow Secret Secret,2007,"India, Indonesia",India
+s608,Movie,Shadow Secret Secret,2007,"India, Indonesia",Indonesia
+s609,Movie,Letter Secret,2004,Philippines,Philippines
+s610,Tv Show,Kingdom,2023,Indonesia,Indonesia
+s611,Movie,Last Secret Letter,2018,"Argentina, Mexico",Argentina
+s611,Movie,Last Secret Letter,2018,"Argentina, Mexico",Mexico
+s612,Tv Show,Storm Story,2014,"Philippines, Nigeria, United Kingdom",Philippines
+s612,Tv Show,Storm Story,2014,"Philippines, Nigeria, United Kingdom",Nigeria
+s612,Tv Show,Storm Story,2014,"Philippines, Nigeria, United Kingdom",United Kingdom
+s613,Movie,Friend Storm Kingdom,2016,Egypt,Egypt
+s614,Movie,Game Light,2008,Spain,Spain
+s615,Tv Show,Friend,2024,"Egypt, India",Egypt
+s615,Tv Show,Friend,2024,"Egypt, India",India
+s616,Movie,Love,2015,"South Korea, Spain",South Korea
+s616,Movie,Love,2015,"South Korea, Spain",Spain
+s617,Tv Show,Hidden Dream,2015,Spain,Spain
+s618,Movie,Light Hidden,2019,"Spain, United States",Spain
+s618,Movie,Light Hidden,2019,"Spain, United States",United States
+s619,Movie,Story Code Storm,2017,"Canada, Nigeria, Egypt",Canada
+s619,Movie,Story Code Storm,2017,"Canada, Nigeria, Egypt",Nigeria
+s619,Movie,Story Code Storm,2017,"Canada, Nigeria, Egypt",Egypt
+s620,Movie,Last,2016,"Nigeria, Spain, France",Nigeria
+s620,Movie,Last,2016,"Nigeria, Spain, France",Spain
+s620,Movie,Last,2016,"Nigeria, Spain, France",France
+s621,Tv Show,Wild Empire Friend,2010,"Spain, Philippines, Argentina",Spain
+s621,Tv Show,Wild Empire Friend,2010,"Spain, Philippines, Argentina",Philippines
+s621,Tv Show,Wild Empire Friend,2010,"Spain, Philippines, Argentina",Argentina
+s622,Tv Show,Soul,2017,Brazil,Brazil
+s623,Movie,Fire,2024,Argentina,Argentina
+s624,Movie,Secret,2023,"Thailand, Nigeria, Mexico",Thailand
+s624,Movie,Secret,2023,"Thailand, Nigeria, Mexico",Nigeria
+s624,Movie,Secret,2023,"Thailand, Nigeria, Mexico",Mexico
+s625,Tv Show,Heart Heart Story,2024,"Canada, France, Japan",Canada
+s625,Tv Show,Heart Heart Story,2024,"Canada, France, Japan",France
+s625,Tv Show,Heart Heart Story,2024,"Canada, France, Japan",Japan
+s626,Tv Show,Ocean,2011,"Egypt, Italy, Germany",Egypt
+s626,Tv Show,Ocean,2011,"Egypt, Italy, Germany",Italy
+s626,Tv Show,Ocean,2011,"Egypt, Italy, Germany",Germany
+s627,Tv Show,Family Hidden,2009,Unknown,Unknown
+s628,Movie,Shadow Secret,2014,"Japan, United Kingdom",Japan
+s628,Movie,Shadow Secret,2014,"Japan, United Kingdom",United Kingdom
+s629,Movie,Ocean Kingdom Crown,2015,United Kingdom,United Kingdom
+s630,Movie,Game Secret,2021,"Brazil, Australia, Argentina",Brazil
+s630,Movie,Game Secret,2021,"Brazil, Australia, Argentina",Australia
+s630,Movie,Game Secret,2021,"Brazil, Australia, Argentina",Argentina
+s631,Movie,Last Last Fire,2004,Nigeria,Nigeria
+s632,Movie,Storm Empire,2024,Thailand,Thailand
+s633,Tv Show,Voice Last Family,2014,"Nigeria, Italy",Nigeria
+s633,Tv Show,Voice Last Family,2014,"Nigeria, Italy",Italy
+s634,Movie,Night Last,2012,"Australia, Indonesia, South Korea",Australia
+s634,Movie,Night Last,2012,"Australia, Indonesia, South Korea",Indonesia
+s634,Movie,Night Last,2012,"Australia, Indonesia, South Korea",South Korea
+s635,Movie,Letter,2008,France,France
+s636,Movie,Love Kingdom,2005,France,France
+s637,Movie,Love,2019,"Germany, Nigeria",Germany
+s637,Movie,Love,2019,"Germany, Nigeria",Nigeria
+s638,Movie,Empire Voice,2015,"United States, Germany",United States
+s638,Movie,Empire Voice,2015,"United States, Germany",Germany
+s639,Movie,Heart Letter Crown,2007,Canada,Canada
+s640,Movie,Hidden,2007,Unknown,Unknown
+s641,Movie,Mirror Soul Story,2012,Italy,Italy
+s642,Movie,Last Night,2024,Nigeria,Nigeria
+s643,Movie,Story Mirror,2013,"Italy, Australia",Italy
+s643,Movie,Story Mirror,2013,"Italy, Australia",Australia
+s644,Movie,Crown Friend Game,2005,Argentina,Argentina
+s645,Movie,Letter Wild,2013,"United States, Thailand",United States
+s645,Movie,Letter Wild,2013,"United States, Thailand",Thailand
+s646,Movie,Wild Empire,2013,"Nigeria, South Korea",Nigeria
+s646,Movie,Wild Empire,2013,"Nigeria, South Korea",South Korea
+s647,Movie,Love,1998,"India, Turkey",India
+s647,Movie,Love,1998,"India, Turkey",Turkey
+s648,Movie,Dream Wild,2014,Spain,Spain
+s649,Tv Show,Game,2013,Germany,Germany
+s650,Movie,Family Hidden Love,2019,"India, Turkey",India
+s650,Movie,Family Hidden Love,2019,"India, Turkey",Turkey
+s651,Movie,Empire,2024,"Italy, India",Italy
+s651,Movie,Empire,2024,"Italy, India",India
+s652,Movie,Code Empire,2021,"Egypt, Thailand, Turkey",Egypt
+s652,Movie,Code Empire,2021,"Egypt, Thailand, Turkey",Thailand
+s652,Movie,Code Empire,2021,"Egypt, Thailand, Turkey",Turkey
+s653,Movie,Code,2013,"Indonesia, Nigeria",Indonesia
+s653,Movie,Code,2013,"Indonesia, Nigeria",Nigeria
+s654,Movie,Secret Love Hidden,2008,Brazil,Brazil
+s655,Tv Show,Heart,2024,Turkey,Turkey
+s656,Tv Show,Letter Story,2015,"Nigeria, Thailand",Nigeria
+s656,Tv Show,Letter Story,2015,"Nigeria, Thailand",Thailand
+s657,Movie,Light Kingdom Last,2015,"Philippines, Indonesia",Philippines
+s657,Movie,Light Kingdom Last,2015,"Philippines, Indonesia",Indonesia
+s658,Movie,Shadow Heart,2014,United States,United States
+s659,Tv Show,Voice,2016,"Germany, Italy",Germany
+s659,Tv Show,Voice,2016,"Germany, Italy",Italy
+s660,Tv Show,Night Love Friend,2014,"Australia, Thailand, Spain",Australia
+s660,Tv Show,Night Love Friend,2014,"Australia, Thailand, Spain",Thailand
+s660,Tv Show,Night Love Friend,2014,"Australia, Thailand, Spain",Spain
+s661,Movie,Wild Storm,2011,Unknown,Unknown
+s662,Tv Show,Light,2011,"South Korea, Thailand",South Korea
+s662,Tv Show,Light,2011,"South Korea, Thailand",Thailand
+s663,Tv Show,Fire,2014,Canada,Canada
+s664,Tv Show,Dream Light Kingdom,2011,"Canada, Italy",Canada
+s664,Tv Show,Dream Light Kingdom,2011,"Canada, Italy",Italy
+s665,Movie,Soul,2010,Canada,Canada
+s666,Movie,Ocean Code Empire,2015,Philippines,Philippines
+s667,Movie,Wild,2013,"Canada, Japan, Egypt",Canada
+s667,Movie,Wild,2013,"Canada, Japan, Egypt",Japan
+s667,Movie,Wild,2013,"Canada, Japan, Egypt",Egypt
+s668,Tv Show,Wild Empire Secret,2024,Unknown,Unknown
+s669,Movie,Secret Soul Ocean,1999,"Italy, Turkey",Italy
+s669,Movie,Secret Soul Ocean,1999,"Italy, Turkey",Turkey
+s670,Movie,Heart Friend,2021,"Indonesia, Thailand, Canada",Indonesia
+s670,Movie,Heart Friend,2021,"Indonesia, Thailand, Canada",Thailand
+s670,Movie,Heart Friend,2021,"Indonesia, Thailand, Canada",Canada
+s671,Tv Show,Light,2022,Japan,Japan
+s672,Movie,Shadow Crown Kingdom,2002,"Canada, Turkey",Canada
+s672,Movie,Shadow Crown Kingdom,2002,"Canada, Turkey",Turkey
+s673,Movie,Light Last Voice,2012,"France, Egypt",France
+s673,Movie,Light Last Voice,2012,"France, Egypt",Egypt
+s674,Movie,Love,2012,"Germany, Turkey, Mexico",Germany
+s674,Movie,Love,2012,"Germany, Turkey, Mexico",Turkey
+s674,Movie,Love,2012,"Germany, Turkey, Mexico",Mexico
+s675,Tv Show,Empire,2006,Unknown,Unknown
+s676,Movie,Light,2010,"Canada, Australia",Canada
+s676,Movie,Light,2010,"Canada, Australia",Australia
+s677,Movie,Lost Secret Light,2008,"Thailand, Canada",Thailand
+s677,Movie,Lost Secret Light,2008,"Thailand, Canada",Canada
+s678,Tv Show,Code Crown,2024,Unknown,Unknown
+s679,Movie,Ocean Storm,2020,"Argentina, Egypt, South Korea",Argentina
+s679,Movie,Ocean Storm,2020,"Argentina, Egypt, South Korea",Egypt
+s679,Movie,Ocean Storm,2020,"Argentina, Egypt, South Korea",South Korea
+s680,Movie,Voice,2022,"Spain, Turkey, South Korea",Spain
+s680,Movie,Voice,2022,"Spain, Turkey, South Korea",Turkey
+s680,Movie,Voice,2022,"Spain, Turkey, South Korea",South Korea
+s681,Movie,Family Code,2019,"Philippines, Australia, Argentina",Philippines
+s681,Movie,Family Code,2019,"Philippines, Australia, Argentina",Australia
+s681,Movie,Family Code,2019,"Philippines, Australia, Argentina",Argentina
+s682,Movie,Family Hidden Letter,2008,"Canada, Turkey, Nigeria",Canada
+s682,Movie,Family Hidden Letter,2008,"Canada, Turkey, Nigeria",Turkey
+s682,Movie,Family Hidden Letter,2008,"Canada, Turkey, Nigeria",Nigeria
+s683,Movie,Friend Friend Lost,2011,"Brazil, Nigeria",Brazil
+s683,Movie,Friend Friend Lost,2011,"Brazil, Nigeria",Nigeria
+s684,Tv Show,Secret,2017,"Philippines, Brazil",Philippines
+s684,Tv Show,Secret,2017,"Philippines, Brazil",Brazil
+s685,Movie,Story,2007,"Spain, Japan, South Korea",Spain
+s685,Movie,Story,2007,"Spain, Japan, South Korea",Japan
+s685,Movie,Story,2007,"Spain, Japan, South Korea",South Korea
+s686,Movie,Ocean,2019,"United Kingdom, Australia",United Kingdom
+s686,Movie,Ocean,2019,"United Kingdom, Australia",Australia
+s687,Tv Show,Lost Storm Secret,2013,"United States, Indonesia",United States
+s687,Tv Show,Lost Storm Secret,2013,"United States, Indonesia",Indonesia
+s688,Movie,Crown,2012,"United Kingdom, Brazil, Thailand",United Kingdom
+s688,Movie,Crown,2012,"United Kingdom, Brazil, Thailand",Brazil
+s688,Movie,Crown,2012,"United Kingdom, Brazil, Thailand",Thailand
+s689,Movie,Kingdom Kingdom,2019,"Italy, Brazil",Italy
+s689,Movie,Kingdom Kingdom,2019,"Italy, Brazil",Brazil
+s690,Tv Show,Empire Friend Light,2017,Spain,Spain
+s691,Movie,Mirror,2012,"Brazil, Japan",Brazil
+s691,Movie,Mirror,2012,"Brazil, Japan",Japan
+s692,Tv Show,Shadow,2021,Egypt,Egypt
+s693,Movie,Shadow Empire Story,2008,"Spain, Canada",Spain
+s693,Movie,Shadow Empire Story,2008,"Spain, Canada",Canada
+s694,Movie,Mirror Game,2018,"India, Italy, United Kingdom",India
+s694,Movie,Mirror Game,2018,"India, Italy, United Kingdom",Italy
+s694,Movie,Mirror Game,2018,"India, Italy, United Kingdom",United Kingdom
+s695,Movie,Light Empire Ocean,2018,"Thailand, France",Thailand
+s695,Movie,Light Empire Ocean,2018,"Thailand, France",France
+s696,Tv Show,Family Family,2013,"South Korea, Turkey, Australia",South Korea
+s696,Tv Show,Family Family,2013,"South Korea, Turkey, Australia",Turkey
+s696,Tv Show,Family Family,2013,"South Korea, Turkey, Australia",Australia
+s697,Movie,Night Last,2016,France,France
+s698,Movie,Dream Heart,2007,"Canada, Brazil, Mexico",Canada
+s698,Movie,Dream Heart,2007,"Canada, Brazil, Mexico",Brazil
+s698,Movie,Dream Heart,2007,"Canada, Brazil, Mexico",Mexico
+s699,Tv Show,Code,2020,"Spain, France",Spain
+s699,Tv Show,Code,2020,"Spain, France",France
+s700,Movie,Dream Lost,2013,"United States, Brazil",United States
+s700,Movie,Dream Lost,2013,"United States, Brazil",Brazil
+s701,Movie,Mirror Last Empire,2011,"Spain, Philippines",Spain
+s701,Movie,Mirror Last Empire,2011,"Spain, Philippines",Philippines
+s702,Tv Show,Secret Fire,2021,"France, Nigeria, Indonesia",France
+s702,Tv Show,Secret Fire,2021,"France, Nigeria, Indonesia",Nigeria
+s702,Tv Show,Secret Fire,2021,"France, Nigeria, Indonesia",Indonesia
+s703,Movie,Storm,2010,Argentina,Argentina
+s704,Movie,Dream,2006,Unknown,Unknown
+s705,Movie,Fire Letter,2005,"United Kingdom, Philippines",United Kingdom
+s705,Movie,Fire Letter,2005,"United Kingdom, Philippines",Philippines
+s706,Movie,Letter Empire,2018,"South Korea, Thailand",South Korea
+s706,Movie,Letter Empire,2018,"South Korea, Thailand",Thailand
+s707,Movie,Wild Shadow Crown,2007,South Korea,South Korea
+s708,Movie,Voice Wild Empire,2024,Unknown,Unknown
+s709,Movie,Mirror Fire Hidden,2002,Brazil,Brazil
+s710,Movie,Light Soul Letter,2024,"Mexico, France, Philippines",Mexico
+s710,Movie,Light Soul Letter,2024,"Mexico, France, Philippines",France
+s710,Movie,Light Soul Letter,2024,"Mexico, France, Philippines",Philippines
+s711,Movie,Lost,2016,"Egypt, Thailand",Egypt
+s711,Movie,Lost,2016,"Egypt, Thailand",Thailand
+s712,Movie,Last,2014,"Australia, United Kingdom",Australia
+s712,Movie,Last,2014,"Australia, United Kingdom",United Kingdom
+s713,Movie,Love,2011,"Thailand, Germany, Indonesia",Thailand
+s713,Movie,Love,2011,"Thailand, Germany, Indonesia",Germany
+s713,Movie,Love,2011,"Thailand, Germany, Indonesia",Indonesia
+s714,Movie,Shadow Crown,2017,"Mexico, Egypt",Mexico
+s714,Movie,Shadow Crown,2017,"Mexico, Egypt",Egypt
+s715,Tv Show,Crown Ocean Voice,2014,"Argentina, Egypt",Argentina
+s715,Tv Show,Crown Ocean Voice,2014,"Argentina, Egypt",Egypt
+s716,Tv Show,Voice Story,2021,"Thailand, Italy",Thailand
+s716,Tv Show,Voice Story,2021,"Thailand, Italy",Italy
+s717,Tv Show,Story Crown Secret,2015,Turkey,Turkey
+s718,Movie,Light Story Mirror,2015,"Thailand, Turkey",Thailand
+s718,Movie,Light Story Mirror,2015,"Thailand, Turkey",Turkey
+s719,Movie,Letter Lost Dream,2012,Turkey,Turkey
+s720,Movie,Lost,2014,Italy,Italy
+s721,Movie,Ocean Heart Storm,2016,"Egypt, Turkey",Egypt
+s721,Movie,Ocean Heart Storm,2016,"Egypt, Turkey",Turkey
+s722,Movie,Letter Empire,2004,"Japan, Argentina, Turkey",Japan
+s722,Movie,Letter Empire,2004,"Japan, Argentina, Turkey",Argentina
+s722,Movie,Letter Empire,2004,"Japan, Argentina, Turkey",Turkey
+s723,Tv Show,Lost Fire,2006,Unknown,Unknown
+s724,Movie,Story Family,2019,France,France
+s725,Movie,Light Ocean,2016,"Philippines, Indonesia, United States",Philippines
+s725,Movie,Light Ocean,2016,"Philippines, Indonesia, United States",Indonesia
+s725,Movie,Light Ocean,2016,"Philippines, Indonesia, United States",United States
+s726,Movie,Crown Last,2013,"Australia, Egypt, Turkey",Australia
+s726,Movie,Crown Last,2013,"Australia, Egypt, Turkey",Egypt
+s726,Movie,Crown Last,2013,"Australia, Egypt, Turkey",Turkey
+s727,Movie,Light,2015,"Japan, Thailand",Japan
+s727,Movie,Light,2015,"Japan, Thailand",Thailand
+s728,Movie,Love,2017,Egypt,Egypt
+s729,Movie,Storm Storm Wild,2011,Egypt,Egypt
+s730,Tv Show,Crown Letter,2010,"Turkey, Argentina",Turkey
+s730,Tv Show,Crown Letter,2010,"Turkey, Argentina",Argentina
+s731,Movie,Heart Letter,2016,Australia,Australia
+s732,Tv Show,Soul Heart,2009,"Egypt, Brazil, Thailand",Egypt
+s732,Tv Show,Soul Heart,2009,"Egypt, Brazil, Thailand",Brazil
+s732,Tv Show,Soul Heart,2009,"Egypt, Brazil, Thailand",Thailand
+s733,Movie,Game Ocean,2017,"Germany, Italy",Germany
+s733,Movie,Game Ocean,2017,"Germany, Italy",Italy
+s734,Tv Show,Secret Lost Friend,2004,"Canada, Egypt",Canada
+s734,Tv Show,Secret Lost Friend,2004,"Canada, Egypt",Egypt
+s735,Movie,Love Kingdom,2021,"Egypt, Argentina",Egypt
+s735,Movie,Love Kingdom,2021,"Egypt, Argentina",Argentina
+s736,Movie,Storm Heart,2017,India,India
+s737,Movie,Ocean Crown Shadow,2016,"Thailand, Australia",Thailand
+s737,Movie,Ocean Crown Shadow,2016,"Thailand, Australia",Australia
+s738,Movie,Shadow Story Empire,2020,Spain,Spain
+s739,Movie,Voice Ocean,2024,"Argentina, South Korea",Argentina
+s739,Movie,Voice Ocean,2024,"Argentina, South Korea",South Korea
+s740,Movie,Secret Secret Shadow,2021,"Turkey, Canada, Philippines",Turkey
+s740,Movie,Secret Secret Shadow,2021,"Turkey, Canada, Philippines",Canada
+s740,Movie,Secret Secret Shadow,2021,"Turkey, Canada, Philippines",Philippines
+s741,Movie,Shadow Light,2003,"Indonesia, Australia",Indonesia
+s741,Movie,Shadow Light,2003,"Indonesia, Australia",Australia
+s742,Movie,Last,2007,"Nigeria, France, India",Nigeria
+s742,Movie,Last,2007,"Nigeria, France, India",France
+s742,Movie,Last,2007,"Nigeria, France, India",India
+s743,Movie,Soul,2011,Spain,Spain
+s744,Movie,Voice Story,2015,Unknown,Unknown
+s745,Movie,Game,2018,India,India
+s746,Movie,Love Dream Game,2010,"Argentina, Nigeria",Argentina
+s746,Movie,Love Dream Game,2010,"Argentina, Nigeria",Nigeria
+s747,Tv Show,Dream Mirror Kingdom,2016,France,France
+s748,Movie,Secret,2010,"South Korea, Mexico, Turkey",South Korea
+s748,Movie,Secret,2010,"South Korea, Mexico, Turkey",Mexico
+s748,Movie,Secret,2010,"South Korea, Mexico, Turkey",Turkey
+s749,Tv Show,Lost Family,2011,Australia,Australia
+s750,Movie,Heart,2006,"Thailand, Germany, India",Thailand
+s750,Movie,Heart,2006,"Thailand, Germany, India",Germany
+s750,Movie,Heart,2006,"Thailand, Germany, India",India
+s751,Tv Show,Code Fire,2009,Argentina,Argentina
+s752,Tv Show,Kingdom,2006,"Turkey, Spain",Turkey
+s752,Tv Show,Kingdom,2006,"Turkey, Spain",Spain
+s753,Movie,Last Lost Shadow,2009,Egypt,Egypt
+s754,Movie,Mirror Secret Storm,2021,"Egypt, Germany",Egypt
+s754,Movie,Mirror Secret Storm,2021,"Egypt, Germany",Germany
+s755,Tv Show,Game Friend Game,2009,"Turkey, Italy",Turkey
+s755,Tv Show,Game Friend Game,2009,"Turkey, Italy",Italy
+s756,Tv Show,Voice,2024,"Turkey, Indonesia",Turkey
+s756,Tv Show,Voice,2024,"Turkey, Indonesia",Indonesia
+s757,Movie,Ocean Kingdom,2017,South Korea,South Korea
+s758,Movie,Hidden,2016,"Brazil, Japan",Brazil
+s758,Movie,Hidden,2016,"Brazil, Japan",Japan
+s759,Tv Show,Heart Love,2009,"Canada, Nigeria",Canada
+s759,Tv Show,Heart Love,2009,"Canada, Nigeria",Nigeria
+s760,Tv Show,Soul Hidden,2019,Spain,Spain
+s761,Movie,Night Night,2011,Thailand,Thailand
+s762,Movie,Empire Crown,2015,"Brazil, Argentina",Brazil
+s762,Movie,Empire Crown,2015,"Brazil, Argentina",Argentina
+s763,Tv Show,Empire Heart,2024,"France, Canada",France
+s763,Tv Show,Empire Heart,2024,"France, Canada",Canada
+s764,Movie,Lost Lost Night,2014,"India, Argentina, Thailand",India
+s764,Movie,Lost Lost Night,2014,"India, Argentina, Thailand",Argentina
+s764,Movie,Lost Lost Night,2014,"India, Argentina, Thailand",Thailand
+s765,Movie,Family Fire,2021,Spain,Spain
+s766,Tv Show,Game Kingdom,2010,"Thailand, Philippines",Thailand
+s766,Tv Show,Game Kingdom,2010,"Thailand, Philippines",Philippines
+s767,Movie,Lost Wild Light,2014,"Italy, United Kingdom, Brazil",Italy
+s767,Movie,Lost Wild Light,2014,"Italy, United Kingdom, Brazil",United Kingdom
+s767,Movie,Lost Wild Light,2014,"Italy, United Kingdom, Brazil",Brazil
+s768,Movie,Story Voice,2024,"Thailand, United Kingdom, Indonesia",Thailand
+s768,Movie,Story Voice,2024,"Thailand, United Kingdom, Indonesia",United Kingdom
+s768,Movie,Story Voice,2024,"Thailand, United Kingdom, Indonesia",Indonesia
+s769,Tv Show,Letter,2011,Australia,Australia
+s770,Movie,Story Soul,2024,"Japan, Nigeria",Japan
+s770,Movie,Story Soul,2024,"Japan, Nigeria",Nigeria
+s771,Tv Show,Game Light Letter,2019,Australia,Australia
+s772,Tv Show,Soul Wild Letter,2011,Brazil,Brazil
+s773,Tv Show,Night Dream Last,2018,"United States, Philippines",United States
+s773,Tv Show,Night Dream Last,2018,"United States, Philippines",Philippines
+s774,Movie,Letter Secret,2020,"Mexico, Thailand",Mexico
+s774,Movie,Letter Secret,2020,"Mexico, Thailand",Thailand
+s775,Tv Show,Hidden,2018,"India, South Korea, United Kingdom",India
+s775,Tv Show,Hidden,2018,"India, South Korea, United Kingdom",South Korea
+s775,Tv Show,Hidden,2018,"India, South Korea, United Kingdom",United Kingdom
+s776,Movie,Story Ocean,2005,"Indonesia, Japan, United States",Indonesia
+s776,Movie,Story Ocean,2005,"Indonesia, Japan, United States",Japan
+s776,Movie,Story Ocean,2005,"Indonesia, Japan, United States",United States
+s777,Tv Show,Friend Mirror Letter,2010,"France, Nigeria",France
+s777,Tv Show,Friend Mirror Letter,2010,"France, Nigeria",Nigeria
+s778,Movie,Dream,2013,"South Korea, Indonesia",South Korea
+s778,Movie,Dream,2013,"South Korea, Indonesia",Indonesia
+s779,Tv Show,Empire Light Kingdom,2014,"Japan, United States, Italy",Japan
+s779,Tv Show,Empire Light Kingdom,2014,"Japan, United States, Italy",United States
+s779,Tv Show,Empire Light Kingdom,2014,"Japan, United States, Italy",Italy
+s780,Movie,Light Last Family,2018,"Italy, India",Italy
+s780,Movie,Light Last Family,2018,"Italy, India",India
+s781,Movie,Hidden,2016,Unknown,Unknown
+s782,Movie,Game Family,2006,Germany,Germany
+s783,Movie,Love Game Hidden,2017,"United States, South Korea, Philippines",United States
+s783,Movie,Love Game Hidden,2017,"United States, South Korea, Philippines",South Korea
+s783,Movie,Love Game Hidden,2017,"United States, South Korea, Philippines",Philippines
+s784,Movie,Mirror,2018,"Indonesia, Philippines, Australia",Indonesia
+s784,Movie,Mirror,2018,"Indonesia, Philippines, Australia",Philippines
+s784,Movie,Mirror,2018,"Indonesia, Philippines, Australia",Australia
+s785,Movie,Wild,2018,France,France
+s786,Movie,Lost,2021,Brazil,Brazil
+s787,Movie,Story Light Letter,2020,"Indonesia, Spain, Germany",Indonesia
+s787,Movie,Story Light Letter,2020,"Indonesia, Spain, Germany",Spain
+s787,Movie,Story Light Letter,2020,"Indonesia, Spain, Germany",Germany
+s788,Tv Show,Shadow Light Last,2017,France,France
+s789,Movie,Lost Code Storm,2014,Canada,Canada
+s790,Movie,Voice,2005,"Nigeria, Indonesia, Brazil",Nigeria
+s790,Movie,Voice,2005,"Nigeria, Indonesia, Brazil",Indonesia
+s790,Movie,Voice,2005,"Nigeria, Indonesia, Brazil",Brazil
+s791,Movie,Fire Lost,2017,"Japan, South Korea, India",Japan
+s791,Movie,Fire Lost,2017,"Japan, South Korea, India",South Korea
+s791,Movie,Fire Lost,2017,"Japan, South Korea, India",India
+s792,Tv Show,Crown,2016,"United Kingdom, Spain, Thailand",United Kingdom
+s792,Tv Show,Crown,2016,"United Kingdom, Spain, Thailand",Spain
+s792,Tv Show,Crown,2016,"United Kingdom, Spain, Thailand",Thailand
+s793,Tv Show,Voice,2016,"Argentina, United Kingdom, Italy",Argentina
+s793,Tv Show,Voice,2016,"Argentina, United Kingdom, Italy",United Kingdom
+s793,Tv Show,Voice,2016,"Argentina, United Kingdom, Italy",Italy
+s794,Movie,Letter,2007,Brazil,Brazil
+s795,Tv Show,Storm Code Crown,2008,"Brazil, Turkey",Brazil
+s795,Tv Show,Storm Code Crown,2008,"Brazil, Turkey",Turkey
+s796,Tv Show,Light Ocean Wild,2021,"Nigeria, India",Nigeria
+s796,Tv Show,Light Ocean Wild,2021,"Nigeria, India",India
+s797,Tv Show,Code Storm,2014,"South Korea, Germany",South Korea
+s797,Tv Show,Code Storm,2014,"South Korea, Germany",Germany
+s798,Movie,Wild,2019,"Philippines, Thailand",Philippines
+s798,Movie,Wild,2019,"Philippines, Thailand",Thailand
+s799,Movie,Friend Crown,2015,"Canada, Thailand",Canada
+s799,Movie,Friend Crown,2015,"Canada, Thailand",Thailand
+s800,Tv Show,Soul,2015,"Mexico, Canada, Nigeria",Mexico
+s800,Tv Show,Soul,2015,"Mexico, Canada, Nigeria",Canada
+s800,Tv Show,Soul,2015,"Mexico, Canada, Nigeria",Nigeria
+s801,Tv Show,Night Code Mirror,2020,"India, Turkey",India
+s801,Tv Show,Night Code Mirror,2020,"India, Turkey",Turkey
+s802,Movie,Mirror,2011,United Kingdom,United Kingdom
+s803,Tv Show,Letter,2015,"Brazil, South Korea",Brazil
+s803,Tv Show,Letter,2015,"Brazil, South Korea",South Korea
+s804,Movie,Lost,2012,Japan,Japan
+s805,Movie,Light Lost Heart,2012,Unknown,Unknown
+s806,Tv Show,Letter Wild,2013,Indonesia,Indonesia
+s807,Movie,Heart Storm,2016,"Philippines, Australia",Philippines
+s807,Movie,Heart Storm,2016,"Philippines, Australia",Australia
+s808,Movie,Game,2012,"France, Canada",France
+s808,Movie,Game,2012,"France, Canada",Canada
+s809,Movie,Voice Empire,2022,Australia,Australia
+s810,Movie,Mirror,2009,Nigeria,Nigeria
+s811,Movie,Lost Love Story,2013,"Indonesia, Japan",Indonesia
+s811,Movie,Lost Love Story,2013,"Indonesia, Japan",Japan
+s812,Tv Show,Mirror Crown,2012,"Thailand, Nigeria",Thailand
+s812,Tv Show,Mirror Crown,2012,"Thailand, Nigeria",Nigeria
+s813,Movie,Dream Dream,2023,United States,United States
+s814,Tv Show,Hidden Wild Storm,2016,"Turkey, Indonesia, Spain",Turkey
+s814,Tv Show,Hidden Wild Storm,2016,"Turkey, Indonesia, Spain",Indonesia
+s814,Tv Show,Hidden Wild Storm,2016,"Turkey, Indonesia, Spain",Spain
+s815,Tv Show,Story,2021,Italy,Italy
+s816,Tv Show,Storm,2006,"Philippines, Australia, Spain",Philippines
+s816,Tv Show,Storm,2006,"Philippines, Australia, Spain",Australia
+s816,Tv Show,Storm,2006,"Philippines, Australia, Spain",Spain
+s817,Tv Show,Love Night Dream,2016,Italy,Italy
+s818,Movie,Friend Voice,2020,"Brazil, Japan, Germany",Brazil
+s818,Movie,Friend Voice,2020,"Brazil, Japan, Germany",Japan
+s818,Movie,Friend Voice,2020,"Brazil, Japan, Germany",Germany
+s819,Movie,Shadow,2015,"Turkey, Philippines, United Kingdom",Turkey
+s819,Movie,Shadow,2015,"Turkey, Philippines, United Kingdom",Philippines
+s819,Movie,Shadow,2015,"Turkey, Philippines, United Kingdom",United Kingdom
+s820,Movie,Fire,2021,Unknown,Unknown
+s821,Movie,Letter Story,2011,Germany,Germany
+s822,Tv Show,Night Mirror,2023,"Turkey, India",Turkey
+s822,Tv Show,Night Mirror,2023,"Turkey, India",India
+s823,Tv Show,Wild Last Empire,2024,France,France
+s824,Tv Show,Light,2012,"Spain, Nigeria",Spain
+s824,Tv Show,Light,2012,"Spain, Nigeria",Nigeria
+s825,Movie,Light,2012,"India, South Korea",India
+s825,Movie,Light,2012,"India, South Korea",South Korea
+s826,Movie,Light,2023,"Nigeria, Canada, Indonesia",Nigeria
+s826,Movie,Light,2023,"Nigeria, Canada, Indonesia",Canada
+s826,Movie,Light,2023,"Nigeria, Canada, Indonesia",Indonesia
+s827,Movie,Soul Voice,2024,"Spain, Thailand",Spain
+s827,Movie,Soul Voice,2024,"Spain, Thailand",Thailand
+s828,Movie,Letter Family Mirror,2011,Argentina,Argentina
+s829,Tv Show,Code,2012,Australia,Australia
+s830,Movie,Love Light,2013,United Kingdom,United Kingdom
+s831,Tv Show,Game Voice,2006,"Spain, Thailand, Italy",Spain
+s831,Tv Show,Game Voice,2006,"Spain, Thailand, Italy",Thailand
+s831,Tv Show,Game Voice,2006,"Spain, Thailand, Italy",Italy
+s832,Tv Show,Soul Wild Storm,2009,"Thailand, Nigeria, Argentina",Thailand
+s832,Tv Show,Soul Wild Storm,2009,"Thailand, Nigeria, Argentina",Nigeria
+s832,Tv Show,Soul Wild Storm,2009,"Thailand, Nigeria, Argentina",Argentina
+s833,Tv Show,Family Kingdom,2008,Philippines,Philippines
+s834,Movie,Ocean Voice Soul,2010,"India, Thailand, Brazil",India
+s834,Movie,Ocean Voice Soul,2010,"India, Thailand, Brazil",Thailand
+s834,Movie,Ocean Voice Soul,2010,"India, Thailand, Brazil",Brazil
+s835,Movie,Shadow Light,2014,United States,United States
+s836,Movie,Kingdom Family Ocean,2016,"Indonesia, Germany, Turkey",Indonesia
+s836,Movie,Kingdom Family Ocean,2016,"Indonesia, Germany, Turkey",Germany
+s836,Movie,Kingdom Family Ocean,2016,"Indonesia, Germany, Turkey",Turkey
+s837,Movie,Light,2024,"Canada, Turkey, Spain",Canada
+s837,Movie,Light,2024,"Canada, Turkey, Spain",Turkey
+s837,Movie,Light,2024,"Canada, Turkey, Spain",Spain
+s838,Movie,Kingdom Code Code,2009,"Mexico, Germany",Mexico
+s838,Movie,Kingdom Code Code,2009,"Mexico, Germany",Germany
+s839,Movie,Crown,2020,Unknown,Unknown
+s840,Movie,Lost Love,2013,"Argentina, Brazil",Argentina
+s840,Movie,Lost Love,2013,"Argentina, Brazil",Brazil
+s841,Movie,Story Family,2014,"India, South Korea, Egypt",India
+s841,Movie,Story Family,2014,"India, South Korea, Egypt",South Korea
+s841,Movie,Story Family,2014,"India, South Korea, Egypt",Egypt
+s842,Movie,Secret,2019,"Thailand, Argentina",Thailand
+s842,Movie,Secret,2019,"Thailand, Argentina",Argentina
+s843,Movie,Ocean Voice Code,2008,Italy,Italy
+s844,Tv Show,Storm Game,2017,"Japan, Brazil, Indonesia",Japan
+s844,Tv Show,Storm Game,2017,"Japan, Brazil, Indonesia",Brazil
+s844,Tv Show,Storm Game,2017,"Japan, Brazil, Indonesia",Indonesia
+s845,Movie,Voice Wild Mirror,2015,"Philippines, Egypt, South Korea",Philippines
+s845,Movie,Voice Wild Mirror,2015,"Philippines, Egypt, South Korea",Egypt
+s845,Movie,Voice Wild Mirror,2015,"Philippines, Egypt, South Korea",South Korea
+s846,Movie,Mirror,2017,Nigeria,Nigeria
+s847,Movie,Night Storm Shadow,2016,United Kingdom,United Kingdom
+s848,Movie,Letter,2024,"Australia, Thailand, Germany",Australia
+s848,Movie,Letter,2024,"Australia, Thailand, Germany",Thailand
+s848,Movie,Letter,2024,"Australia, Thailand, Germany",Germany
+s849,Movie,Mirror Family Kingdom,2011,Argentina,Argentina
+s850,Tv Show,Lost Ocean Storm,2011,"Indonesia, France, Italy",Indonesia
+s850,Tv Show,Lost Ocean Storm,2011,"Indonesia, France, Italy",France
+s850,Tv Show,Lost Ocean Storm,2011,"Indonesia, France, Italy",Italy
+s851,Movie,Night Game Story,2011,Brazil,Brazil
+s852,Movie,Hidden Game,2011,"Japan, Canada, Argentina",Japan
+s852,Movie,Hidden Game,2011,"Japan, Canada, Argentina",Canada
+s852,Movie,Hidden Game,2011,"Japan, Canada, Argentina",Argentina
+s853,Movie,Secret,2011,"Brazil, South Korea, Thailand",Brazil
+s853,Movie,Secret,2011,"Brazil, South Korea, Thailand",South Korea
+s853,Movie,Secret,2011,"Brazil, South Korea, Thailand",Thailand
+s854,Movie,Crown Wild Lost,2022,"Argentina, Nigeria, Indonesia",Argentina
+s854,Movie,Crown Wild Lost,2022,"Argentina, Nigeria, Indonesia",Nigeria
+s854,Movie,Crown Wild Lost,2022,"Argentina, Nigeria, Indonesia",Indonesia
+s855,Movie,Kingdom Crown Friend,2023,"Indonesia, Brazil, Japan",Indonesia
+s855,Movie,Kingdom Crown Friend,2023,"Indonesia, Brazil, Japan",Brazil
+s855,Movie,Kingdom Crown Friend,2023,"Indonesia, Brazil, Japan",Japan
+s856,Tv Show,Ocean Story Letter,2011,"Nigeria, France",Nigeria
+s856,Tv Show,Ocean Story Letter,2011,"Nigeria, France",France
+s857,Movie,Empire Fire,2010,Argentina,Argentina
+s858,Movie,Night,2017,"Nigeria, Argentina, Spain",Nigeria
+s858,Movie,Night,2017,"Nigeria, Argentina, Spain",Argentina
+s858,Movie,Night,2017,"Nigeria, Argentina, Spain",Spain
+s859,Movie,Lost Wild,2011,"Canada, Japan",Canada
+s859,Movie,Lost Wild,2011,"Canada, Japan",Japan
+s860,Movie,Night Night,2018,United States,United States
+s861,Tv Show,Family,2016,France,France
+s862,Tv Show,Love Code,2005,Italy,Italy
+s863,Movie,Story Light,2024,"Egypt, Indonesia",Egypt
+s863,Movie,Story Light,2024,"Egypt, Indonesia",Indonesia
+s864,Movie,Code Hidden,2024,"Argentina, Italy",Argentina
+s864,Movie,Code Hidden,2024,"Argentina, Italy",Italy
+s865,Movie,Friend Voice Wild,2011,Thailand,Thailand
+s866,Movie,Love Secret Dream,2012,"Argentina, Japan",Argentina
+s866,Movie,Love Secret Dream,2012,"Argentina, Japan",Japan
+s867,Movie,Last Heart Hidden,2016,Unknown,Unknown
+s868,Movie,Love,2017,"Germany, Italy",Germany
+s868,Movie,Love,2017,"Germany, Italy",Italy
+s869,Tv Show,Heart Shadow Crown,2018,Japan,Japan
+s870,Tv Show,Ocean Game,2024,"Germany, Indonesia, United States",Germany
+s870,Tv Show,Ocean Game,2024,"Germany, Indonesia, United States",Indonesia
+s870,Tv Show,Ocean Game,2024,"Germany, Indonesia, United States",United States
+s871,Movie,Soul Crown Friend,2013,France,France
+s872,Movie,Love Night,2010,Canada,Canada
+s873,Movie,Story Voice,2006,"Argentina, Thailand, Canada",Argentina
+s873,Movie,Story Voice,2006,"Argentina, Thailand, Canada",Thailand
+s873,Movie,Story Voice,2006,"Argentina, Thailand, Canada",Canada
+s874,Tv Show,Game,2010,"United States, Thailand",United States
+s874,Tv Show,Game,2010,"United States, Thailand",Thailand
+s875,Movie,Letter,2014,"Australia, Argentina, United States",Australia
+s875,Movie,Letter,2014,"Australia, Argentina, United States",Argentina
+s875,Movie,Letter,2014,"Australia, Argentina, United States",United States
+s876,Movie,Light Empire,2024,"United Kingdom, Canada, Nigeria",United Kingdom
+s876,Movie,Light Empire,2024,"United Kingdom, Canada, Nigeria",Canada
+s876,Movie,Light Empire,2024,"United Kingdom, Canada, Nigeria",Nigeria
+s877,Movie,Letter Kingdom Ocean,2011,Japan,Japan
+s878,Movie,Storm Game Story,2016,"Indonesia, Turkey",Indonesia
+s878,Movie,Storm Game Story,2016,"Indonesia, Turkey",Turkey
+s879,Movie,Fire Voice,2014,"Japan, Turkey",Japan
+s879,Movie,Fire Voice,2014,"Japan, Turkey",Turkey
+s880,Movie,Ocean Friend Letter,2022,"Turkey, Egypt",Turkey
+s880,Movie,Ocean Friend Letter,2022,"Turkey, Egypt",Egypt
+s881,Tv Show,Hidden,2024,Australia,Australia
+s882,Movie,Voice Shadow Secret,2011,"United States, Canada, Australia",United States
+s882,Movie,Voice Shadow Secret,2011,"United States, Canada, Australia",Canada
+s882,Movie,Voice Shadow Secret,2011,"United States, Canada, Australia",Australia
+s883,Movie,Crown Lost Dream,2012,"United Kingdom, Egypt",United Kingdom
+s883,Movie,Crown Lost Dream,2012,"United Kingdom, Egypt",Egypt
+s884,Movie,Letter Wild Storm,2021,"South Korea, Japan, Germany",South Korea
+s884,Movie,Letter Wild Storm,2021,"South Korea, Japan, Germany",Japan
+s884,Movie,Letter Wild Storm,2021,"South Korea, Japan, Germany",Germany
+s885,Tv Show,Kingdom Last Wild,2019,"Argentina, Mexico, Nigeria",Argentina
+s885,Tv Show,Kingdom Last Wild,2019,"Argentina, Mexico, Nigeria",Mexico
+s885,Tv Show,Kingdom Last Wild,2019,"Argentina, Mexico, Nigeria",Nigeria
+s886,Movie,Night Mirror Fire,2024,Egypt,Egypt
+s887,Movie,Game Voice,2018,United States,United States
+s888,Movie,Kingdom Light,2012,United States,United States
+s889,Tv Show,Family Friend Hidden,2018,"Germany, Turkey",Germany
+s889,Tv Show,Family Friend Hidden,2018,"Germany, Turkey",Turkey
+s890,Movie,Fire Fire,2021,"Canada, Philippines",Canada
+s890,Movie,Fire Fire,2021,"Canada, Philippines",Philippines
+s891,Movie,Fire Empire,2019,United Kingdom,United Kingdom
+s892,Tv Show,Shadow Love Heart,2018,"Australia, Argentina, United States",Australia
+s892,Tv Show,Shadow Love Heart,2018,"Australia, Argentina, United States",Argentina
+s892,Tv Show,Shadow Love Heart,2018,"Australia, Argentina, United States",United States
+s893,Movie,Love Story Crown,2021,"Thailand, India",Thailand
+s893,Movie,Love Story Crown,2021,"Thailand, India",India
+s894,Movie,Light,2022,Unknown,Unknown
+s895,Tv Show,Love,2023,"Philippines, United Kingdom",Philippines
+s895,Tv Show,Love,2023,"Philippines, United Kingdom",United Kingdom
+s896,Movie,Wild Kingdom Light,2018,"United States, Thailand, India",United States
+s896,Movie,Wild Kingdom Light,2018,"United States, Thailand, India",Thailand
+s896,Movie,Wild Kingdom Light,2018,"United States, Thailand, India",India
+s897,Movie,Lost Crown Kingdom,2013,Mexico,Mexico
+s898,Movie,Hidden Soul Empire,2015,Unknown,Unknown
+s899,Tv Show,Love Shadow Storm,2022,"Turkey, Indonesia, Italy",Turkey
+s899,Tv Show,Love Shadow Storm,2022,"Turkey, Indonesia, Italy",Indonesia
+s899,Tv Show,Love Shadow Storm,2022,"Turkey, Indonesia, Italy",Italy
+s900,Movie,Night Heart Love,2010,Unknown,Unknown
+s901,Movie,Wild,2017,"Thailand, Egypt, United States",Thailand
+s901,Movie,Wild,2017,"Thailand, Egypt, United States",Egypt
+s901,Movie,Wild,2017,"Thailand, Egypt, United States",United States
+s902,Tv Show,Night,2012,United States,United States
+s903,Movie,Fire Light Wild,2015,"France, Australia",France
+s903,Movie,Fire Light Wild,2015,"France, Australia",Australia
+s904,Movie,Ocean,2022,France,France
+s905,Movie,Family,2016,"Indonesia, Turkey",Indonesia
+s905,Movie,Family,2016,"Indonesia, Turkey",Turkey
+s906,Movie,Shadow,2015,Mexico,Mexico
+s907,Movie,Heart Crown Soul,2006,Turkey,Turkey
+s908,Tv Show,Game Wild Voice,2019,"United Kingdom, Australia, United States",United Kingdom
+s908,Tv Show,Game Wild Voice,2019,"United Kingdom, Australia, United States",Australia
+s908,Tv Show,Game Wild Voice,2019,"United Kingdom, Australia, United States",United States
+s909,Movie,Night,2018,"Australia, Argentina, Nigeria",Australia
+s909,Movie,Night,2018,"Australia, Argentina, Nigeria",Argentina
+s909,Movie,Night,2018,"Australia, Argentina, Nigeria",Nigeria
+s910,Tv Show,Friend,2024,"United Kingdom, South Korea, Egypt",United Kingdom
+s910,Tv Show,Friend,2024,"United Kingdom, South Korea, Egypt",South Korea
+s910,Tv Show,Friend,2024,"United Kingdom, South Korea, Egypt",Egypt
+s911,Movie,Ocean Kingdom Night,2013,Unknown,Unknown
+s912,Tv Show,Light Hidden,2016,Indonesia,Indonesia
+s913,Tv Show,Story Lost,2016,"United States, India",United States
+s913,Tv Show,Story Lost,2016,"United States, India",India
+s914,Movie,Empire Kingdom,2024,"India, United Kingdom, Japan",India
+s914,Movie,Empire Kingdom,2024,"India, United Kingdom, Japan",United Kingdom
+s914,Movie,Empire Kingdom,2024,"India, United Kingdom, Japan",Japan
+s915,Movie,Crown Mirror Code,2014,Unknown,Unknown
+s916,Tv Show,Friend Hidden Wild,2016,"Thailand, Indonesia, France",Thailand
+s916,Tv Show,Friend Hidden Wild,2016,"Thailand, Indonesia, France",Indonesia
+s916,Tv Show,Friend Hidden Wild,2016,"Thailand, Indonesia, France",France
+s917,Tv Show,Fire,2018,"United Kingdom, India, Germany",United Kingdom
+s917,Tv Show,Fire,2018,"United Kingdom, India, Germany",India
+s917,Tv Show,Fire,2018,"United Kingdom, India, Germany",Germany
+s918,Movie,Lost Friend,2016,"Germany, Thailand",Germany
+s918,Movie,Lost Friend,2016,"Germany, Thailand",Thailand
+s919,Movie,Story Secret,2012,Argentina,Argentina
+s920,Movie,Kingdom Story,2016,"Brazil, Japan",Brazil
+s920,Movie,Kingdom Story,2016,"Brazil, Japan",Japan
+s921,Movie,Love,2021,Unknown,Unknown
+s922,Movie,Kingdom,2008,United Kingdom,United Kingdom
+s923,Movie,Letter Friend,2015,Canada,Canada
+s924,Movie,Heart,2010,Australia,Australia
+s925,Tv Show,Light Fire,2022,United States,United States
+s926,Movie,Fire Love Game,2005,"South Korea, India",South Korea
+s926,Movie,Fire Love Game,2005,"South Korea, India",India
+s927,Movie,Wild Crown,2011,"Nigeria, Germany",Nigeria
+s927,Movie,Wild Crown,2011,"Nigeria, Germany",Germany
+s928,Tv Show,Shadow,2017,"United States, United Kingdom",United States
+s928,Tv Show,Shadow,2017,"United States, United Kingdom",United Kingdom
+s929,Movie,Ocean,2024,United Kingdom,United Kingdom
+s930,Movie,Wild Voice Soul,2014,United Kingdom,United Kingdom
+s931,Tv Show,Family Secret,2011,"Italy, Mexico, Canada",Italy
+s931,Tv Show,Family Secret,2011,"Italy, Mexico, Canada",Mexico
+s931,Tv Show,Family Secret,2011,"Italy, Mexico, Canada",Canada
+s932,Movie,Soul Story,2024,"Canada, Spain",Canada
+s932,Movie,Soul Story,2024,"Canada, Spain",Spain
+s933,Movie,Mirror Light Story,2006,"Japan, Italy, Philippines",Japan
+s933,Movie,Mirror Light Story,2006,"Japan, Italy, Philippines",Italy
+s933,Movie,Mirror Light Story,2006,"Japan, Italy, Philippines",Philippines
+s934,Movie,Dream Heart,2001,"Spain, Egypt",Spain
+s934,Movie,Dream Heart,2001,"Spain, Egypt",Egypt
+s935,Tv Show,Story Friend,2017,Canada,Canada
+s936,Movie,Storm,2011,"Germany, France",Germany
+s936,Movie,Storm,2011,"Germany, France",France
+s937,Tv Show,Night Mirror Storm,2008,Germany,Germany
+s938,Tv Show,Dream,2019,"Brazil, India",Brazil
+s938,Tv Show,Dream,2019,"Brazil, India",India
+s939,Tv Show,Family Family,2016,United Kingdom,United Kingdom
+s940,Movie,Crown Story Ocean,2011,"Thailand, Germany, United Kingdom",Thailand
+s940,Movie,Crown Story Ocean,2011,"Thailand, Germany, United Kingdom",Germany
+s940,Movie,Crown Story Ocean,2011,"Thailand, Germany, United Kingdom",United Kingdom
+s941,Movie,Crown Code Kingdom,2007,"Turkey, South Korea, United Kingdom",Turkey
+s941,Movie,Crown Code Kingdom,2007,"Turkey, South Korea, United Kingdom",South Korea
+s941,Movie,Crown Code Kingdom,2007,"Turkey, South Korea, United Kingdom",United Kingdom
+s942,Movie,Voice Kingdom,2020,Mexico,Mexico
+s943,Movie,Empire,2018,"Brazil, Thailand, Philippines",Brazil
+s943,Movie,Empire,2018,"Brazil, Thailand, Philippines",Thailand
+s943,Movie,Empire,2018,"Brazil, Thailand, Philippines",Philippines
+s944,Movie,Mirror,2014,South Korea,South Korea
+s945,Movie,Last,2024,"Nigeria, Egypt, Turkey",Nigeria
+s945,Movie,Last,2024,"Nigeria, Egypt, Turkey",Egypt
+s945,Movie,Last,2024,"Nigeria, Egypt, Turkey",Turkey
+s946,Movie,Secret Friend,2008,"Spain, Italy",Spain
+s946,Movie,Secret Friend,2008,"Spain, Italy",Italy
+s947,Movie,Voice,2005,Thailand,Thailand
+s948,Movie,Fire Night,2010,United States,United States
+s949,Movie,Hidden,2014,Italy,Italy
+s950,Movie,Game Love,2016,"Japan, Egypt, Nigeria",Japan
+s950,Movie,Game Love,2016,"Japan, Egypt, Nigeria",Egypt
+s950,Movie,Game Love,2016,"Japan, Egypt, Nigeria",Nigeria
+s951,Movie,Last Secret Story,2013,"Germany, Egypt",Germany
+s951,Movie,Last Secret Story,2013,"Germany, Egypt",Egypt
+s952,Tv Show,Game,2017,Japan,Japan
+s953,Tv Show,Shadow,2007,South Korea,South Korea
+s954,Movie,Game Ocean,2023,"United Kingdom, Egypt, Canada",United Kingdom
+s954,Movie,Game Ocean,2023,"United Kingdom, Egypt, Canada",Egypt
+s954,Movie,Game Ocean,2023,"United Kingdom, Egypt, Canada",Canada
+s955,Movie,Story Mirror,2014,"Australia, France, Spain",Australia
+s955,Movie,Story Mirror,2014,"Australia, France, Spain",France
+s955,Movie,Story Mirror,2014,"Australia, France, Spain",Spain
+s956,Movie,Shadow,2021,"Italy, United Kingdom",Italy
+s956,Movie,Shadow,2021,"Italy, United Kingdom",United Kingdom
+s957,Movie,Heart Friend Love,2017,Unknown,Unknown
+s958,Tv Show,Light Friend,2017,Brazil,Brazil
+s959,Tv Show,Shadow Storm Love,2018,"South Korea, Canada, Indonesia",South Korea
+s959,Tv Show,Shadow Storm Love,2018,"South Korea, Canada, Indonesia",Canada
+s959,Tv Show,Shadow Storm Love,2018,"South Korea, Canada, Indonesia",Indonesia
+s960,Movie,Game Storm,2017,Germany,Germany
+s961,Tv Show,Letter Love,2018,"India, Nigeria",India
+s961,Tv Show,Letter Love,2018,"India, Nigeria",Nigeria
+s962,Movie,Friend Heart,2022,"Germany, United Kingdom",Germany
+s962,Movie,Friend Heart,2022,"Germany, United Kingdom",United Kingdom
+s963,Movie,Empire Ocean Mirror,2016,Unknown,Unknown
+s964,Movie,Heart Love Night,2019,"Italy, Turkey, Argentina",Italy
+s964,Movie,Heart Love Night,2019,"Italy, Turkey, Argentina",Turkey
+s964,Movie,Heart Love Night,2019,"Italy, Turkey, Argentina",Argentina
+s965,Movie,Heart Game,2014,Argentina,Argentina
+s966,Tv Show,Storm,2023,"Indonesia, Brazil, Canada",Indonesia
+s966,Tv Show,Storm,2023,"Indonesia, Brazil, Canada",Brazil
+s966,Tv Show,Storm,2023,"Indonesia, Brazil, Canada",Canada
+s967,Movie,Last Hidden,2010,Unknown,Unknown
+s968,Movie,Ocean Family,2024,Germany,Germany
+s969,Movie,Mirror Kingdom Last,2014,Indonesia,Indonesia
+s970,Movie,Story,2006,"Philippines, Mexico",Philippines
+s970,Movie,Story,2006,"Philippines, Mexico",Mexico
+s971,Movie,Game Hidden,2015,Mexico,Mexico
+s972,Movie,Hidden Game,2010,"Thailand, Canada, South Korea",Thailand
+s972,Movie,Hidden Game,2010,"Thailand, Canada, South Korea",Canada
+s972,Movie,Hidden Game,2010,"Thailand, Canada, South Korea",South Korea
+s973,Movie,Ocean Last Love,2020,Canada,Canada
+s974,Movie,Dream Friend Voice,2011,Unknown,Unknown
+s975,Tv Show,Ocean,2012,"Japan, South Korea",Japan
+s975,Tv Show,Ocean,2012,"Japan, South Korea",South Korea
+s976,Tv Show,Lost Secret,2003,"Australia, Thailand",Australia
+s976,Tv Show,Lost Secret,2003,"Australia, Thailand",Thailand
+s977,Movie,Wild Code Crown,2012,"South Korea, India, Spain",South Korea
+s977,Movie,Wild Code Crown,2012,"South Korea, India, Spain",India
+s977,Movie,Wild Code Crown,2012,"South Korea, India, Spain",Spain
+s978,Movie,Light,2000,"Brazil, South Korea, Germany",Brazil
+s978,Movie,Light,2000,"Brazil, South Korea, Germany",South Korea
+s978,Movie,Light,2000,"Brazil, South Korea, Germany",Germany
+s979,Movie,Lost Crown,2005,"India, Canada",India
+s979,Movie,Lost Crown,2005,"India, Canada",Canada
+s980,Movie,Mirror Letter,2019,South Korea,South Korea
+s981,Movie,Lost,2019,"Argentina, Australia",Argentina
+s981,Movie,Lost,2019,"Argentina, Australia",Australia
+s982,Tv Show,Game Mirror,2017,"Indonesia, Thailand, Germany",Indonesia
+s982,Tv Show,Game Mirror,2017,"Indonesia, Thailand, Germany",Thailand
+s982,Tv Show,Game Mirror,2017,"Indonesia, Thailand, Germany",Germany
+s983,Movie,Family Empire,2009,South Korea,South Korea
+s984,Tv Show,Storm Storm,2014,"India, Turkey",India
+s984,Tv Show,Storm Storm,2014,"India, Turkey",Turkey
+s985,Movie,Story,2014,"Nigeria, South Korea",Nigeria
+s985,Movie,Story,2014,"Nigeria, South Korea",South Korea
+s986,Movie,Crown,2008,"Philippines, India, United Kingdom",Philippines
+s986,Movie,Crown,2008,"Philippines, India, United Kingdom",India
+s986,Movie,Crown,2008,"Philippines, India, United Kingdom",United Kingdom
+s987,Movie,Fire Fire Last,2024,Egypt,Egypt
+s988,Movie,Night Night,2020,"France, Philippines",France
+s988,Movie,Night Night,2020,"France, Philippines",Philippines
+s989,Movie,Hidden,2013,Australia,Australia
+s990,Movie,Dream Story Kingdom,2015,"Egypt, Brazil",Egypt
+s990,Movie,Dream Story Kingdom,2015,"Egypt, Brazil",Brazil
+s991,Movie,Night,2016,"Canada, South Korea, Mexico",Canada
+s991,Movie,Night,2016,"Canada, South Korea, Mexico",South Korea
+s991,Movie,Night,2016,"Canada, South Korea, Mexico",Mexico
+s992,Movie,Letter Light,2002,"Italy, Canada, Mexico",Italy
+s992,Movie,Letter Light,2002,"Italy, Canada, Mexico",Canada
+s992,Movie,Letter Light,2002,"Italy, Canada, Mexico",Mexico
+s993,Movie,Wild Secret Love,2013,Germany,Germany
+s994,Movie,Friend,2010,"Italy, Thailand, Egypt",Italy
+s994,Movie,Friend,2010,"Italy, Thailand, Egypt",Thailand
+s994,Movie,Friend,2010,"Italy, Thailand, Egypt",Egypt
+s995,Movie,Wild Crown Kingdom,2008,"Nigeria, Egypt, Argentina",Nigeria
+s995,Movie,Wild Crown Kingdom,2008,"Nigeria, Egypt, Argentina",Egypt
+s995,Movie,Wild Crown Kingdom,2008,"Nigeria, Egypt, Argentina",Argentina
+s996,Movie,Mirror Hidden,2013,"South Korea, Italy, Philippines",South Korea
+s996,Movie,Mirror Hidden,2013,"South Korea, Italy, Philippines",Italy
+s996,Movie,Mirror Hidden,2013,"South Korea, Italy, Philippines",Philippines
+s997,Movie,Wild Lost,2024,Egypt,Egypt
+s998,Movie,Soul,2018,"Italy, United States",Italy
+s998,Movie,Soul,2018,"Italy, United States",United States
+s999,Movie,Wild,2011,"Canada, Germany",Canada
+s999,Movie,Wild,2011,"Canada, Germany",Germany
+s1000,Movie,Letter Fire Crown,2018,Canada,Canada
+s1001,Movie,Empire Soul Secret,2023,"Japan, United States",Japan
+s1001,Movie,Empire Soul Secret,2023,"Japan, United States",United States
+s1002,Movie,Wild Soul Mirror,2020,"United States, Turkey, Egypt",United States
+s1002,Movie,Wild Soul Mirror,2020,"United States, Turkey, Egypt",Turkey
+s1002,Movie,Wild Soul Mirror,2020,"United States, Turkey, Egypt",Egypt
+s1003,Movie,Last Game Letter,2015,"Italy, Indonesia, Thailand",Italy
+s1003,Movie,Last Game Letter,2015,"Italy, Indonesia, Thailand",Indonesia
+s1003,Movie,Last Game Letter,2015,"Italy, Indonesia, Thailand",Thailand
+s1004,Tv Show,Night Dream Kingdom,2011,South Korea,South Korea
+s1005,Movie,Voice Storm Storm,2019,Unknown,Unknown
+s1006,Movie,Heart Shadow,2017,"Indonesia, Mexico, Turkey",Indonesia
+s1006,Movie,Heart Shadow,2017,"Indonesia, Mexico, Turkey",Mexico
+s1006,Movie,Heart Shadow,2017,"Indonesia, Mexico, Turkey",Turkey
+s1007,Movie,Soul Storm,2020,"Mexico, Brazil",Mexico
+s1007,Movie,Soul Storm,2020,"Mexico, Brazil",Brazil
+s1008,Tv Show,Story,2018,"Philippines, India, United States",Philippines
+s1008,Tv Show,Story,2018,"Philippines, India, United States",India
+s1008,Tv Show,Story,2018,"Philippines, India, United States",United States
+s1009,Movie,Ocean Wild Lost,2021,"Egypt, Germany, Japan",Egypt
+s1009,Movie,Ocean Wild Lost,2021,"Egypt, Germany, Japan",Germany
+s1009,Movie,Ocean Wild Lost,2021,"Egypt, Germany, Japan",Japan
+s1010,Tv Show,Crown,2011,"Turkey, Japan",Turkey
+s1010,Tv Show,Crown,2011,"Turkey, Japan",Japan
+s1011,Movie,Letter Ocean,2022,"United States, Japan",United States
+s1011,Movie,Letter Ocean,2022,"United States, Japan",Japan
+s1012,Movie,Love Crown Game,2016,"Brazil, Italy, Thailand",Brazil
+s1012,Movie,Love Crown Game,2016,"Brazil, Italy, Thailand",Italy
+s1012,Movie,Love Crown Game,2016,"Brazil, Italy, Thailand",Thailand
+s1013,Movie,Love,2024,Canada,Canada
+s1014,Movie,Kingdom Hidden,2010,Thailand,Thailand
+s1015,Movie,Dream,2024,"South Korea, Canada",South Korea
+s1015,Movie,Dream,2024,"South Korea, Canada",Canada
+s1016,Movie,Wild Storm,2016,"Mexico, Canada, Australia",Mexico
+s1016,Movie,Wild Storm,2016,"Mexico, Canada, Australia",Canada
+s1016,Movie,Wild Storm,2016,"Mexico, Canada, Australia",Australia
+s1017,Movie,Empire Crown,2011,"Argentina, Philippines",Argentina
+s1017,Movie,Empire Crown,2011,"Argentina, Philippines",Philippines
+s1018,Movie,Mirror Mirror Mirror,2012,"Argentina, France, Germany",Argentina
+s1018,Movie,Mirror Mirror Mirror,2012,"Argentina, France, Germany",France
+s1018,Movie,Mirror Mirror Mirror,2012,"Argentina, France, Germany",Germany
+s1019,Movie,Love,2013,"France, Spain, Nigeria",France
+s1019,Movie,Love,2013,"France, Spain, Nigeria",Spain
+s1019,Movie,Love,2013,"France, Spain, Nigeria",Nigeria
+s1020,Tv Show,Empire Code Friend,2017,Brazil,Brazil
+s1021,Tv Show,Friend Friend,2018,"Turkey, Egypt",Turkey
+s1021,Tv Show,Friend Friend,2018,"Turkey, Egypt",Egypt
+s1022,Tv Show,Lost,2011,Unknown,Unknown
+s1023,Movie,Heart Game,2014,"Nigeria, Mexico",Nigeria
+s1023,Movie,Heart Game,2014,"Nigeria, Mexico",Mexico
+s1024,Movie,Fire Mirror Family,2024,"Australia, Nigeria, South Korea",Australia
+s1024,Movie,Fire Mirror Family,2024,"Australia, Nigeria, South Korea",Nigeria
+s1024,Movie,Fire Mirror Family,2024,"Australia, Nigeria, South Korea",South Korea
+s1025,Movie,Family Mirror Wild,2024,"United Kingdom, Argentina",United Kingdom
+s1025,Movie,Family Mirror Wild,2024,"United Kingdom, Argentina",Argentina
+s1026,Tv Show,Voice,2017,France,France
+s1027,Movie,Wild Empire,2015,"Indonesia, Canada, Japan",Indonesia
+s1027,Movie,Wild Empire,2015,"Indonesia, Canada, Japan",Canada
+s1027,Movie,Wild Empire,2015,"Indonesia, Canada, Japan",Japan
+s1028,Movie,Empire Storm,2015,"Brazil, France, South Korea",Brazil
+s1028,Movie,Empire Storm,2015,"Brazil, France, South Korea",France
+s1028,Movie,Empire Storm,2015,"Brazil, France, South Korea",South Korea
+s1029,Movie,Night Ocean Heart,2018,"Nigeria, Brazil, Thailand",Nigeria
+s1029,Movie,Night Ocean Heart,2018,"Nigeria, Brazil, Thailand",Brazil
+s1029,Movie,Night Ocean Heart,2018,"Nigeria, Brazil, Thailand",Thailand
+s1030,Movie,Family Lost Kingdom,2008,France,France
+s1031,Movie,Crown Dream Shadow,2013,Brazil,Brazil
+s1032,Movie,Love,2004,"United States, Canada",United States
+s1032,Movie,Love,2004,"United States, Canada",Canada
+s1033,Tv Show,Story Soul,2017,Japan,Japan
+s1034,Movie,Crown Code,2018,"Italy, France",Italy
+s1034,Movie,Crown Code,2018,"Italy, France",France
+s1035,Movie,Game Ocean Secret,2012,"Philippines, United States, Canada",Philippines
+s1035,Movie,Game Ocean Secret,2012,"Philippines, United States, Canada",United States
+s1035,Movie,Game Ocean Secret,2012,"Philippines, United States, Canada",Canada
+s1036,Tv Show,Love Dream,2024,Argentina,Argentina
+s1037,Tv Show,Letter Mirror,2007,Nigeria,Nigeria
+s1038,Movie,Letter Heart,2006,"United States, Japan, Australia",United States
+s1038,Movie,Letter Heart,2006,"United States, Japan, Australia",Japan
+s1038,Movie,Letter Heart,2006,"United States, Japan, Australia",Australia
+s1039,Movie,Crown,2016,"Australia, Argentina, Indonesia",Australia
+s1039,Movie,Crown,2016,"Australia, Argentina, Indonesia",Argentina
+s1039,Movie,Crown,2016,"Australia, Argentina, Indonesia",Indonesia
+s1040,Movie,Last Love Ocean,2021,"Egypt, Mexico, Japan",Egypt
+s1040,Movie,Last Love Ocean,2021,"Egypt, Mexico, Japan",Mexico
+s1040,Movie,Last Love Ocean,2021,"Egypt, Mexico, Japan",Japan
+s1041,Tv Show,Heart Night Mirror,2024,"South Korea, Canada",South Korea
+s1041,Tv Show,Heart Night Mirror,2024,"South Korea, Canada",Canada
+s1042,Movie,Fire Crown Crown,2012,Thailand,Thailand
+s1043,Movie,Kingdom,2021,"Indonesia, United States, Philippines",Indonesia
+s1043,Movie,Kingdom,2021,"Indonesia, United States, Philippines",United States
+s1043,Movie,Kingdom,2021,"Indonesia, United States, Philippines",Philippines
+s1044,Movie,Friend Ocean,2014,Argentina,Argentina
+s1045,Movie,Storm,2013,"Germany, Italy, Japan",Germany
+s1045,Movie,Storm,2013,"Germany, Italy, Japan",Italy
+s1045,Movie,Storm,2013,"Germany, Italy, Japan",Japan
+s1046,Movie,Voice,2020,Canada,Canada
+s1047,Tv Show,Letter Empire,2018,"Egypt, Canada",Egypt
+s1047,Tv Show,Letter Empire,2018,"Egypt, Canada",Canada
+s1048,Movie,Heart,2005,"Australia, Indonesia",Australia
+s1048,Movie,Heart,2005,"Australia, Indonesia",Indonesia
+s1049,Movie,Wild Ocean,2023,"Italy, Germany, Egypt",Italy
+s1049,Movie,Wild Ocean,2023,"Italy, Germany, Egypt",Germany
+s1049,Movie,Wild Ocean,2023,"Italy, Germany, Egypt",Egypt
+s1050,Tv Show,Soul Last Hidden,2023,Indonesia,Indonesia
+s1051,Movie,Kingdom,2011,Brazil,Brazil
+s1052,Movie,Ocean,2017,France,France
+s1053,Tv Show,Shadow,2017,Mexico,Mexico
+s1054,Movie,Letter Letter Ocean,2016,"South Korea, Spain, Philippines",South Korea
+s1054,Movie,Letter Letter Ocean,2016,"South Korea, Spain, Philippines",Spain
+s1054,Movie,Letter Letter Ocean,2016,"South Korea, Spain, Philippines",Philippines
+s1055,Movie,Secret Hidden Wild,2011,Unknown,Unknown
+s1056,Tv Show,Family,2010,"United Kingdom, Thailand",United Kingdom
+s1056,Tv Show,Family,2010,"United Kingdom, Thailand",Thailand
+s1057,Movie,Friend Light,2014,"Brazil, Turkey",Brazil
+s1057,Movie,Friend Light,2014,"Brazil, Turkey",Turkey
+s1058,Movie,Crown Love Crown,2022,"United Kingdom, Nigeria, South Korea",United Kingdom
+s1058,Movie,Crown Love Crown,2022,"United Kingdom, Nigeria, South Korea",Nigeria
+s1058,Movie,Crown Love Crown,2022,"United Kingdom, Nigeria, South Korea",South Korea
+s1059,Tv Show,Night Crown,2018,"France, Italy",France
+s1059,Tv Show,Night Crown,2018,"France, Italy",Italy
+s1060,Movie,Night Wild Dream,2012,Mexico,Mexico
+s1061,Movie,Voice Voice,2019,"South Korea, Argentina, United Kingdom",South Korea
+s1061,Movie,Voice Voice,2019,"South Korea, Argentina, United Kingdom",Argentina
+s1061,Movie,Voice Voice,2019,"South Korea, Argentina, United Kingdom",United Kingdom
+s1062,Tv Show,Voice Empire Code,1997,"Australia, United States, Egypt",Australia
+s1062,Tv Show,Voice Empire Code,1997,"Australia, United States, Egypt",United States
+s1062,Tv Show,Voice Empire Code,1997,"Australia, United States, Egypt",Egypt
+s1063,Tv Show,Storm Story,2021,Japan,Japan
+s1064,Tv Show,Game Code,2004,"Canada, Philippines, Brazil",Canada
+s1064,Tv Show,Game Code,2004,"Canada, Philippines, Brazil",Philippines
+s1064,Tv Show,Game Code,2004,"Canada, Philippines, Brazil",Brazil
+s1065,Movie,Dream Friend,2012,"Thailand, Argentina",Thailand
+s1065,Movie,Dream Friend,2012,"Thailand, Argentina",Argentina
+s1066,Movie,Lost Code Shadow,2008,"Egypt, Mexico, South Korea",Egypt
+s1066,Movie,Lost Code Shadow,2008,"Egypt, Mexico, South Korea",Mexico
+s1066,Movie,Lost Code Shadow,2008,"Egypt, Mexico, South Korea",South Korea
+s1067,Tv Show,Letter Kingdom Wild,2007,"Philippines, Australia",Philippines
+s1067,Tv Show,Letter Kingdom Wild,2007,"Philippines, Australia",Australia
+s1068,Movie,Letter,2021,"Spain, United States",Spain
+s1068,Movie,Letter,2021,"Spain, United States",United States
+s1069,Tv Show,Friend Story Mirror,2012,Australia,Australia
+s1070,Movie,Empire Friend,2017,Unknown,Unknown
+s1071,Tv Show,Soul Kingdom Crown,2014,"Philippines, India, United Kingdom",Philippines
+s1071,Tv Show,Soul Kingdom Crown,2014,"Philippines, India, United Kingdom",India
+s1071,Tv Show,Soul Kingdom Crown,2014,"Philippines, India, United Kingdom",United Kingdom
+s1072,Movie,Heart Mirror Love,2017,Australia,Australia
+s1073,Movie,Family Soul Secret,2015,"Nigeria, Canada",Nigeria
+s1073,Movie,Family Soul Secret,2015,"Nigeria, Canada",Canada
+s1074,Movie,Fire Letter,2007,"Nigeria, Japan, Egypt",Nigeria
+s1074,Movie,Fire Letter,2007,"Nigeria, Japan, Egypt",Japan
+s1074,Movie,Fire Letter,2007,"Nigeria, Japan, Egypt",Egypt
+s1075,Movie,Wild,2020,United States,United States
+s1076,Movie,Last Light Hidden,2012,"India, Turkey, Indonesia",India
+s1076,Movie,Last Light Hidden,2012,"India, Turkey, Indonesia",Turkey
+s1076,Movie,Last Light Hidden,2012,"India, Turkey, Indonesia",Indonesia
+s1077,Movie,Dream Love Game,2005,"Mexico, South Korea",Mexico
+s1077,Movie,Dream Love Game,2005,"Mexico, South Korea",South Korea
+s1078,Movie,Soul Letter Last,2012,Indonesia,Indonesia
+s1079,Movie,Mirror,2024,Turkey,Turkey
+s1080,Movie,Secret Game Hidden,2020,Unknown,Unknown
+s1081,Movie,Friend Voice Love,2012,Argentina,Argentina
+s1082,Movie,Code Last,2012,"Canada, Spain",Canada
+s1082,Movie,Code Last,2012,"Canada, Spain",Spain
+s1083,Tv Show,Night Crown,2013,"Germany, Egypt",Germany
+s1083,Tv Show,Night Crown,2013,"Germany, Egypt",Egypt
+s1084,Movie,Game Soul,2024,"Canada, Turkey",Canada
+s1084,Movie,Game Soul,2024,"Canada, Turkey",Turkey
+s1085,Tv Show,Story Wild,2017,"France, South Korea",France
+s1085,Tv Show,Story Wild,2017,"France, South Korea",South Korea
+s1086,Tv Show,Heart Voice,2017,"Philippines, India",Philippines
+s1086,Tv Show,Heart Voice,2017,"Philippines, India",India
+s1087,Movie,Secret Letter Code,2021,"Nigeria, South Korea, Egypt",Nigeria
+s1087,Movie,Secret Letter Code,2021,"Nigeria, South Korea, Egypt",South Korea
+s1087,Movie,Secret Letter Code,2021,"Nigeria, South Korea, Egypt",Egypt
+s1088,Tv Show,Lost Light,2016,"Egypt, Brazil",Egypt
+s1088,Tv Show,Lost Light,2016,"Egypt, Brazil",Brazil
+s1089,Movie,Heart,2013,"Canada, Philippines, South Korea",Canada
+s1089,Movie,Heart,2013,"Canada, Philippines, South Korea",Philippines
+s1089,Movie,Heart,2013,"Canada, Philippines, South Korea",South Korea
+s1090,Tv Show,Voice,2013,"Thailand, Turkey",Thailand
+s1090,Tv Show,Voice,2013,"Thailand, Turkey",Turkey
+s1091,Movie,Mirror,2014,"Germany, Egypt",Germany
+s1091,Movie,Mirror,2014,"Germany, Egypt",Egypt
+s1092,Tv Show,Kingdom,2014,Unknown,Unknown
+s1093,Tv Show,Ocean Game,2019,Thailand,Thailand
+s1094,Tv Show,Mirror Fire Wild,2015,Canada,Canada
+s1095,Tv Show,Voice Crown Night,2019,"Mexico, Australia, France",Mexico
+s1095,Tv Show,Voice Crown Night,2019,"Mexico, Australia, France",Australia
+s1095,Tv Show,Voice Crown Night,2019,"Mexico, Australia, France",France
+s1096,Tv Show,Hidden Shadow,2014,Unknown,Unknown
+s1097,Tv Show,Game Fire,2015,France,France
+s1098,Tv Show,Love,2003,Turkey,Turkey
+s1099,Tv Show,Game Kingdom,2020,Unknown,Unknown
+s1100,Movie,Crown Family Letter,2017,"Turkey, France",Turkey
+s1100,Movie,Crown Family Letter,2017,"Turkey, France",France
+s1101,Tv Show,Story Fire,2020,"Argentina, United Kingdom",Argentina
+s1101,Tv Show,Story Fire,2020,"Argentina, United Kingdom",United Kingdom
+s1102,Movie,Soul Storm Kingdom,1997,"Spain, United States",Spain
+s1102,Movie,Soul Storm Kingdom,1997,"Spain, United States",United States
+s1103,Movie,Dream,2024,Unknown,Unknown
+s1104,Movie,Soul,2014,"Germany, South Korea",Germany
+s1104,Movie,Soul,2014,"Germany, South Korea",South Korea
+s1105,Movie,Shadow Hidden Letter,2021,"Indonesia, France",Indonesia
+s1105,Movie,Shadow Hidden Letter,2021,"Indonesia, France",France
+s1106,Tv Show,Story,2008,"Nigeria, Philippines",Nigeria
+s1106,Tv Show,Story,2008,"Nigeria, Philippines",Philippines
+s1107,Tv Show,Mirror,2018,"Australia, United Kingdom, Turkey",Australia
+s1107,Tv Show,Mirror,2018,"Australia, United Kingdom, Turkey",United Kingdom
+s1107,Tv Show,Mirror,2018,"Australia, United Kingdom, Turkey",Turkey
+s1108,Movie,Friend Light Storm,2008,Canada,Canada
+s1109,Tv Show,Dream Storm Voice,2011,Germany,Germany
+s1110,Movie,Storm Crown,2024,"Spain, Philippines, Australia",Spain
+s1110,Movie,Storm Crown,2024,"Spain, Philippines, Australia",Philippines
+s1110,Movie,Storm Crown,2024,"Spain, Philippines, Australia",Australia
+s1111,Movie,Game Kingdom Shadow,2013,"Japan, Italy",Japan
+s1111,Movie,Game Kingdom Shadow,2013,"Japan, Italy",Italy
+s1112,Tv Show,Code Shadow Shadow,2016,"South Korea, Spain",South Korea
+s1112,Tv Show,Code Shadow Shadow,2016,"South Korea, Spain",Spain
+s1113,Movie,Empire Voice Hidden,2020,"Japan, France",Japan
+s1113,Movie,Empire Voice Hidden,2020,"Japan, France",France
+s1114,Tv Show,Voice,2017,"Brazil, Philippines",Brazil
+s1114,Tv Show,Voice,2017,"Brazil, Philippines",Philippines
+s1115,Movie,Story Crown Story,2015,"Australia, Italy",Australia
+s1115,Movie,Story Crown Story,2015,"Australia, Italy",Italy
+s1116,Tv Show,Story,2017,"Thailand, Indonesia",Thailand
+s1116,Tv Show,Story,2017,"Thailand, Indonesia",Indonesia
+s1117,Movie,Fire,2024,"Germany, Spain, Brazil",Germany
+s1117,Movie,Fire,2024,"Germany, Spain, Brazil",Spain
+s1117,Movie,Fire,2024,"Germany, Spain, Brazil",Brazil
+s1118,Movie,Voice Crown Hidden,2014,"India, Turkey",India
+s1118,Movie,Voice Crown Hidden,2014,"India, Turkey",Turkey
+s1119,Tv Show,Light,2016,"United Kingdom, Nigeria, Australia",United Kingdom
+s1119,Tv Show,Light,2016,"United Kingdom, Nigeria, Australia",Nigeria
+s1119,Tv Show,Light,2016,"United Kingdom, Nigeria, Australia",Australia
+s1120,Tv Show,Letter,2021,"Turkey, United States, Mexico",Turkey
+s1120,Tv Show,Letter,2021,"Turkey, United States, Mexico",United States
+s1120,Tv Show,Letter,2021,"Turkey, United States, Mexico",Mexico
+s1121,Tv Show,Last Voice,2021,Unknown,Unknown
+s1122,Movie,Ocean Storm,2022,Unknown,Unknown
+s1123,Tv Show,Fire Friend Crown,2018,"Philippines, Nigeria, Egypt",Philippines
+s1123,Tv Show,Fire Friend Crown,2018,"Philippines, Nigeria, Egypt",Nigeria
+s1123,Tv Show,Fire Friend Crown,2018,"Philippines, Nigeria, Egypt",Egypt
+s1124,Movie,Love,2008,"Argentina, United States, Italy",Argentina
+s1124,Movie,Love,2008,"Argentina, United States, Italy",United States
+s1124,Movie,Love,2008,"Argentina, United States, Italy",Italy
+s1125,Tv Show,Shadow Heart Lost,2024,"Japan, Thailand",Japan
+s1125,Tv Show,Shadow Heart Lost,2024,"Japan, Thailand",Thailand
+s1126,Tv Show,Wild,2008,Indonesia,Indonesia
+s1127,Movie,Letter Ocean,2016,United States,United States
+s1128,Tv Show,Night Friend Dream,2010,"Germany, Spain, Japan",Germany
+s1128,Tv Show,Night Friend Dream,2010,"Germany, Spain, Japan",Spain
+s1128,Tv Show,Night Friend Dream,2010,"Germany, Spain, Japan",Japan
+s1129,Tv Show,Soul Empire Secret,2014,Unknown,Unknown
+s1130,Movie,Wild Crown Soul,2016,"Mexico, Philippines, Nigeria",Mexico
+s1130,Movie,Wild Crown Soul,2016,"Mexico, Philippines, Nigeria",Philippines
+s1130,Movie,Wild Crown Soul,2016,"Mexico, Philippines, Nigeria",Nigeria
+s1131,Movie,Secret Ocean Story,2016,"Indonesia, Japan",Indonesia
+s1131,Movie,Secret Ocean Story,2016,"Indonesia, Japan",Japan
+s1132,Movie,Soul,2017,"India, Canada",India
+s1132,Movie,Soul,2017,"India, Canada",Canada
+s1133,Tv Show,Storm Storm,2024,Unknown,Unknown
+s1134,Movie,Empire Night Game,2017,"Indonesia, Argentina",Indonesia
+s1134,Movie,Empire Night Game,2017,"Indonesia, Argentina",Argentina
+s1135,Tv Show,Game Kingdom,2013,"Italy, Germany, Nigeria",Italy
+s1135,Tv Show,Game Kingdom,2013,"Italy, Germany, Nigeria",Germany
+s1135,Tv Show,Game Kingdom,2013,"Italy, Germany, Nigeria",Nigeria
+s1136,Tv Show,Soul Wild,2020,"Italy, South Korea",Italy
+s1136,Tv Show,Soul Wild,2020,"Italy, South Korea",South Korea
+s1137,Movie,Empire Night Code,2022,Philippines,Philippines
+s1138,Movie,Family,2007,"Philippines, South Korea, Thailand",Philippines
+s1138,Movie,Family,2007,"Philippines, South Korea, Thailand",South Korea
+s1138,Movie,Family,2007,"Philippines, South Korea, Thailand",Thailand
+s1139,Movie,Code,2018,"Nigeria, Canada",Nigeria
+s1139,Movie,Code,2018,"Nigeria, Canada",Canada
+s1140,Movie,Soul Mirror Lost,2019,"United States, Philippines",United States
+s1140,Movie,Soul Mirror Lost,2019,"United States, Philippines",Philippines
+s1141,Tv Show,Mirror Empire Friend,2013,France,France
+s1142,Movie,Voice Storm Secret,2023,"South Korea, India, Nigeria",South Korea
+s1142,Movie,Voice Storm Secret,2023,"South Korea, India, Nigeria",India
+s1142,Movie,Voice Storm Secret,2023,"South Korea, India, Nigeria",Nigeria
+s1143,Movie,Fire,2014,Australia,Australia
+s1144,Movie,Voice Love,2015,Mexico,Mexico
+s1145,Movie,Light Fire,2013,Unknown,Unknown
+s1146,Movie,Letter Light Story,2015,"Egypt, France, Indonesia",Egypt
+s1146,Movie,Letter Light Story,2015,"Egypt, France, Indonesia",France
+s1146,Movie,Letter Light Story,2015,"Egypt, France, Indonesia",Indonesia
+s1147,Movie,Shadow Letter Last,2008,Egypt,Egypt
+s1148,Movie,Game Light Story,2006,Unknown,Unknown
+s1149,Tv Show,Secret,2024,"India, Egypt",India
+s1149,Tv Show,Secret,2024,"India, Egypt",Egypt
+s1150,Movie,Shadow Letter,2009,"Turkey, Canada",Turkey
+s1150,Movie,Shadow Letter,2009,"Turkey, Canada",Canada
+s1151,Movie,Wild Shadow Night,2009,"France, Philippines, Spain",France
+s1151,Movie,Wild Shadow Night,2009,"France, Philippines, Spain",Philippines
+s1151,Movie,Wild Shadow Night,2009,"France, Philippines, Spain",Spain
+s1152,Tv Show,Soul Crown Letter,2002,"Japan, United Kingdom, Thailand",Japan
+s1152,Tv Show,Soul Crown Letter,2002,"Japan, United Kingdom, Thailand",United Kingdom
+s1152,Tv Show,Soul Crown Letter,2002,"Japan, United Kingdom, Thailand",Thailand
+s1153,Movie,Friend,2011,"Brazil, Thailand, India",Brazil
+s1153,Movie,Friend,2011,"Brazil, Thailand, India",Thailand
+s1153,Movie,Friend,2011,"Brazil, Thailand, India",India
+s1154,Tv Show,Light Story Night,2007,"Egypt, India",Egypt
+s1154,Tv Show,Light Story Night,2007,"Egypt, India",India
+s1155,Tv Show,Kingdom Mirror,2024,"Turkey, Italy",Turkey
+s1155,Tv Show,Kingdom Mirror,2024,"Turkey, Italy",Italy
+s1156,Movie,Night,2021,"United States, France",United States
+s1156,Movie,Night,2021,"United States, France",France
+s1157,Movie,Voice,2010,"United Kingdom, Italy, Germany",United Kingdom
+s1157,Movie,Voice,2010,"United Kingdom, Italy, Germany",Italy
+s1157,Movie,Voice,2010,"United Kingdom, Italy, Germany",Germany
+s1158,Movie,Story,2024,"Germany, Brazil, Canada",Germany
+s1158,Movie,Story,2024,"Germany, Brazil, Canada",Brazil
+s1158,Movie,Story,2024,"Germany, Brazil, Canada",Canada
+s1159,Movie,Kingdom,2020,"Brazil, Germany, Indonesia",Brazil
+s1159,Movie,Kingdom,2020,"Brazil, Germany, Indonesia",Germany
+s1159,Movie,Kingdom,2020,"Brazil, Germany, Indonesia",Indonesia
+s1160,Movie,Game Soul,2013,"France, Mexico, Indonesia",France
+s1160,Movie,Game Soul,2013,"France, Mexico, Indonesia",Mexico
+s1160,Movie,Game Soul,2013,"France, Mexico, Indonesia",Indonesia
+s1161,Movie,Crown Secret,2000,"Japan, Italy",Japan
+s1161,Movie,Crown Secret,2000,"Japan, Italy",Italy
+s1162,Movie,Night Letter Voice,2024,Australia,Australia
+s1163,Movie,Storm Empire Voice,2006,Australia,Australia
+s1164,Movie,Dream,2005,"Indonesia, India",Indonesia
+s1164,Movie,Dream,2005,"Indonesia, India",India
+s1165,Movie,Hidden Dream Kingdom,2021,"Philippines, Egypt",Philippines
+s1165,Movie,Hidden Dream Kingdom,2021,"Philippines, Egypt",Egypt
+s1166,Movie,Letter,2024,United States,United States
+s1167,Movie,Night,2023,"Mexico, Germany",Mexico
+s1167,Movie,Night,2023,"Mexico, Germany",Germany
+s1168,Tv Show,Kingdom Fire,2018,"Brazil, South Korea, India",Brazil
+s1168,Tv Show,Kingdom Fire,2018,"Brazil, South Korea, India",South Korea
+s1168,Tv Show,Kingdom Fire,2018,"Brazil, South Korea, India",India
+s1169,Movie,Letter,2018,"Indonesia, Nigeria, South Korea",Indonesia
+s1169,Movie,Letter,2018,"Indonesia, Nigeria, South Korea",Nigeria
+s1169,Movie,Letter,2018,"Indonesia, Nigeria, South Korea",South Korea
+s1170,Tv Show,Secret Night Kingdom,2020,Thailand,Thailand
+s1171,Movie,Letter,2019,Turkey,Turkey
+s1172,Movie,Game,2016,"Mexico, United Kingdom, India",Mexico
+s1172,Movie,Game,2016,"Mexico, United Kingdom, India",United Kingdom
+s1172,Movie,Game,2016,"Mexico, United Kingdom, India",India
+s1173,Movie,Heart Friend,2015,"Canada, United States",Canada
+s1173,Movie,Heart Friend,2015,"Canada, United States",United States
+s1174,Tv Show,Empire Hidden Ocean,2014,"Egypt, Indonesia, Thailand",Egypt
+s1174,Tv Show,Empire Hidden Ocean,2014,"Egypt, Indonesia, Thailand",Indonesia
+s1174,Tv Show,Empire Hidden Ocean,2014,"Egypt, Indonesia, Thailand",Thailand
+s1175,Tv Show,Hidden,2010,"Spain, Indonesia, Germany",Spain
+s1175,Tv Show,Hidden,2010,"Spain, Indonesia, Germany",Indonesia
+s1175,Tv Show,Hidden,2010,"Spain, Indonesia, Germany",Germany
+s1176,Movie,Wild Secret,2013,Argentina,Argentina
+s1177,Tv Show,Hidden Heart Hidden,2004,"Egypt, United Kingdom, Nigeria",Egypt
+s1177,Tv Show,Hidden Heart Hidden,2004,"Egypt, United Kingdom, Nigeria",United Kingdom
+s1177,Tv Show,Hidden Heart Hidden,2004,"Egypt, United Kingdom, Nigeria",Nigeria
+s1178,Movie,Hidden Empire Kingdom,2014,"Turkey, Mexico",Turkey
+s1178,Movie,Hidden Empire Kingdom,2014,"Turkey, Mexico",Mexico
+s1179,Movie,Family Fire Last,2009,India,India
+s1180,Movie,Love,2008,"Turkey, Brazil, Indonesia",Turkey
+s1180,Movie,Love,2008,"Turkey, Brazil, Indonesia",Brazil
+s1180,Movie,Love,2008,"Turkey, Brazil, Indonesia",Indonesia
+s1181,Movie,Shadow Shadow,2016,"India, Australia, United Kingdom",India
+s1181,Movie,Shadow Shadow,2016,"India, Australia, United Kingdom",Australia
+s1181,Movie,Shadow Shadow,2016,"India, Australia, United Kingdom",United Kingdom
+s1182,Tv Show,Empire Letter,2023,Nigeria,Nigeria
+s1183,Tv Show,Shadow Game,2020,"India, Canada",India
+s1183,Tv Show,Shadow Game,2020,"India, Canada",Canada
+s1184,Tv Show,Mirror Empire,2005,Philippines,Philippines
+s1185,Movie,Lost,2009,"France, Australia",France
+s1185,Movie,Lost,2009,"France, Australia",Australia
+s1186,Movie,Game Ocean Last,2020,"Germany, South Korea",Germany
+s1186,Movie,Game Ocean Last,2020,"Germany, South Korea",South Korea
+s1187,Movie,Shadow Family Lost,2009,"Argentina, Philippines, Egypt",Argentina
+s1187,Movie,Shadow Family Lost,2009,"Argentina, Philippines, Egypt",Philippines
+s1187,Movie,Shadow Family Lost,2009,"Argentina, Philippines, Egypt",Egypt
+s1188,Tv Show,Last Light Soul,2013,"South Korea, Brazil, Nigeria",South Korea
+s1188,Tv Show,Last Light Soul,2013,"South Korea, Brazil, Nigeria",Brazil
+s1188,Tv Show,Last Light Soul,2013,"South Korea, Brazil, Nigeria",Nigeria
+s1189,Movie,Story,2018,"Thailand, Turkey, Germany",Thailand
+s1189,Movie,Story,2018,"Thailand, Turkey, Germany",Turkey
+s1189,Movie,Story,2018,"Thailand, Turkey, Germany",Germany
+s1190,Tv Show,Lost Dream,2009,"United Kingdom, Argentina, Thailand",United Kingdom
+s1190,Tv Show,Lost Dream,2009,"United Kingdom, Argentina, Thailand",Argentina
+s1190,Tv Show,Lost Dream,2009,"United Kingdom, Argentina, Thailand",Thailand
+s1191,Movie,Voice,2015,"Nigeria, Indonesia, United States",Nigeria
+s1191,Movie,Voice,2015,"Nigeria, Indonesia, United States",Indonesia
+s1191,Movie,Voice,2015,"Nigeria, Indonesia, United States",United States
+s1192,Tv Show,Wild Storm Storm,2006,"Italy, Egypt",Italy
+s1192,Tv Show,Wild Storm Storm,2006,"Italy, Egypt",Egypt
+s1193,Tv Show,Soul Empire,2011,"Turkey, Canada, Philippines",Turkey
+s1193,Tv Show,Soul Empire,2011,"Turkey, Canada, Philippines",Canada
+s1193,Tv Show,Soul Empire,2011,"Turkey, Canada, Philippines",Philippines
+s1194,Movie,Shadow,2016,"Japan, Canada",Japan
+s1194,Movie,Shadow,2016,"Japan, Canada",Canada
+s1195,Movie,Storm Friend Wild,2005,Egypt,Egypt
+s1196,Movie,Heart,2017,"Mexico, Argentina",Mexico
+s1196,Movie,Heart,2017,"Mexico, Argentina",Argentina
+s1197,Movie,Soul Friend,2014,"Argentina, Spain",Argentina
+s1197,Movie,Soul Friend,2014,"Argentina, Spain",Spain
+s1198,Movie,Letter Secret Family,2018,"Spain, Nigeria, Germany",Spain
+s1198,Movie,Letter Secret Family,2018,"Spain, Nigeria, Germany",Nigeria
+s1198,Movie,Letter Secret Family,2018,"Spain, Nigeria, Germany",Germany
+s1199,Tv Show,Empire Hidden,2016,"Brazil, India, France",Brazil
+s1199,Tv Show,Empire Hidden,2016,"Brazil, India, France",India
+s1199,Tv Show,Empire Hidden,2016,"Brazil, India, France",France
+s1200,Tv Show,Fire Family,2023,"Mexico, Germany, Italy",Mexico
+s1200,Tv Show,Fire Family,2023,"Mexico, Germany, Italy",Germany
+s1200,Tv Show,Fire Family,2023,"Mexico, Germany, Italy",Italy
+s1201,Tv Show,Voice,2015,Australia,Australia
+s1202,Movie,Wild Letter,2012,"Mexico, Canada, Spain",Mexico
+s1202,Movie,Wild Letter,2012,"Mexico, Canada, Spain",Canada
+s1202,Movie,Wild Letter,2012,"Mexico, Canada, Spain",Spain
+s1203,Movie,Friend Kingdom,2015,"Germany, Turkey, Canada",Germany
+s1203,Movie,Friend Kingdom,2015,"Germany, Turkey, Canada",Turkey
+s1203,Movie,Friend Kingdom,2015,"Germany, Turkey, Canada",Canada
+s1204,Movie,Love Voice Empire,2018,United Kingdom,United Kingdom
+s1205,Tv Show,Last Light,2015,"Mexico, United States",Mexico
+s1205,Tv Show,Last Light,2015,"Mexico, United States",United States
+s1206,Tv Show,Friend,2015,"Canada, Japan, Thailand",Canada
+s1206,Tv Show,Friend,2015,"Canada, Japan, Thailand",Japan
+s1206,Tv Show,Friend,2015,"Canada, Japan, Thailand",Thailand
+s1207,Movie,Shadow,2010,South Korea,South Korea
+s1208,Tv Show,Game Voice Heart,2011,"United Kingdom, Brazil, South Korea",United Kingdom
+s1208,Tv Show,Game Voice Heart,2011,"United Kingdom, Brazil, South Korea",Brazil
+s1208,Tv Show,Game Voice Heart,2011,"United Kingdom, Brazil, South Korea",South Korea
+s1209,Movie,Letter,2006,Japan,Japan
+s1210,Movie,Mirror Storm,2024,"Argentina, Turkey, Germany",Argentina
+s1210,Movie,Mirror Storm,2024,"Argentina, Turkey, Germany",Turkey
+s1210,Movie,Mirror Storm,2024,"Argentina, Turkey, Germany",Germany
+s1211,Tv Show,Secret Empire,2007,"Egypt, South Korea",Egypt
+s1211,Tv Show,Secret Empire,2007,"Egypt, South Korea",South Korea
+s1212,Movie,Last Kingdom,2010,Germany,Germany
+s1213,Movie,Shadow Hidden Shadow,2010,Unknown,Unknown
+s1214,Movie,Ocean,2020,Unknown,Unknown
+s1215,Tv Show,Wild,2013,"India, Italy",India
+s1215,Tv Show,Wild,2013,"India, Italy",Italy
+s1216,Movie,Story Dream,2022,Unknown,Unknown
+s1217,Movie,Love,2010,"Indonesia, Philippines",Indonesia
+s1217,Movie,Love,2010,"Indonesia, Philippines",Philippines
+s1218,Tv Show,Night Night Night,2016,Indonesia,Indonesia
+s1219,Tv Show,Letter,2009,"Canada, Australia, Philippines",Canada
+s1219,Tv Show,Letter,2009,"Canada, Australia, Philippines",Australia
+s1219,Tv Show,Letter,2009,"Canada, Australia, Philippines",Philippines
+s1220,Movie,Night Lost,2024,Unknown,Unknown
+s1221,Tv Show,Code Game Voice,2007,"Australia, Canada, Egypt",Australia
+s1221,Tv Show,Code Game Voice,2007,"Australia, Canada, Egypt",Canada
+s1221,Tv Show,Code Game Voice,2007,"Australia, Canada, Egypt",Egypt
+s1222,Tv Show,Code Secret,2016,Philippines,Philippines
+s1223,Movie,Dream Code Story,2018,Brazil,Brazil
+s1224,Tv Show,Hidden,2017,Canada,Canada
+s1225,Movie,Hidden Voice Wild,2013,"Egypt, Indonesia, Spain",Egypt
+s1225,Movie,Hidden Voice Wild,2013,"Egypt, Indonesia, Spain",Indonesia
+s1225,Movie,Hidden Voice Wild,2013,"Egypt, Indonesia, Spain",Spain
+s1226,Tv Show,Soul Empire Love,2014,Turkey,Turkey
+s1227,Tv Show,Shadow Wild Night,2015,"France, Indonesia",France
+s1227,Tv Show,Shadow Wild Night,2015,"France, Indonesia",Indonesia
+s1228,Tv Show,Code Letter,2014,"United States, France",United States
+s1228,Tv Show,Code Letter,2014,"United States, France",France
+s1229,Tv Show,Dream Hidden,2020,Philippines,Philippines
+s1230,Tv Show,Ocean,2024,Spain,Spain
+s1231,Tv Show,Crown Ocean,2011,Unknown,Unknown
+s1232,Tv Show,Love,2006,"Canada, India, South Korea",Canada
+s1232,Tv Show,Love,2006,"Canada, India, South Korea",India
+s1232,Tv Show,Love,2006,"Canada, India, South Korea",South Korea
+s1233,Tv Show,Crown Game Hidden,2014,"Thailand, Germany",Thailand
+s1233,Tv Show,Crown Game Hidden,2014,"Thailand, Germany",Germany
+s1234,Movie,Love Heart Ocean,2024,"United Kingdom, Egypt, Japan",United Kingdom
+s1234,Movie,Love Heart Ocean,2024,"United Kingdom, Egypt, Japan",Egypt
+s1234,Movie,Love Heart Ocean,2024,"United Kingdom, Egypt, Japan",Japan
+s1235,Movie,Light Shadow,2010,"Argentina, Mexico, Brazil",Argentina
+s1235,Movie,Light Shadow,2010,"Argentina, Mexico, Brazil",Mexico
+s1235,Movie,Light Shadow,2010,"Argentina, Mexico, Brazil",Brazil
+s1236,Movie,Code Heart Kingdom,2024,"Japan, Turkey, Philippines",Japan
+s1236,Movie,Code Heart Kingdom,2024,"Japan, Turkey, Philippines",Turkey
+s1236,Movie,Code Heart Kingdom,2024,"Japan, Turkey, Philippines",Philippines
+s1237,Movie,Empire,2024,Unknown,Unknown
+s1238,Movie,Code Hidden Heart,2011,"Italy, Turkey",Italy
+s1238,Movie,Code Hidden Heart,2011,"Italy, Turkey",Turkey
+s1239,Movie,Dream Mirror Secret,2018,Argentina,Argentina
+s1240,Movie,Last,2024,"Germany, Japan, Spain",Germany
+s1240,Movie,Last,2024,"Germany, Japan, Spain",Japan
+s1240,Movie,Last,2024,"Germany, Japan, Spain",Spain
+s1241,Movie,Shadow,2012,Egypt,Egypt
+s1242,Movie,Love,2013,Mexico,Mexico
+s1243,Movie,Empire Crown,2011,Australia,Australia
+s1244,Movie,Friend,2008,"Spain, United States, South Korea",Spain
+s1244,Movie,Friend,2008,"Spain, United States, South Korea",United States
+s1244,Movie,Friend,2008,"Spain, United States, South Korea",South Korea
+s1245,Movie,Secret Game Hidden,2011,Germany,Germany
+s1246,Movie,Soul Light Wild,2007,"Egypt, Thailand",Egypt
+s1246,Movie,Soul Light Wild,2007,"Egypt, Thailand",Thailand
+s1247,Movie,Fire Mirror Dream,2015,"Australia, Egypt",Australia
+s1247,Movie,Fire Mirror Dream,2015,"Australia, Egypt",Egypt
+s1248,Tv Show,Voice,2010,Nigeria,Nigeria
+s1249,Movie,Game Game,2016,"Italy, United Kingdom",Italy
+s1249,Movie,Game Game,2016,"Italy, United Kingdom",United Kingdom
+s1250,Movie,Shadow Soul Last,2005,"Egypt, Canada",Egypt
+s1250,Movie,Shadow Soul Last,2005,"Egypt, Canada",Canada
+s1251,Movie,Shadow Letter Crown,2016,Turkey,Turkey
+s1252,Movie,Ocean Friend,2020,"South Korea, Brazil, Mexico",South Korea
+s1252,Movie,Ocean Friend,2020,"South Korea, Brazil, Mexico",Brazil
+s1252,Movie,Ocean Friend,2020,"South Korea, Brazil, Mexico",Mexico
+s1253,Movie,Last,2003,Japan,Japan
+s1254,Movie,Love,2017,Turkey,Turkey
+s1255,Movie,Crown Hidden Wild,2022,"Japan, Indonesia",Japan
+s1255,Movie,Crown Hidden Wild,2022,"Japan, Indonesia",Indonesia
+s1256,Movie,Empire Fire,2007,Unknown,Unknown
+s1257,Tv Show,Dream Dream,2024,"Philippines, Mexico",Philippines
+s1257,Tv Show,Dream Dream,2024,"Philippines, Mexico",Mexico
+s1258,Movie,Mirror Friend,2017,"Thailand, United Kingdom",Thailand
+s1258,Movie,Mirror Friend,2017,"Thailand, United Kingdom",United Kingdom
+s1259,Movie,Lost Light,2010,"Egypt, Italy, United Kingdom",Egypt
+s1259,Movie,Lost Light,2010,"Egypt, Italy, United Kingdom",Italy
+s1259,Movie,Lost Light,2010,"Egypt, Italy, United Kingdom",United Kingdom
+s1260,Movie,Friend,2014,"Thailand, Argentina, United States",Thailand
+s1260,Movie,Friend,2014,"Thailand, Argentina, United States",Argentina
+s1260,Movie,Friend,2014,"Thailand, Argentina, United States",United States
+s1261,Movie,Heart Love Wild,2018,"Nigeria, Mexico, Philippines",Nigeria
+s1261,Movie,Heart Love Wild,2018,"Nigeria, Mexico, Philippines",Mexico
+s1261,Movie,Heart Love Wild,2018,"Nigeria, Mexico, Philippines",Philippines
+s1262,Movie,Shadow,2015,"South Korea, Spain, United Kingdom",South Korea
+s1262,Movie,Shadow,2015,"South Korea, Spain, United Kingdom",Spain
+s1262,Movie,Shadow,2015,"South Korea, Spain, United Kingdom",United Kingdom
+s1263,Tv Show,Dream Last Love,2018,India,India
+s1264,Movie,Voice,2009,"Brazil, Australia",Brazil
+s1264,Movie,Voice,2009,"Brazil, Australia",Australia
+s1265,Tv Show,Soul Family,2016,"Australia, Japan, United States",Australia
+s1265,Tv Show,Soul Family,2016,"Australia, Japan, United States",Japan
+s1265,Tv Show,Soul Family,2016,"Australia, Japan, United States",United States
+s1266,Movie,Wild Secret,2006,"Italy, Egypt",Italy
+s1266,Movie,Wild Secret,2006,"Italy, Egypt",Egypt
+s1267,Movie,Night Empire,2014,Mexico,Mexico
+s1268,Movie,Code,2009,"Philippines, Nigeria, South Korea",Philippines
+s1268,Movie,Code,2009,"Philippines, Nigeria, South Korea",Nigeria
+s1268,Movie,Code,2009,"Philippines, Nigeria, South Korea",South Korea
+s1269,Movie,Dream,2010,"Argentina, United States, Turkey",Argentina
+s1269,Movie,Dream,2010,"Argentina, United States, Turkey",United States
+s1269,Movie,Dream,2010,"Argentina, United States, Turkey",Turkey
+s1270,Movie,Friend,2022,"Germany, South Korea, Turkey",Germany
+s1270,Movie,Friend,2022,"Germany, South Korea, Turkey",South Korea
+s1270,Movie,Friend,2022,"Germany, South Korea, Turkey",Turkey
+s1271,Movie,Story Dream Wild,2021,"Germany, Mexico",Germany
+s1271,Movie,Story Dream Wild,2021,"Germany, Mexico",Mexico
+s1272,Movie,Night,2018,"United States, United Kingdom, Japan",United States
+s1272,Movie,Night,2018,"United States, United Kingdom, Japan",United Kingdom
+s1272,Movie,Night,2018,"United States, United Kingdom, Japan",Japan
+s1273,Movie,Mirror Soul Ocean,2008,Unknown,Unknown
+s1274,Movie,Love Last Soul,2013,Unknown,Unknown
+s1275,Movie,Wild Last,2022,"Thailand, France, Egypt",Thailand
+s1275,Movie,Wild Last,2022,"Thailand, France, Egypt",France
+s1275,Movie,Wild Last,2022,"Thailand, France, Egypt",Egypt
+s1276,Tv Show,Empire,2015,"France, Canada, Italy",France
+s1276,Tv Show,Empire,2015,"France, Canada, Italy",Canada
+s1276,Tv Show,Empire,2015,"France, Canada, Italy",Italy
+s1277,Tv Show,Lost Code Lost,2024,"South Korea, Thailand",South Korea
+s1277,Tv Show,Lost Code Lost,2024,"South Korea, Thailand",Thailand
+s1278,Movie,Night Love Family,2017,"Italy, Philippines",Italy
+s1278,Movie,Night Love Family,2017,"Italy, Philippines",Philippines
+s1279,Tv Show,Lost Story,2016,"United Kingdom, Australia",United Kingdom
+s1279,Tv Show,Lost Story,2016,"United Kingdom, Australia",Australia
+s1280,Movie,Shadow,2013,United States,United States
+s1281,Tv Show,Love,2015,"France, United States",France
+s1281,Tv Show,Love,2015,"France, United States",United States
+s1282,Tv Show,Last Night Lost,2014,"Argentina, Egypt",Argentina
+s1282,Tv Show,Last Night Lost,2014,"Argentina, Egypt",Egypt
+s1283,Movie,Dream Fire,2019,"Spain, France, Mexico",Spain
+s1283,Movie,Dream Fire,2019,"Spain, France, Mexico",France
+s1283,Movie,Dream Fire,2019,"Spain, France, Mexico",Mexico
+s1284,Tv Show,Night Light,2020,"United Kingdom, Germany, Spain",United Kingdom
+s1284,Tv Show,Night Light,2020,"United Kingdom, Germany, Spain",Germany
+s1284,Tv Show,Night Light,2020,"United Kingdom, Germany, Spain",Spain
+s1285,Movie,Secret,2010,Unknown,Unknown
+s1286,Movie,Ocean Dream Lost,2007,"France, Australia, Egypt",France
+s1286,Movie,Ocean Dream Lost,2007,"France, Australia, Egypt",Australia
+s1286,Movie,Ocean Dream Lost,2007,"France, Australia, Egypt",Egypt
+s1287,Movie,Kingdom Game,2003,France,France
+s1288,Movie,Wild Secret,2018,India,India
+s1289,Movie,Kingdom Friend Shadow,2008,"France, South Korea",France
+s1289,Movie,Kingdom Friend Shadow,2008,"France, South Korea",South Korea
+s1290,Tv Show,Lost Kingdom Fire,2002,Unknown,Unknown
+s1291,Tv Show,Wild Crown,2017,Unknown,Unknown
+s1292,Tv Show,Family Voice Voice,2024,South Korea,South Korea
+s1293,Tv Show,Code,2014,India,India
+s1294,Tv Show,Heart Lost,2020,"Mexico, South Korea, Italy",Mexico
+s1294,Tv Show,Heart Lost,2020,"Mexico, South Korea, Italy",South Korea
+s1294,Tv Show,Heart Lost,2020,"Mexico, South Korea, Italy",Italy
+s1295,Movie,Voice Heart,2015,Italy,Italy
+s1296,Tv Show,Story Family Kingdom,2014,"France, Argentina, Turkey",France
+s1296,Tv Show,Story Family Kingdom,2014,"France, Argentina, Turkey",Argentina
+s1296,Tv Show,Story Family Kingdom,2014,"France, Argentina, Turkey",Turkey
+s1297,Movie,Ocean Game Friend,2020,"Philippines, Egypt",Philippines
+s1297,Movie,Ocean Game Friend,2020,"Philippines, Egypt",Egypt
+s1298,Movie,Dream,2013,Indonesia,Indonesia
+s1299,Movie,Storm,2016,Unknown,Unknown
+s1300,Movie,Crown Storm,2016,United States,United States
+s1301,Movie,Ocean,2010,Japan,Japan
+s1302,Tv Show,Friend Story,2020,Brazil,Brazil
+s1303,Tv Show,Letter Heart Last,2013,"Spain, Germany",Spain
+s1303,Tv Show,Letter Heart Last,2013,"Spain, Germany",Germany
+s1304,Movie,Last Soul Lost,2010,"Canada, Italy",Canada
+s1304,Movie,Last Soul Lost,2010,"Canada, Italy",Italy
+s1305,Movie,Friend Family Heart,2018,"Mexico, Spain, Canada",Mexico
+s1305,Movie,Friend Family Heart,2018,"Mexico, Spain, Canada",Spain
+s1305,Movie,Friend Family Heart,2018,"Mexico, Spain, Canada",Canada
+s1306,Tv Show,Secret Wild Crown,2009,Unknown,Unknown
+s1307,Movie,Letter,2015,"Brazil, Germany, Australia",Brazil
+s1307,Movie,Letter,2015,"Brazil, Germany, Australia",Germany
+s1307,Movie,Letter,2015,"Brazil, Germany, Australia",Australia
+s1308,Movie,Wild Code,2014,"United States, Mexico, Brazil",United States
+s1308,Movie,Wild Code,2014,"United States, Mexico, Brazil",Mexico
+s1308,Movie,Wild Code,2014,"United States, Mexico, Brazil",Brazil
+s1309,Movie,Night,2021,"France, United Kingdom",France
+s1309,Movie,Night,2021,"France, United Kingdom",United Kingdom
+s1310,Movie,Family,2017,"Australia, Egypt, Spain",Australia
+s1310,Movie,Family,2017,"Australia, Egypt, Spain",Egypt
+s1310,Movie,Family,2017,"Australia, Egypt, Spain",Spain
+s1311,Movie,Crown Friend,2014,"Australia, Philippines",Australia
+s1311,Movie,Crown Friend,2014,"Australia, Philippines",Philippines
+s1312,Movie,Voice,2019,"Australia, Italy",Australia
+s1312,Movie,Voice,2019,"Australia, Italy",Italy
+s1313,Movie,Soul Love,2023,"Indonesia, Spain",Indonesia
+s1313,Movie,Soul Love,2023,"Indonesia, Spain",Spain
+s1314,Tv Show,Hidden,2018,"Japan, Canada, France",Japan
+s1314,Tv Show,Hidden,2018,"Japan, Canada, France",Canada
+s1314,Tv Show,Hidden,2018,"Japan, Canada, France",France
+s1315,Movie,Light,2015,"Australia, India",Australia
+s1315,Movie,Light,2015,"Australia, India",India
+s1316,Movie,Letter Code,2007,Unknown,Unknown
+s1317,Movie,Code Game Friend,2008,Indonesia,Indonesia
+s1318,Movie,Love Light Family,2013,"Japan, Italy, South Korea",Japan
+s1318,Movie,Love Light Family,2013,"Japan, Italy, South Korea",Italy
+s1318,Movie,Love Light Family,2013,"Japan, Italy, South Korea",South Korea
+s1319,Movie,Kingdom,2011,Australia,Australia
+s1320,Tv Show,Fire Mirror Empire,2013,United States,United States
+s1321,Movie,Crown Lost Mirror,2015,"India, Spain",India
+s1321,Movie,Crown Lost Mirror,2015,"India, Spain",Spain
+s1322,Movie,Wild,2018,"South Korea, Argentina, Canada",South Korea
+s1322,Movie,Wild,2018,"South Korea, Argentina, Canada",Argentina
+s1322,Movie,Wild,2018,"South Korea, Argentina, Canada",Canada
+s1323,Movie,Love,2014,Australia,Australia
+s1324,Tv Show,Voice Game Voice,2017,Turkey,Turkey
+s1325,Movie,Shadow,2015,Argentina,Argentina
+s1326,Movie,Shadow Soul,2003,"Italy, Egypt",Italy
+s1326,Movie,Shadow Soul,2003,"Italy, Egypt",Egypt
+s1327,Movie,Family,2009,"Japan, South Korea",Japan
+s1327,Movie,Family,2009,"Japan, South Korea",South Korea
+s1328,Movie,Lost Family,2014,"Mexico, Turkey, United Kingdom",Mexico
+s1328,Movie,Lost Family,2014,"Mexico, Turkey, United Kingdom",Turkey
+s1328,Movie,Lost Family,2014,"Mexico, Turkey, United Kingdom",United Kingdom
+s1329,Movie,Love Empire Friend,2007,"Nigeria, Spain",Nigeria
+s1329,Movie,Love Empire Friend,2007,"Nigeria, Spain",Spain
+s1330,Movie,Kingdom Secret,2018,United States,United States
+s1331,Movie,Letter,2024,"Canada, Egypt, India",Canada
+s1331,Movie,Letter,2024,"Canada, Egypt, India",Egypt
+s1331,Movie,Letter,2024,"Canada, Egypt, India",India
+s1332,Tv Show,Night Ocean Love,2022,"France, United States, United Kingdom",France
+s1332,Tv Show,Night Ocean Love,2022,"France, United States, United Kingdom",United States
+s1332,Tv Show,Night Ocean Love,2022,"France, United States, United Kingdom",United Kingdom
+s1333,Movie,Soul Storm Last,2013,Japan,Japan
+s1334,Tv Show,Fire Wild Light,2023,"Brazil, Italy, Spain",Brazil
+s1334,Tv Show,Fire Wild Light,2023,"Brazil, Italy, Spain",Italy
+s1334,Tv Show,Fire Wild Light,2023,"Brazil, Italy, Spain",Spain
+s1335,Movie,Mirror,2015,Indonesia,Indonesia
+s1336,Tv Show,Shadow Heart Empire,2012,"France, Italy, Japan",France
+s1336,Tv Show,Shadow Heart Empire,2012,"France, Italy, Japan",Italy
+s1336,Tv Show,Shadow Heart Empire,2012,"France, Italy, Japan",Japan
+s1337,Tv Show,Hidden,2011,"Brazil, Nigeria, Spain",Brazil
+s1337,Tv Show,Hidden,2011,"Brazil, Nigeria, Spain",Nigeria
+s1337,Tv Show,Hidden,2011,"Brazil, Nigeria, Spain",Spain
+s1338,Tv Show,Lost Fire Storm,2013,Unknown,Unknown
+s1339,Tv Show,Dream,2012,Indonesia,Indonesia
+s1340,Movie,Lost Letter,2016,"India, Indonesia, Italy",India
+s1340,Movie,Lost Letter,2016,"India, Indonesia, Italy",Indonesia
+s1340,Movie,Lost Letter,2016,"India, Indonesia, Italy",Italy
+s1341,Tv Show,Fire Story Dream,2015,"Turkey, Nigeria",Turkey
+s1341,Tv Show,Fire Story Dream,2015,"Turkey, Nigeria",Nigeria
+s1342,Movie,Dream Night,2015,Canada,Canada
+s1343,Tv Show,Secret Hidden,2017,"Canada, Mexico",Canada
+s1343,Tv Show,Secret Hidden,2017,"Canada, Mexico",Mexico
+s1344,Movie,Shadow Dream,2022,"United Kingdom, Brazil",United Kingdom
+s1344,Movie,Shadow Dream,2022,"United Kingdom, Brazil",Brazil
+s1345,Movie,Fire,2020,"United Kingdom, India",United Kingdom
+s1345,Movie,Fire,2020,"United Kingdom, India",India
+s1346,Movie,Fire Last,2006,"Turkey, Italy",Turkey
+s1346,Movie,Fire Last,2006,"Turkey, Italy",Italy
+s1347,Movie,Ocean,1999,Mexico,Mexico
+s1348,Movie,Soul,2020,"Spain, Philippines, Germany",Spain
+s1348,Movie,Soul,2020,"Spain, Philippines, Germany",Philippines
+s1348,Movie,Soul,2020,"Spain, Philippines, Germany",Germany
+s1349,Movie,Friend Hidden,2006,"Germany, France",Germany
+s1349,Movie,Friend Hidden,2006,"Germany, France",France
+s1350,Tv Show,Storm Shadow,2013,"Turkey, Brazil",Turkey
+s1350,Tv Show,Storm Shadow,2013,"Turkey, Brazil",Brazil
+s1351,Tv Show,Last Night,2007,"Nigeria, Italy",Nigeria
+s1351,Tv Show,Last Night,2007,"Nigeria, Italy",Italy
+s1352,Tv Show,Dream Storm,2004,United Kingdom,United Kingdom
+s1353,Movie,Voice Voice,2018,Japan,Japan
+s1354,Movie,Voice Ocean Soul,2019,"Indonesia, Spain",Indonesia
+s1354,Movie,Voice Ocean Soul,2019,"Indonesia, Spain",Spain
+s1355,Tv Show,Ocean Story Secret,2011,"Spain, Thailand, Brazil",Spain
+s1355,Tv Show,Ocean Story Secret,2011,"Spain, Thailand, Brazil",Thailand
+s1355,Tv Show,Ocean Story Secret,2011,"Spain, Thailand, Brazil",Brazil
+s1356,Movie,Ocean Game,1999,"Australia, Spain, United States",Australia
+s1356,Movie,Ocean Game,1999,"Australia, Spain, United States",Spain
+s1356,Movie,Ocean Game,1999,"Australia, Spain, United States",United States
+s1357,Movie,Empire Friend,2011,"Australia, South Korea, Egypt",Australia
+s1357,Movie,Empire Friend,2011,"Australia, South Korea, Egypt",South Korea
+s1357,Movie,Empire Friend,2011,"Australia, South Korea, Egypt",Egypt
+s1358,Movie,Crown,2017,"Nigeria, Turkey",Nigeria
+s1358,Movie,Crown,2017,"Nigeria, Turkey",Turkey
+s1359,Movie,Voice Empire Heart,2006,"Argentina, Philippines",Argentina
+s1359,Movie,Voice Empire Heart,2006,"Argentina, Philippines",Philippines
+s1360,Movie,Dream Crown,2016,"Mexico, Spain, Philippines",Mexico
+s1360,Movie,Dream Crown,2016,"Mexico, Spain, Philippines",Spain
+s1360,Movie,Dream Crown,2016,"Mexico, Spain, Philippines",Philippines
+s1361,Tv Show,Letter,2014,Egypt,Egypt
+s1362,Movie,Letter Lost,2018,India,India
+s1363,Movie,Hidden Mirror Last,2015,France,France
+s1364,Movie,Mirror Empire Empire,2009,United Kingdom,United Kingdom
+s1365,Movie,Secret Soul Lost,2022,"Argentina, Italy",Argentina
+s1365,Movie,Secret Soul Lost,2022,"Argentina, Italy",Italy
+s1366,Tv Show,Ocean Voice Kingdom,2014,"South Korea, Australia, Turkey",South Korea
+s1366,Tv Show,Ocean Voice Kingdom,2014,"South Korea, Australia, Turkey",Australia
+s1366,Tv Show,Ocean Voice Kingdom,2014,"South Korea, Australia, Turkey",Turkey
+s1367,Tv Show,Game Dream Game,2014,"Germany, Egypt",Germany
+s1367,Tv Show,Game Dream Game,2014,"Germany, Egypt",Egypt
+s1368,Movie,Wild,2009,Germany,Germany
+s1369,Movie,Fire Last,2012,"Canada, Spain, Nigeria",Canada
+s1369,Movie,Fire Last,2012,"Canada, Spain, Nigeria",Spain
+s1369,Movie,Fire Last,2012,"Canada, Spain, Nigeria",Nigeria
+s1370,Tv Show,Heart Hidden,2009,"United Kingdom, Nigeria",United Kingdom
+s1370,Tv Show,Heart Hidden,2009,"United Kingdom, Nigeria",Nigeria
+s1371,Movie,Code,2013,"Philippines, Brazil, Indonesia",Philippines
+s1371,Movie,Code,2013,"Philippines, Brazil, Indonesia",Brazil
+s1371,Movie,Code,2013,"Philippines, Brazil, Indonesia",Indonesia
+s1372,Tv Show,Code Friend,2024,Indonesia,Indonesia
+s1373,Tv Show,Last,2006,"Indonesia, Argentina",Indonesia
+s1373,Tv Show,Last,2006,"Indonesia, Argentina",Argentina
+s1374,Movie,Night Heart,2005,"Turkey, United Kingdom, France",Turkey
+s1374,Movie,Night Heart,2005,"Turkey, United Kingdom, France",United Kingdom
+s1374,Movie,Night Heart,2005,"Turkey, United Kingdom, France",France
+s1375,Tv Show,Game Crown,2023,India,India
+s1376,Movie,Voice Game Mirror,2013,"Indonesia, Japan, South Korea",Indonesia
+s1376,Movie,Voice Game Mirror,2013,"Indonesia, Japan, South Korea",Japan
+s1376,Movie,Voice Game Mirror,2013,"Indonesia, Japan, South Korea",South Korea
+s1377,Movie,Empire Fire Mirror,2010,"Turkey, United Kingdom, United States",Turkey
+s1377,Movie,Empire Fire Mirror,2010,"Turkey, United Kingdom, United States",United Kingdom
+s1377,Movie,Empire Fire Mirror,2010,"Turkey, United Kingdom, United States",United States
+s1378,Movie,Voice,2021,"Turkey, Canada, Philippines",Turkey
+s1378,Movie,Voice,2021,"Turkey, Canada, Philippines",Canada
+s1378,Movie,Voice,2021,"Turkey, Canada, Philippines",Philippines
+s1379,Movie,Empire Mirror Shadow,2011,"Australia, Egypt, South Korea",Australia
+s1379,Movie,Empire Mirror Shadow,2011,"Australia, Egypt, South Korea",Egypt
+s1379,Movie,Empire Mirror Shadow,2011,"Australia, Egypt, South Korea",South Korea
+s1380,Movie,Light Family Last,2024,South Korea,South Korea
+s1381,Tv Show,Storm,2019,"Thailand, United States",Thailand
+s1381,Tv Show,Storm,2019,"Thailand, United States",United States
+s1382,Tv Show,Dream Fire,2012,"Indonesia, Nigeria, Brazil",Indonesia
+s1382,Tv Show,Dream Fire,2012,"Indonesia, Nigeria, Brazil",Nigeria
+s1382,Tv Show,Dream Fire,2012,"Indonesia, Nigeria, Brazil",Brazil
+s1383,Movie,Game,2024,"Philippines, Spain, United Kingdom",Philippines
+s1383,Movie,Game,2024,"Philippines, Spain, United Kingdom",Spain
+s1383,Movie,Game,2024,"Philippines, Spain, United Kingdom",United Kingdom
+s1384,Movie,Love,2011,"Argentina, United Kingdom",Argentina
+s1384,Movie,Love,2011,"Argentina, United Kingdom",United Kingdom
+s1385,Movie,Mirror Last Soul,2019,Germany,Germany
+s1386,Movie,Code Empire Mirror,2016,"Germany, Nigeria, Indonesia",Germany
+s1386,Movie,Code Empire Mirror,2016,"Germany, Nigeria, Indonesia",Nigeria
+s1386,Movie,Code Empire Mirror,2016,"Germany, Nigeria, Indonesia",Indonesia
+s1387,Tv Show,Letter Light,2022,Japan,Japan
+s1388,Movie,Light Voice,2024,"Germany, Indonesia",Germany
+s1388,Movie,Light Voice,2024,"Germany, Indonesia",Indonesia
+s1389,Movie,Heart,2015,"Germany, Thailand",Germany
+s1389,Movie,Heart,2015,"Germany, Thailand",Thailand
+s1390,Movie,Mirror,2010,"United Kingdom, Australia",United Kingdom
+s1390,Movie,Mirror,2010,"United Kingdom, Australia",Australia
+s1391,Movie,Mirror,2017,"France, India",France
+s1391,Movie,Mirror,2017,"France, India",India
+s1392,Movie,Friend Mirror Lost,2010,"Italy, India",Italy
+s1392,Movie,Friend Mirror Lost,2010,"Italy, India",India
+s1393,Movie,Wild Shadow,2024,"Turkey, Philippines, Egypt",Turkey
+s1393,Movie,Wild Shadow,2024,"Turkey, Philippines, Egypt",Philippines
+s1393,Movie,Wild Shadow,2024,"Turkey, Philippines, Egypt",Egypt
+s1394,Movie,Kingdom,2015,Egypt,Egypt
+s1395,Movie,Night Dream Soul,2012,United Kingdom,United Kingdom
+s1396,Movie,Secret Secret,2016,"Nigeria, Germany",Nigeria
+s1396,Movie,Secret Secret,2016,"Nigeria, Germany",Germany
+s1397,Movie,Dream Ocean Love,2006,"Mexico, Japan",Mexico
+s1397,Movie,Dream Ocean Love,2006,"Mexico, Japan",Japan
+s1398,Movie,Soul,2009,"Australia, Turkey",Australia
+s1398,Movie,Soul,2009,"Australia, Turkey",Turkey
+s1399,Tv Show,Storm Friend,2022,"Canada, South Korea, United States",Canada
+s1399,Tv Show,Storm Friend,2022,"Canada, South Korea, United States",South Korea
+s1399,Tv Show,Storm Friend,2022,"Canada, South Korea, United States",United States
+s1400,Tv Show,Lost Code,2011,"Germany, Argentina",Germany
+s1400,Tv Show,Lost Code,2011,"Germany, Argentina",Argentina
+s1401,Movie,Code,2008,"Egypt, Mexico, Japan",Egypt
+s1401,Movie,Code,2008,"Egypt, Mexico, Japan",Mexico
+s1401,Movie,Code,2008,"Egypt, Mexico, Japan",Japan
+s1402,Movie,Game,2018,"Indonesia, Australia, Egypt",Indonesia
+s1402,Movie,Game,2018,"Indonesia, Australia, Egypt",Australia
+s1402,Movie,Game,2018,"Indonesia, Australia, Egypt",Egypt
+s1403,Movie,Friend,2022,France,France
+s1404,Movie,Last,2019,"Indonesia, Egypt, Spain",Indonesia
+s1404,Movie,Last,2019,"Indonesia, Egypt, Spain",Egypt
+s1404,Movie,Last,2019,"Indonesia, Egypt, Spain",Spain
+s1405,Tv Show,Hidden Code,2020,Philippines,Philippines
+s1406,Movie,Kingdom,2010,"Brazil, Japan",Brazil
+s1406,Movie,Kingdom,2010,"Brazil, Japan",Japan
+s1407,Tv Show,Voice Family Kingdom,2006,"Philippines, Italy, India",Philippines
+s1407,Tv Show,Voice Family Kingdom,2006,"Philippines, Italy, India",Italy
+s1407,Tv Show,Voice Family Kingdom,2006,"Philippines, Italy, India",India
+s1408,Movie,Love Letter,2024,Philippines,Philippines
+s1409,Movie,Game Secret Heart,2013,France,France
+s1410,Tv Show,Code Wild,2013,"Indonesia, Germany",Indonesia
+s1410,Tv Show,Code Wild,2013,"Indonesia, Germany",Germany
+s1411,Movie,Light,2022,"Canada, Turkey",Canada
+s1411,Movie,Light,2022,"Canada, Turkey",Turkey
+s1412,Movie,Storm Storm,2018,"Mexico, United Kingdom",Mexico
+s1412,Movie,Storm Storm,2018,"Mexico, United Kingdom",United Kingdom
+s1413,Tv Show,Soul,2017,Indonesia,Indonesia
+s1414,Movie,Story,2024,France,France
+s1415,Movie,Kingdom,2011,"Mexico, Argentina",Mexico
+s1415,Movie,Kingdom,2011,"Mexico, Argentina",Argentina
+s1416,Tv Show,Letter,2020,Italy,Italy
+s1417,Movie,Love Soul,2015,"Brazil, Turkey",Brazil
+s1417,Movie,Love Soul,2015,"Brazil, Turkey",Turkey
+s1418,Movie,Letter Game Fire,2016,"United States, Spain",United States
+s1418,Movie,Letter Game Fire,2016,"United States, Spain",Spain
+s1419,Movie,Code Wild Ocean,2024,Brazil,Brazil
+s1420,Tv Show,Story,2018,"Germany, Nigeria",Germany
+s1420,Tv Show,Story,2018,"Germany, Nigeria",Nigeria
+s1421,Tv Show,Lost Light,2018,Brazil,Brazil
+s1422,Movie,Mirror,2021,South Korea,South Korea
+s1423,Tv Show,Friend Letter,2012,Egypt,Egypt
+s1424,Movie,Kingdom Shadow Secret,2009,Spain,Spain
+s1425,Tv Show,Kingdom,2008,Egypt,Egypt
+s1426,Tv Show,Last Secret,2003,"India, Indonesia, Mexico",India
+s1426,Tv Show,Last Secret,2003,"India, Indonesia, Mexico",Indonesia
+s1426,Tv Show,Last Secret,2003,"India, Indonesia, Mexico",Mexico
+s1427,Movie,Hidden Story,2024,Japan,Japan
+s1428,Movie,Code Voice Secret,2008,"Brazil, Germany, United States",Brazil
+s1428,Movie,Code Voice Secret,2008,"Brazil, Germany, United States",Germany
+s1428,Movie,Code Voice Secret,2008,"Brazil, Germany, United States",United States
+s1429,Tv Show,Voice Shadow Voice,2013,France,France
+s1430,Movie,Family Crown,2013,"Argentina, United Kingdom, Indonesia",Argentina
+s1430,Movie,Family Crown,2013,"Argentina, United Kingdom, Indonesia",United Kingdom
+s1430,Movie,Family Crown,2013,"Argentina, United Kingdom, Indonesia",Indonesia
+s1431,Movie,Story Story,2016,"Spain, India, South Korea",Spain
+s1431,Movie,Story Story,2016,"Spain, India, South Korea",India
+s1431,Movie,Story Story,2016,"Spain, India, South Korea",South Korea
+s1432,Tv Show,Kingdom,2019,France,France
+s1433,Movie,Heart,2020,"Germany, Nigeria",Germany
+s1433,Movie,Heart,2020,"Germany, Nigeria",Nigeria
+s1434,Movie,Storm Letter Letter,2011,"Spain, Argentina",Spain
+s1434,Movie,Storm Letter Letter,2011,"Spain, Argentina",Argentina
+s1435,Movie,Wild Soul,2013,Unknown,Unknown
+s1436,Movie,Secret Wild Kingdom,2016,Nigeria,Nigeria
+s1437,Movie,Heart,2013,Thailand,Thailand
+s1438,Movie,Hidden Secret,2024,United Kingdom,United Kingdom
+s1439,Movie,Fire Night,2017,"Italy, South Korea",Italy
+s1439,Movie,Fire Night,2017,"Italy, South Korea",South Korea
+s1440,Movie,Family Last Last,2019,"India, Egypt",India
+s1440,Movie,Family Last Last,2019,"India, Egypt",Egypt
+s1441,Tv Show,Heart Night Game,2018,"Brazil, Argentina",Brazil
+s1441,Tv Show,Heart Night Game,2018,"Brazil, Argentina",Argentina
+s1442,Tv Show,Storm Family Shadow,2022,"Egypt, Philippines",Egypt
+s1442,Tv Show,Storm Family Shadow,2022,"Egypt, Philippines",Philippines
+s1443,Movie,Night Wild Mirror,2016,Unknown,Unknown
+s1444,Movie,Secret,2007,"Argentina, United Kingdom, Mexico",Argentina
+s1444,Movie,Secret,2007,"Argentina, United Kingdom, Mexico",United Kingdom
+s1444,Movie,Secret,2007,"Argentina, United Kingdom, Mexico",Mexico
+s1445,Tv Show,Story Hidden,2017,"Spain, United Kingdom, Canada",Spain
+s1445,Tv Show,Story Hidden,2017,"Spain, United Kingdom, Canada",United Kingdom
+s1445,Tv Show,Story Hidden,2017,"Spain, United Kingdom, Canada",Canada
+s1446,Movie,Hidden Lost,2011,Philippines,Philippines
+s1447,Tv Show,Storm Crown Story,2011,"Thailand, United States",Thailand
+s1447,Tv Show,Storm Crown Story,2011,"Thailand, United States",United States
+s1448,Movie,Voice,2018,"South Korea, Philippines, Australia",South Korea
+s1448,Movie,Voice,2018,"South Korea, Philippines, Australia",Philippines
+s1448,Movie,Voice,2018,"South Korea, Philippines, Australia",Australia
+s1449,Tv Show,Storm Crown,2022,Turkey,Turkey
+s1450,Movie,Fire,2015,"Spain, Brazil, Italy",Spain
+s1450,Movie,Fire,2015,"Spain, Brazil, Italy",Brazil
+s1450,Movie,Fire,2015,"Spain, Brazil, Italy",Italy
+s1451,Tv Show,Voice,2016,Unknown,Unknown
+s1452,Tv Show,Empire Storm,2024,"India, Mexico, Canada",India
+s1452,Tv Show,Empire Storm,2024,"India, Mexico, Canada",Mexico
+s1452,Tv Show,Empire Storm,2024,"India, Mexico, Canada",Canada
+s1453,Tv Show,Ocean Game,2016,"Indonesia, Canada, Australia",Indonesia
+s1453,Tv Show,Ocean Game,2016,"Indonesia, Canada, Australia",Canada
+s1453,Tv Show,Ocean Game,2016,"Indonesia, Canada, Australia",Australia
+s1454,Tv Show,Love Game Game,2024,Canada,Canada
+s1455,Movie,Code Lost Dream,2018,Brazil,Brazil
+s1456,Movie,Code,2004,Germany,Germany
+s1457,Movie,Story Code Code,2019,Australia,Australia
+s1458,Movie,Heart Letter Secret,2017,Germany,Germany
+s1459,Movie,Light Code Dream,2022,"India, Mexico",India
+s1459,Movie,Light Code Dream,2022,"India, Mexico",Mexico
+s1460,Movie,Hidden,2019,India,India
+s1461,Movie,Soul Soul,2014,"Japan, Turkey",Japan
+s1461,Movie,Soul Soul,2014,"Japan, Turkey",Turkey
+s1462,Movie,Code Voice Fire,2007,"Thailand, Philippines",Thailand
+s1462,Movie,Code Voice Fire,2007,"Thailand, Philippines",Philippines
+s1463,Movie,Mirror,2013,"Italy, Mexico",Italy
+s1463,Movie,Mirror,2013,"Italy, Mexico",Mexico
+s1464,Tv Show,Family Soul Letter,2009,"United Kingdom, Germany",United Kingdom
+s1464,Tv Show,Family Soul Letter,2009,"United Kingdom, Germany",Germany
+s1465,Movie,Secret Letter Heart,2011,"Turkey, France",Turkey
+s1465,Movie,Secret Letter Heart,2011,"Turkey, France",France
+s1466,Movie,Shadow,2018,"Egypt, Philippines",Egypt
+s1466,Movie,Shadow,2018,"Egypt, Philippines",Philippines
+s1467,Movie,Voice,2024,"India, South Korea, Australia",India
+s1467,Movie,Voice,2024,"India, South Korea, Australia",South Korea
+s1467,Movie,Voice,2024,"India, South Korea, Australia",Australia
+s1468,Tv Show,Mirror Mirror Crown,2017,"Spain, Nigeria",Spain
+s1468,Tv Show,Mirror Mirror Crown,2017,"Spain, Nigeria",Nigeria
+s1469,Tv Show,Game Soul,2007,Brazil,Brazil
+s1470,Tv Show,Storm Voice Secret,2017,"Japan, Nigeria",Japan
+s1470,Tv Show,Storm Voice Secret,2017,"Japan, Nigeria",Nigeria
+s1471,Movie,Game,2022,Canada,Canada
+s1472,Tv Show,Letter,2011,France,France
+s1473,Movie,Voice,2014,"Mexico, Philippines",Mexico
+s1473,Movie,Voice,2014,"Mexico, Philippines",Philippines
+s1474,Movie,Lost Mirror,2015,United Kingdom,United Kingdom
+s1475,Tv Show,Friend Love,2010,Nigeria,Nigeria
+s1476,Tv Show,Light Light,2018,Unknown,Unknown
+s1477,Movie,Storm Love Hidden,2014,"Japan, Argentina, United States",Japan
+s1477,Movie,Storm Love Hidden,2014,"Japan, Argentina, United States",Argentina
+s1477,Movie,Storm Love Hidden,2014,"Japan, Argentina, United States",United States
+s1478,Tv Show,Friend,2017,United States,United States
+s1479,Movie,Family,2009,France,France
+s1480,Tv Show,Mirror Fire,2012,Unknown,Unknown
+s1481,Movie,Game Empire,2019,"Turkey, Brazil, Mexico",Turkey
+s1481,Movie,Game Empire,2019,"Turkey, Brazil, Mexico",Brazil
+s1481,Movie,Game Empire,2019,"Turkey, Brazil, Mexico",Mexico
+s1482,Tv Show,Crown,2012,"Indonesia, Nigeria, Germany",Indonesia
+s1482,Tv Show,Crown,2012,"Indonesia, Nigeria, Germany",Nigeria
+s1482,Tv Show,Crown,2012,"Indonesia, Nigeria, Germany",Germany
+s1483,Tv Show,Friend Family,2024,Egypt,Egypt
+s1484,Movie,Family,2012,Germany,Germany
+s1485,Movie,Light,2016,Egypt,Egypt
+s1486,Tv Show,Hidden,2020,Philippines,Philippines
+s1487,Movie,Dream Mirror,2006,"South Korea, Egypt, Turkey",South Korea
+s1487,Movie,Dream Mirror,2006,"South Korea, Egypt, Turkey",Egypt
+s1487,Movie,Dream Mirror,2006,"South Korea, Egypt, Turkey",Turkey
+s1488,Tv Show,Fire Kingdom,2004,Brazil,Brazil
+s1489,Movie,Friend Ocean Wild,2005,"Argentina, United States, Japan",Argentina
+s1489,Movie,Friend Ocean Wild,2005,"Argentina, United States, Japan",United States
+s1489,Movie,Friend Ocean Wild,2005,"Argentina, United States, Japan",Japan
+s1490,Movie,Last,2022,"Indonesia, South Korea",Indonesia
+s1490,Movie,Last,2022,"Indonesia, South Korea",South Korea
+s1491,Tv Show,Crown Shadow,2011,India,India
+s1492,Movie,Letter Mirror,2024,United States,United States
+s1493,Tv Show,Dream Wild Kingdom,2011,"Japan, Egypt, Argentina",Japan
+s1493,Tv Show,Dream Wild Kingdom,2011,"Japan, Egypt, Argentina",Egypt
+s1493,Tv Show,Dream Wild Kingdom,2011,"Japan, Egypt, Argentina",Argentina
+s1494,Movie,Empire,2016,"Turkey, Mexico, Japan",Turkey
+s1494,Movie,Empire,2016,"Turkey, Mexico, Japan",Mexico
+s1494,Movie,Empire,2016,"Turkey, Mexico, Japan",Japan
+s1495,Movie,Dream,2024,"Italy, Germany",Italy
+s1495,Movie,Dream,2024,"Italy, Germany",Germany
+s1496,Movie,Night Friend,2024,Argentina,Argentina
+s1497,Movie,Voice Letter Last,2024,"Thailand, Italy, Nigeria",Thailand
+s1497,Movie,Voice Letter Last,2024,"Thailand, Italy, Nigeria",Italy
+s1497,Movie,Voice Letter Last,2024,"Thailand, Italy, Nigeria",Nigeria
+s1498,Movie,Dream Soul Shadow,2022,"India, Turkey, Canada",India
+s1498,Movie,Dream Soul Shadow,2022,"India, Turkey, Canada",Turkey
+s1498,Movie,Dream Soul Shadow,2022,"India, Turkey, Canada",Canada
+s1499,Movie,Dream,2021,France,France
+s1500,Movie,Light Fire,2018,"Australia, Egypt, Brazil",Australia
+s1500,Movie,Light Fire,2018,"Australia, Egypt, Brazil",Egypt
+s1500,Movie,Light Fire,2018,"Australia, Egypt, Brazil",Brazil
